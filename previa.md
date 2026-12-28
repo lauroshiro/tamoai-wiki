@@ -14,21 +14,15 @@ Na Casa 10, abra **Minha casa → Paredes e pisos → Paredes → Usar pisos**. 
 
 ### 5º andar · Pisos
 
-Toque em um dos 43 expositores e escolha **Ver pisos**. Selecione uma amostra e toque em **Chão**, **Parede** ou **Ambos**. O jogo leva você até a área de teste. Para experimentar outra combinação, toque no balcão **TESTAR**.
+Procure o **Ivo** no balcão **TESTAR** e toque em **Conversar**. Escolha uma das 43 amostras e peça para ele aplicar no **Chão**, na **Parede** ou em **Ambos**. Para combinar materiais diferentes, faça um pedido por vez.
 
-O teste é só seu. Você pode experimentar sem gastar moedas ou alterar sua casa.
+Também dá para começar em qualquer expositor com **Ver pisos**. Só você vê a combinação. O teste é gratuito e mantém os acabamentos da sua casa.
 
-![Mármore Nero no chão e Calacatta ouro nas paredes](imagens/previa/nero-calacatta.png)
+![Ivo no balcão, com Mármore Nero no chão e Calacatta ouro nas paredes](imagens/previa/nero-calacatta.png)
 
-| Seleção de material | Carrara no chão e nas paredes |
+| Escolha da amostra | Ivo confirma o pedido |
 | --- | --- |
-| ![Painel de teste](imagens/previa/simulador.png) | ![Carrara nas duas superfícies](imagens/previa/carrara-loja.png) |
-
-<details><summary>Ver no celular</summary>
-
-<img src="imagens/previa/escolha-cel.png" width="300" alt="Escolha de material"> <img src="imagens/previa/teste-cel.png" width="300" alt="Balcão e ambiente de teste">
-
-</details>
+| <img src="imagens/previa/escolha-cel.png" width="300" alt="Escolha de material com Ivo"> | <img src="imagens/previa/teste-cel.png" width="300" alt="Ivo confirma a aplicação do Calacatta ouro na parede"> |
 
 #### Acesso às escadas rolantes
 
