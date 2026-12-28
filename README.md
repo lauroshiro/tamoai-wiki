@@ -4,7 +4,7 @@
 
 **[Jogar agora](https://tamoai.kenshiro-analytics.workers.dev/)** · [Novidades](novidades.md) · [Lugares](lugares.md) · [Carreira](carreira.md)
 
-O tamoAI é uma cidade em pixels onde você trabalha, estuda, monta a sua casa e joga com outras pessoas. Este wiki descreve a versão 3.12.0.
+O tamoAI é uma cidade em pixels onde você trabalha, estuda, monta a sua casa e joga com outras pessoas. Este wiki descreve a versão 3.12.1.
 
 ![Pracinha](imagens/lugares/pracinha.webp)
 

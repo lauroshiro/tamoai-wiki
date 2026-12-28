@@ -2,6 +2,13 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.12.1 · Seu personagem mora na sua conta
+
+_28/12/2026_
+
+- Quando você muda o personagem, ele vai para a sua conta na mesma hora e volta igual em qualquer aparelho, mesmo depois de sair.
+- O aviso de que ele ficava salvo só no navegador estava errado e saiu.
+
 ## 3.12.0 · Becos, garagem e corrida de trenó
 
 _28/12/2026_
