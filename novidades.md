@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.13.2 · Ícone de crachá
+
+_28/12/2026_
+
+- O cartão de visita ganhou um ícone em pixel, com cara de crachá.
+
 ## 3.13.1 · Guia do jogo à mão
 
 _28/12/2026_
@@ -12,7 +18,7 @@ _28/12/2026_
 
 _28/12/2026_
 
-- Toque em alguém e escolha “📇 Ver cartão de visita”: profissão, onde mora, há quantos dias está na cidade e outras curiosidades. Também está na lista de quem está online.
+- Toque em alguém e escolha “Ver cartão de visita”: profissão, onde mora, há quantos dias está na cidade e outras curiosidades. Também está na lista de quem está online.
 - Quem sai do jogo deitado em uma cama continua dormindo ali. Toque na pessoa para ver o cartão.
 
 ## 3.12.6 · Missões que rolam no celular
