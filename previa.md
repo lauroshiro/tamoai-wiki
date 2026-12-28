@@ -14,9 +14,27 @@ Na Casa 10, abra **Minha casa → Paredes e pisos → Paredes → Usar pisos**. 
 
 ### 5º andar · Pisos
 
-O andar reúne os 43 expositores de pisos. Toque numa amostra para abrir a coleção.
+Toque em um dos 43 expositores e escolha **Ver pisos**. Selecione uma amostra e toque em **Chão**, **Parede** ou **Ambos**. O jogo leva você até a área de teste. Para experimentar outra combinação, toque no balcão **TESTAR**.
 
-![Amostras de pisos](imagens/previa/pisos.png)
+O teste é só seu. Você pode experimentar sem gastar moedas ou alterar sua casa.
+
+![Mármore Nero no chão e Calacatta ouro nas paredes](imagens/previa/nero-calacatta.png)
+
+| Seleção de material | Carrara no chão e nas paredes |
+| --- | --- |
+| ![Painel de teste](imagens/previa/simulador.png) | ![Carrara nas duas superfícies](imagens/previa/carrara-loja.png) |
+
+<details><summary>Ver no celular</summary>
+
+<img src="imagens/previa/escolha-cel.png" width="300" alt="Escolha de material"> <img src="imagens/previa/teste-cel.png" width="300" alt="Balcão e ambiente de teste">
+
+</details>
+
+#### Acesso às escadas rolantes
+
+| 4º andar | 5º andar |
+| --- | --- |
+| ![Corredor do quarto andar](imagens/previa/escada4.png) | ![Descida livre no quinto andar](imagens/previa/escada5.png) |
 
 ### 4º andar · Cozinha e serviço
 
