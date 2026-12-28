@@ -6,6 +6,8 @@ Ter uma casa térrea pronta custa 9.000 moedas: 2.500 do terreno e 6.500 da obra
 
 ## Como construir a sua casa
 
+![Condomínio Hanami](imagens/lugares/hanami.webp)
+
 1. Vá ao condomínio Hanami, no oeste da ilha, depois do museu.
 2. Toque na placa “A venda” de um dos cinco terrenos, os lotes 5 a 9. Cada pessoa pode ter um lote, e cada família, até 3 imóveis.
 3. Abra “Minha casa” e pague as etapas, na ordem da tabela.
@@ -25,6 +27,11 @@ O Hanami tem quatro casas prontas, nos lotes 1 a 4. Toque na placa “Vende, alu
 
 - **Alugar:** a casa vem com cozinha, banheiros e jardim, e os outros móveis são os seus. Você paga só nos dias em que joga. Se faltar moeda, o dia vira dívida com 10% de juros, e a casa continua sua.
 - **Comprar:** a casa vem mobiliada, e você pode reformar a planta e a fachada.
+
+|   |   |
+| --- | --- |
+| ![Casa Ume](imagens/casas/casa-1.webp)<br>**Casa Ume** | ![Casa Momiji](imagens/casas/casa-2.webp)<br>**Casa Momiji** |
+| ![Casa Sakura, térreo](imagens/casas/casa-3.webp)<br>**Casa Sakura, térreo** | ![Casa Kaede, térreo](imagens/casas/casa-4.webp)<br>**Casa Kaede, térreo** |
 
 ## Preço da obra
 
@@ -109,6 +116,8 @@ Móveis, carros, brinquedos e joias podem ser vendidos por 75% do valor pago. No
 | Jardim | Pula-pula 30 |
 
 ## Carros da Geep
+
+![Geep](imagens/lugares/carros.webp)
 
 A Geep fica na entrada do condomínio Hanami. Você escolhe a cor, e o carro fica na frente da sua casa.
 

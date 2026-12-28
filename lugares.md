@@ -65,19 +65,66 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 
 ## Imagens dos lugares
 
-|   |   |   |
-| --- | --- | --- |
-| ![Pracinha](imagens/lugares/pracinha.webp)<br>**Pracinha** | ![Biblioteca](imagens/lugares/biblioteca.webp)<br>**Biblioteca** | ![Catedral reformada](imagens/lugares/catedral.webp)<br>**Catedral reformada** |
-| ![burgerQueen](imagens/lugares/burger.webp)<br>**burgerQueen** | ![Sala de jogos](imagens/lugares/jogos.webp)<br>**Fliperameiro (sala de jogos)** | ![Padaria](imagens/lugares/padaria.webp)<br>**Paula Bellista (padaria)** |
-| ![Sorveteria](imagens/lugares/sorveteria.webp)<br>**Bonki (sorveteria)** | ![Restaurante japonês](imagens/lugares/japones.webp)<br>**Daigen (restaurante japonês)** | ![Pizzaria](imagens/lugares/pizzaria.webp)<br>**Dominio’s (pizzaria)** |
-| ![Pet shop](imagens/lugares/pet.webp)<br>**Zetp (pet shop)** | ![Loja de roupas](imagens/lugares/roupas.webp)<br>**Raza (loja de roupas)** | ![Escolinha](imagens/lugares/escolinha.webp)<br>**Escolinha** |
-| ![Museu](imagens/lugares/museu.webp)<br>**Museu** | ![Karaokê](imagens/lugares/karaoke.webp)<br>**Karaokê** | ![Balada anos 80](imagens/lugares/balada.webp)<br>**Lootfuse (balada anos 80)** |
-| ![Cinema](imagens/lugares/cinema.webp)<br>**Cinemakr (cinema)** | ![Boliche](imagens/lugares/boliche.webp)<br>**Strikeland (boliche)** | ![Kartódromo](imagens/lugares/kart.webp)<br>**Interlados (kartódromo)** |
-| ![Estádio](imagens/lugares/estadio.webp)<br>**Camp Luz (estádio)** | ![Faculdade](imagens/lugares/faculdade.webp)<br>**UFL (faculdade)** | ![Coworking](imagens/lugares/coworking.webp)<br>**WorkWe (coworking)** |
-| ![Topstop](imagens/lugares/topstop.webp)<br>**Topstop** | ![MeloyRerlin](imagens/lugares/meloy.webp)<br>**MeloyRerlin** | ![Praia](imagens/lugares/praia.webp)<br>**Praia** |
-| ![Parque de diversões](imagens/lugares/parque.webp)<br>**Parque de diversões** | ![Zoológico](imagens/lugares/zoo.webp)<br>**Zoológico** | ![Lago](imagens/lugares/lago.webp)<br>**Lago** |
-| ![Bosque](imagens/lugares/bosque.webp)<br>**Bosque** | ![Casa na árvore](imagens/lugares/arvore.webp)<br>**Casa na árvore** | ![Camping](imagens/lugares/camping.webp)<br>**Camping** |
-| ![Vila de Natal](imagens/lugares/natal.webp)<br>**Vila de Natal** | ![MenteDivertida](imagens/lugares/brinquedos.webp)<br>**MenteDivertida** | ![Geep](imagens/lugares/carros.webp)<br>**Geep** |
+### Ruas e praças
+
+|   |   |
+| --- | --- |
+| ![Pracinha](imagens/lugares/pracinha.webp)<br>**Pracinha** | ![Avenida da Diversão](imagens/lugares/avenida.webp)<br>**Avenida da Diversão** |
+| ![Rua das Delícias](imagens/lugares/delicias.webp)<br>**Rua das Delícias** | ![Condomínio Hanami](imagens/lugares/hanami.webp)<br>**Condomínio Hanami** |
+
+### Passeios
+
+|   |   |
+| --- | --- |
+| ![Praia](imagens/lugares/praia.webp)<br>**Praia** | ![Parque de diversões](imagens/lugares/parque.webp)<br>**Parque de diversões** |
+| ![Zoológico](imagens/lugares/zoo.webp)<br>**Zoológico** | ![Lago](imagens/lugares/lago.webp)<br>**Lago** |
+| ![Bosque](imagens/lugares/bosque.webp)<br>**Bosque** | ![Casa na árvore](imagens/lugares/arvore.webp)<br>**Casa na árvore** |
+| ![Camping](imagens/lugares/camping.webp)<br>**Camping** | ![Vila de Natal](imagens/lugares/natal.webp)<br>**Vila de Natal** |
+
+### Comer
+
+|   |   |
+| --- | --- |
+| ![burgerQueen](imagens/lugares/burger.webp)<br>**burgerQueen** | ![Paula Bellista (padaria)](imagens/lugares/padaria.webp)<br>**Paula Bellista (padaria)** |
+| ![Bonki (sorveteria)](imagens/lugares/sorveteria.webp)<br>**Bonki (sorveteria)** | ![Daigen (restaurante japonês)](imagens/lugares/japones.webp)<br>**Daigen (restaurante japonês)** |
+| ![Dominio’s (pizzaria)](imagens/lugares/pizzaria.webp)<br>**Dominio’s (pizzaria)** |  |
+
+### Diversão e cultura
+
+|   |   |
+| --- | --- |
+| ![Fliperameiro (sala de jogos)](imagens/lugares/jogos.webp)<br>**Fliperameiro (sala de jogos)** | ![Strikeland (boliche)](imagens/lugares/boliche.webp)<br>**Strikeland (boliche)** |
+| ![Karaokê](imagens/lugares/karaoke.webp)<br>**Karaokê** | ![Lootfuse (balada anos 80)](imagens/lugares/balada.webp)<br>**Lootfuse (balada anos 80)** |
+| ![Cinemakr (cinema)](imagens/lugares/cinema.webp)<br>**Cinemakr (cinema)** | ![Interlados (kartódromo)](imagens/lugares/kart.webp)<br>**Interlados (kartódromo)** |
+| ![Camp Luz (estádio)](imagens/lugares/estadio.webp)<br>**Camp Luz (estádio)** | ![Museu](imagens/lugares/museu.webp)<br>**Museu** |
+| ![Biblioteca](imagens/lugares/biblioteca.webp)<br>**Biblioteca** | ![Catedral reformada](imagens/lugares/catedral.webp)<br>**Catedral reformada** |
+
+### Estudo e trabalho
+
+|   |   |
+| --- | --- |
+| ![UFL (faculdade)](imagens/lugares/faculdade.webp)<br>**UFL (faculdade)** | ![WorkWe (coworking)](imagens/lugares/coworking.webp)<br>**WorkWe (coworking)** |
+| ![Escolinha](imagens/lugares/escolinha.webp)<br>**Escolinha** |  |
+
+### Compras
+
+|   |   |
+| --- | --- |
+| ![Raza (roupas)](imagens/lugares/roupas.webp)<br>**Raza (roupas)** | ![Virava (joalheria)](imagens/lugares/virava.webp)<br>**Virava (joalheria)** |
+| ![Zetp (pet shop)](imagens/lugares/pet.webp)<br>**Zetp (pet shop)** | ![MenteDivertida (brinquedos)](imagens/lugares/brinquedos.webp)<br>**MenteDivertida (brinquedos)** |
+| ![Geep (carros)](imagens/lugares/carros.webp)<br>**Geep (carros)** | ![Topstop, sala e jantar](imagens/lugares/topstop.webp)<br>**Topstop, sala e jantar** |
+| ![Topstop, quarto e luzes](imagens/lugares/topstop-quarto.webp)<br>**Topstop, quarto e luzes** | ![Topstop, plantas e objetos](imagens/lugares/topstop-plantas.webp)<br>**Topstop, plantas e objetos** |
+| ![MeloyRerlin, jardim e obra](imagens/lugares/meloy.webp)<br>**MeloyRerlin, jardim e obra** | ![MeloyRerlin, cozinha](imagens/lugares/meloy-cozinha.webp)<br>**MeloyRerlin, cozinha** |
+| ![MeloyRerlin, banheiro](imagens/lugares/meloy-banheiro.webp)<br>**MeloyRerlin, banheiro** |  |
+
+### Prédios
+
+|   |   |
+| --- | --- |
+| ![Piscina na cobertura do Royal Parc](imagens/lugares/cobertura.webp)<br>**Piscina na cobertura do Royal Parc** | ![Academia do Royal Parc](imagens/lugares/academia.webp)<br>**Academia do Royal Parc** |
+| ![Área kids do Royal Parc](imagens/lugares/kids.webp)<br>**Área kids do Royal Parc** | ![Garagem do El Meridiano](imagens/lugares/garagem.webp)<br>**Garagem do El Meridiano** |
+
+Veja também a cidade [nas quatro estações e em cada festa](estacoes.md).
 
 [Voltar ao início do wiki](README.md)
 

@@ -1,12 +1,80 @@
 ![tamoAI](imagens/marca/pulso.webp)
 
-# Wiki do tamoAI
+# tamoAI: todo peregrino tem uma casa
 
-**[Jogar agora](https://tamoai.kenshiro-analytics.workers.dev/)** · [Novidades](novidades.md) · [Lugares](lugares.md) · [Carreira](carreira.md)
+O tamoAI é uma cidade em pixels onde você trabalha, estuda, monta a sua casa, adota um pet e encontra outras pessoas. Ela se chama Lumīnara, e o último ônibus da noite acabou de deixar você lá.
 
-O tamoAI é uma cidade em pixels onde você trabalha, estuda, monta a sua casa e joga com outras pessoas. Este wiki descreve a versão 3.12.6.
+**[Jogar agora](https://tamoai.kenshiro-analytics.workers.dev/)**: abre no navegador, no computador ou no celular, sem instalar nada. Se quiser, instale como app. Crie um usuário e um PIN, ou entre com o Google.
 
-![Pracinha](imagens/lugares/pracinha.webp)
+![A pracinha de Lumīnara, com a fonte, a biblioteca, a catedral e a montanha-russa](imagens/lugares/pracinha.webp)
+
+De perto, é assim que você joga: ande, sente, converse por texto ou voz e fale com os moradores.
+
+![A tela do jogo, na fonte da pracinha](imagens/telas/jogo.webp)
+
+## Uma cidade inteira para passear
+
+|   |   |
+| --- | --- |
+| ![Parque de diversões](imagens/lugares/parque.webp)<br>**Parque de diversões**<br>Dez atrações, cada uma com o seu minigame. | ![Praia](imagens/lugares/praia.webp)<br>**Praia**<br>Surfe, castelo de areia e conchinhas. |
+| ![Rua das Delícias](imagens/lugares/delicias.webp)<br>**Rua das Delícias**<br>Padaria, sorveteria, japonês e pizzaria. | ![Bosque](imagens/lugares/bosque.webp)<br>**Bosque**<br>Tem uma casa na árvore, e ela pede senha. |
+| ![Camping](imagens/lugares/camping.webp)<br>**Camping**<br>Fogueira, violão e marshmallow. | ![Zoológico](imagens/lugares/zoo.webp)<br>**Zoológico**<br>Um minigame para cada bicho. |
+
+[Ver todos os lugares](lugares.md)
+
+## Entre em todo lugar
+
+|   |   |
+| --- | --- |
+| ![burgerQueen](imagens/lugares/burger.webp)<br>**burgerQueen** | ![Lootfuse, a balada anos 80](imagens/lugares/balada.webp)<br>**Lootfuse, a balada anos 80** |
+| ![Daigen](imagens/lugares/japones.webp)<br>**Daigen** | ![Bonki](imagens/lugares/sorveteria.webp)<br>**Bonki** |
+| ![Strikeland](imagens/lugares/boliche.webp)<br>**Strikeland** | ![Catedral reformada](imagens/lugares/catedral.webp)<br>**Catedral reformada** |
+
+## A cidade muda com o tempo
+
+São quatro estações, uma por semana, com sol, chuva, neblina e neve. A vila do norte troca de festa ao longo do ano.
+
+|   |   |
+| --- | --- |
+| ![Inverno na pracinha](imagens/estacoes/pracinha-inverno.webp)<br>**Inverno na pracinha** | ![Outono no bosque](imagens/estacoes/bosque-outono.webp)<br>**Outono no bosque** |
+| ![Vila das Sakuras](imagens/vila/sakuras.webp)<br>**Vila das Sakuras** | ![Vila no Halloween](imagens/vila/halloween.webp)<br>**Vila no Halloween** |
+| ![Parque à noite](imagens/estacoes/parque-noite.webp)<br>**Parque à noite** | ![Vila de Natal](imagens/vila/natal.webp)<br>**Vila de Natal** |
+
+[Ver as estações e os temas](estacoes.md)
+
+## Minigames para todo gosto
+
+São 125 minigames de trabalho, cinco para cada uma das 25 profissões, e mais 39 nos passeios.
+
+|   |   |   |
+| --- | --- | --- |
+| ![Corrida do trenó](imagens/passeios/treno.webp)<br>**Corrida do trenó** | ![Panda na bola](imagens/passeios/panda.webp)<br>**Panda na bola** | ![Freio da roda](imagens/passeios/roda.webp)<br>**Freio da roda** |
+| ![Hora da comida](imagens/passeios/comida.webp)<br>**Hora da comida** | ![Pega a argola](imagens/passeios/carrossel.webp)<br>**Pega a argola** | ![Pé ante pé](imagens/passeios/leao.webp)<br>**Pé ante pé** |
+
+[Minigames dos passeios](passeios.md) · [Minigames de trabalho](minigames.md)
+
+## Um lugar para chamar de seu
+
+Alugue um apartamento com vista, compre uma casa pronta ou construa a sua, peça por peça.
+
+|   |   |
+| --- | --- |
+| ![Apartamento no El Meridiano](imagens/lugares/apartamento-el-meridiano.webp)<br>**Apartamento no El Meridiano** | ![Apartamento no Royal Parc](imagens/lugares/apartamento-royal-parc-noite.webp)<br>**Apartamento no Royal Parc** |
+| ![Condomínio Hanami](imagens/lugares/hanami.webp)<br>**Condomínio Hanami** | ![Casa Kaede](imagens/casas/casa-4.webp)<br>**Casa Kaede** |
+
+[Casa, móveis e carros](casa.md) · [Apartamentos](apartamentos.md)
+
+## A sua história
+
+Monte o seu personagem do seu jeito. Cada dia jogado vira um capítulo do seu livro.
+
+|   |   |
+| --- | --- |
+| ![Seu personagem](imagens/telas/personagem.webp)<br>**Seu personagem** | ![Seu livro](imagens/telas/livro.webp)<br>**Seu livro** |
+
+E dá para levar um destes para passear. [Conheça os pets](pets.md).
+
+![Os 24 pets](imagens/lugares/pets.webp)
 
 ## Como começar
 
@@ -42,11 +110,17 @@ Os preços imitam o dólar: um lanche custa o preço americano, e casa, carro e 
 | [Lugares](lugares.md) | Cada lugar da ilha e quem contrata lá |
 | [Missões e jogos](missoes-e-jogos.md) | Missões, prêmios dos jogos, coleções e medalhas |
 | [Controles](controles.md) | Teclas, botões, conversa, namoro e conta |
-| [Minigames](minigames.md) | Imagens dos 125 minigames, por profissão |
+| [Minigames dos passeios](passeios.md) | Os 39 jogos do zoológico, do parque e da vila do norte |
+| [Estações e temas](estacoes.md) | A cidade nas quatro estações, à noite, na chuva e em cada festa |
+| [Minigames de trabalho](minigames.md) | Imagens dos 125 minigames, por profissão |
 | [Novidades](novidades.md) | O que mudou em cada versão, desde a 0.1 |
 
 ## Sobre este repositório
 
 Aqui ficam o guia, as imagens e as novidades do jogo. O código do tamoAI é privado.
 
+Este wiki descreve a versão 3.12.6.
+
 Textos e imagens do tamoAI: todos os direitos reservados.
+
+**Bora?** **[Jogar agora](https://tamoai.kenshiro-analytics.workers.dev/)**

@@ -32,6 +32,8 @@ O cumprimento da tecla B muda com a dupla. Crianças brincam de adoleta, avós f
 
 ## Botões do alto da tela
 
+![A tela do jogo](imagens/telas/jogo.webp)
+
 No celular, ficam à mão só o microfone e a conversa. Os outros botões estão no Menu, o botão de três riscos, com o nome de cada um.
 
 - **Mundinho:** mapa da ilha, com viagem na hora.
@@ -83,6 +85,8 @@ No botão da carinha, em Cadeira, escolha o modelo (manual, esportiva ou motoriz
 [Voltar ao início do wiki](README.md)
 
 ## Estações e clima
+
+Veja as fotos em [Estações e temas](estacoes.md).
 
 Há quatro estações, uma por semana, começando pelo inverno em 28/12. O tempo muda a cada meia hora, igual para todo mundo. O botão do sol permite escolher outra estação.
 

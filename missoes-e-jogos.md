@@ -19,6 +19,8 @@ Essa parte vale até 60 e não diminui com o tempo. O seu dia vale até mais 50,
 
 ## A jornada
 
+![Tela de missões](imagens/telas/missoes.webp)
+
 Em Missões, uma linha conta tudo o que você já fez: histórias dos moradores, pedidos da cidade e os três primeiros passos (alugar um apartamento, encontrar um trabalho e terminar os estudos).
 
 | Marco | Lembrança para a casa |
@@ -133,6 +135,8 @@ A casa na árvore fica no Bosque, e a senha é o nome do sapo do Téo: jujuba. E
 | Marshmallow no ponto | Camping | 9 |
 
 ### Um jogo para cada bicho
+
+Veja as fotos em [Minigames dos passeios](passeios.md).
 
 | Bicho | Jogo |
 | --- | --- |
@@ -252,6 +256,8 @@ Cada medalha tem três níveis. Elas ficam em Seus dados, no botão do livro ver
 [Voltar ao início do wiki](README.md)
 
 ## O seu livro, medalhas e troféus novos
+
+![Um capítulo do livro](imagens/telas/livro.webp)
 
 - **O seu livro:** cada dia jogado vira um capítulo, com três a cinco coisas que você fez. Ele aparece quando você volta no dia seguinte ou quando escolhe "Dormir e encerrar o dia" na cama. Dia com menos de três acontecimentos se junta ao próximo. O dia vira às 4 da manhã. Tudo fica em Seus dados, na aba História.
 - **Medalhas novas:** Sapatinho na janela, Olhos de surpresa, Lugar na fila, Frio na barriga, Mais uma volta, Luz, palco e pista, Amizade com o mato, Mão na roda, Suor do bem e Autor da própria história.

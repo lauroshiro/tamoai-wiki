@@ -14,6 +14,8 @@ Você sobe de cargo com experiência, e o jeito mais rápido de ganhar experiên
 
 ## Um emprego por vez
 
+![Tela de carreira](imagens/telas/carreira.webp)
+
 Você tem um emprego e só trabalha onde contratam a sua profissão. As tabelas mais abaixo mostram onde fica cada vaga.
 
 - **Primeiro emprego:** vá a um lugar que contrata e aperte T, ou toque na maleta. O jogo mostra as vagas e você escolhe uma.
