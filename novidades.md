@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.13.1 · Guia do jogo à mão
+
+_28/12/2026_
+
+- O link do guia do jogo agora está na tela inicial, em Opções e na janela “Quem vai jogar?”. Lá tem os lugares, as profissões, os controles e as novidades.
+
 ## 3.13.0 · Cartão de visita
 
 _28/12/2026_
