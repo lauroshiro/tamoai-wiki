@@ -2,6 +2,21 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.12.6 · Missões que rolam no celular
+
+_28/12/2026_
+
+- As missões da sua profissão agora rolam no celular, e nada mais passa da moldura.
+- As missões de pistas mostram uma parte de cada vez, com a dica ao lado das escolhas, e o botão de entregar fica sempre à vista.
+
+## 3.12.5 · Instale o tamoAI
+
+_28/12/2026_
+
+- Agora dá para instalar o jogo no celular e no computador. Ele ganha um ícone próprio, o lampião, e abre em uma tela só dele, sem a barra do navegador.
+- Toque em “Instalar o app”, na tela de início ou em Opções. No iPhone, o jogo mostra o passo a passo.
+- É o mesmo jogo, com a mesma conta, e as versões novas chegam sozinhas.
+
 ## 3.12.4 · Gestos à vista no computador
 
 _28/12/2026_

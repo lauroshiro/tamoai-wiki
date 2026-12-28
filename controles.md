@@ -89,3 +89,7 @@ Há quatro estações, uma por semana, começando pelo inverno em 28/12. O tempo
 ## Troféus, gestos e AFK
 
 Quem chega longe nas faculdades e nas carreiras ganha troféus. Todo gesto tem sua tecla de atalho, e há um botão para ficar AFK.
+
+## Instalar o app
+
+Dá para instalar o tamoAI no celular e no computador, pelo botão “Instalar o app”, na tela de início ou em Opções. No iPhone, o jogo mostra o passo a passo.
