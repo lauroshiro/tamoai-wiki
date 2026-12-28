@@ -102,6 +102,8 @@ Abra o [Mundinho](controles.md#mapa-da-ilha) para viajar. O parque fica na Aveni
 
 ![A ilha do tamoAI vista de cima](imagens/mapa.webp)
 
+[Ver prévia das lojas e dos revestimentos de parede](previa.md)
+
 ## Páginas
 
 | Página | O que tem |
