@@ -2,6 +2,21 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.14.1 · Som em Opções
+
+_28/12/2026_
+
+- O volume e a escolha da música agora também ficam em Opções, logo no começo.
+- O botão de música ganhou um símbolo novo, uma nota musical. Sem som, ela aparece riscada.
+
+## 3.14.0 · Dados de cada pet
+
+_28/12/2026_
+
+- Em “Seus dados”, cada pet agora tem a sua linha, com carinhos, brincadeiras, passeios e truques. Os cartões de cima somam todos.
+- A Lani virou pet de verdade: aparece no cartão de visita da família dela, vai passear, volta para casa e dá a pata.
+- A casa da família ganhou número: casa 10 do condomínio Hanami.
+
 ## 3.13.2 · Ícone de crachá
 
 _28/12/2026_

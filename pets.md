@@ -18,6 +18,10 @@ No Pet shop dá para adotar 24 pets. Um passeia com você, e todo mundo vê. Os 
 
 Clique no pet para fazer carinho, jogar o brinquedo dele (cada um tem o seu e brinca do seu jeito), chamar, mandar sentar ou deitar e ver o truque dele. No chat, use o nome: "Pipoca, vem!". Quem voa vem voando.
 
+## Dados de cada pet
+
+Em “Seus dados”, os cartões somam o que você fez com todos os pets. Logo abaixo, cada pet tem a sua linha: carinhos, brincadeiras, passeios e truques.
+
 ## Personalizar
 
 O botão da patinha abre Meus pets. Ali você escolhe quem passeia, muda o nome e troca cor, roupinha e chapéu. O dragão medieval pode ser de fogo, gelo ou floresta.

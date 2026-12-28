@@ -45,8 +45,8 @@ No celular, ficam à mão só o microfone e a conversa. Os outros botões estão
 - **Microfone:** fala por voz com quem está perto.
 - **Balãozinho:** conversa.
 - **Casinha:** a lista dos seus imóveis. Um toque leva você até lá na hora. No celular, fica no Menu.
-- **Engrenagem:** velocidade, joystick, lado dos botões de gestos, mini mapa, zoom, nomes e conta. Links, contatos e palavrões são escondidos sempre.
-- **Trilha:** troca a música. Na opção Do lugar, cada ambiente toca a sua.
+- **Engrenagem:** som, velocidade, joystick, lado dos botões de gestos, mini mapa, zoom, nomes e conta. Links, contatos e palavrões são escondidos sempre.
+- **Nota musical:** volume e troca de música, os mesmos que estão na Engrenagem. Sem som, a nota aparece riscada. Na opção Do lugar, cada ambiente toca a sua.
 
 A placa do canto de cima mostra quantas pessoas estão online. Toque nela para ver a lista e ir até alguém. O botão com o desenho de um crachá abre o cartão de visita da pessoa: profissão, onde mora, há quantos dias está na cidade e outras curiosidades. O mesmo cartão aparece ao tocar em alguém. Quem sai do jogo deitado em uma cama continua dormindo ali, e também tem cartão. Para silenciar, toque em “Ver lista completa”.
 
@@ -59,7 +59,7 @@ A placa do canto de cima mostra quantas pessoas estão online. Toque nela para v
 
 ## Lani
 
-A Lani é a golden da casa. Escreva “lani, vem!”, “senta”, “deita” ou “pega a bola” na conversa, ou clique nela. No Pet shop dá para dar banho, o que rende 24 moedas, e escolher roupinhas.
+A Lani é o pet da família da casa 10 do Hanami. Quem é da casa leva a Lani para passear em Meus pets, e ela aparece no cartão de visita. Escreva “lani, vem!”, “senta”, “deita”, “dá a pata” ou “pega a bola” na conversa, ou clique nela. No Pet shop dá para dar banho, o que rende 24 moedas, e escolher roupinhas.
 
 ## Namoro
 
