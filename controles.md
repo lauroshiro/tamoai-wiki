@@ -12,6 +12,8 @@ No computador, quase tudo tem uma tecla. No celular, encoste o dedo em qualquer 
 | Usar o que está perto | Tecla E, ou clique no objeto | Toque no objeto |
 | Usar o item da mão | I (segure para acabar com tudo) | Botão do item |
 | Trabalhar | T | Botão da maleta, sempre perto dos gestos; acende onde dá para trabalhar e, com cadeado, mostra a Carreira ou as vagas do lugar |
+| Aproximar e afastar | Rodinha do mouse, ou os botões + e − | Afaste ou junte dois dedos, ou os botões + e − |
+| Girar a vista, em lugar fechado | Aperte a rodinha do mouse e arraste para o lado, ou o botão da seta em círculo | Gire dois dedos em sentidos opostos, ou o botão da seta em círculo |
 | Conversar | Enter abre e envia; Enter vazio fecha | Botão do balãozinho |
 
 ## Gestos
@@ -50,7 +52,15 @@ No celular, ficam à mão só o microfone e a conversa. Os outros botões estão
 
 A placa do canto de cima mostra quantas pessoas estão online. Toque nela para ver a lista e ir até alguém. O botão com o desenho de um crachá abre o cartão de visita da pessoa: profissão, onde mora, há quantos dias está na cidade e outras curiosidades. O mesmo cartão aparece ao tocar em alguém. Quem sai do jogo deitado em uma cama continua dormindo ali, e também tem cartão. Para silenciar, toque em “Ver lista completa”.
 
+## Mapa da ilha
+
+Toque no **Mundinho** e escolha **Mundo**. No computador, arraste com o botão esquerdo e use a roda do mouse sobre o ponto que quer ampliar. No celular, arraste para passear e afaste dois dedos para aproximar. Soltar depois de arrastar mantém você no lugar. Para viajar, toque no nome do local ou escolha na lista **Destinos**.
+
+O mapa e a lista mostram os atalhos do seu personagem para terreno, casa ou apartamento. A Casa 10 aparece para os donos dela. As abas **Casa: térreo** e **Casa: andar de cima** aparecem quando você tem um sobrado pronto.
+
 ## Conversar
+
+Para pedir dicas sobre a cidade, procure [Hanshin](hanshin.md) no banco perto da praça ou no Royal Parc 104.
 
 - **Com pessoas:** a voz alcança só quem está perto, no mesmo ambiente.
 - **Com moradores:** clique na pessoa e escolha Conversar.
@@ -70,6 +80,8 @@ A Lani é o pet da família da casa 10 do Hanami. Quem é da casa leva a Lani pa
 5. Qualquer um dos dois pode terminar quando quiser. As alianças voltam para quem comprou.
 
 ## Conta no site
+
+Se abrir a mesma conta em outra aba ou aparelho, a tela anterior pausa. O personagem e os pets aparecem uma vez só. Duas contas diferentes podem usar o mesmo apelido.
 
 Para jogar, você cria uma conta com usuário e PIN, ou entra com o Google. Quem já tem conta liga o Google em Opções, Sua conta. O personagem, as moedas, as missões e a carreira voltam em qualquer aparelho. Quem esquece o PIN toca em “Esqueci o PIN” na tela de entrar, e quem cuida do jogo passa um PIN provisório.
 

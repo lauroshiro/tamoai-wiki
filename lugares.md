@@ -14,7 +14,7 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 
 | Lugar | O que fazer | Quem contrata |
 | --- | --- | --- |
-| Pracinha | Fonte dos desejos, pipoca, balanço, escorregador, rampa de skate, xadrez e damas | Motorista de ônibus |
+| Pracinha | [Hanshin](hanshin.md) perto do terminal, fonte dos desejos, pipoca, balanço, escorregador, rampa de skate, xadrez e damas | Motorista de ônibus |
 | Biblioteca | Ler livrinhos por tema, sentar na lareira, girar o globo | Atendente |
 | Catedral reformada | Ver os vitrais, ouvir o órgão, conversar com o Pastor Augusto e assistir ao culto, a cada 5 minutos, com a igreja cheia |  |
 | burgerQueen | Pedir no balcão ou no totem, brincar na piscina de bolinhas e no pula-pula | Atendente, cozinheiro, gerente de loja |
@@ -45,15 +45,15 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | Camp Luz (estádio) | Bater e defender pênaltis | Atendente, médico |
 | UFL (faculdade) | Estudar e fazer provas | Professor, professor de língua estrangeira, médico, atendente, astronauta |
 | WorkWe (coworking) | Trabalhar em profissões de computador | Assistente virtual, analista de dados, engenheiro de software, engenheiro, product designer, arquiteto, advogado, professor de língua estrangeira |
-| Topstop | Comprar móveis e decoração em cinco andares: sala e jantar, quarto e luzes, plantas e objetos, quadros e tapetes, paredes e festa | Vendedor, atendente, gerente de loja, arquiteto |
-| MeloyRerlin | Comprar em quatro andares, um por departamento: jardim e obra no térreo, cozinha no 1º, eletros no 2º e banheiro no 3º, com escada rolante | Vendedor, atendente, gerente de loja, engenheiro, arquiteto, jardineiro, artesão |
+| Topstop | Comprar móveis e decoração em cinco andares: sala e jantar, quarto e luzes, plantas e objetos, [galeria de quadros e tapetes](catalogo.md), paredes e festa | Vendedor, atendente, gerente de loja, arquiteto |
+| MeloyRerlin | [Seis andares](casa.md) com jardim e obra no térreo, cozinha no 1º, eletros no 2º, banheiro no 3º, cozinha e serviço no 4º, pisos e marcenaria no 5º | Vendedor, atendente, gerente de loja, engenheiro, arquiteto, jardineiro, artesão |
 
 ## Passeios
 
 | Lugar | Onde fica | O que fazer | Quem contrata |
 | --- | --- | --- | --- |
 | Praia | Ponta leste da Orla | Surfar, fazer castelo, catar conchinhas, cavar o X na areia | Salva-vidas, vendedor, fotógrafo |
-| Parque de diversões | Pelo Mapa | Roda-gigante, montanha-russa, carrossel, marreta da força, tiro aos patinhos, argolas, bate-bate, máquina de pelúcia; cada atração tem um minigame, normal ou radical | Atendente, fotógrafo, mecânico |
+| Parque de diversões | Avenida dos Ipês, trilha das lojas ou Mapa. Ao sul fica a Orla do parque. | Roda-gigante, montanha-russa, carrossel, marreta da força, tiro aos patinhos, argolas, bate-bate, máquina de pelúcia; cada atração tem um minigame, normal ou radical | Atendente, fotógrafo, mecânico |
 | Zoológico | Entre a pracinha e a orla | Ver 26 bichos, andar de trenzinho, completar o caderno, jogar um minigame para cada bicho | Cuidador de animais, veterinário, atendente, fotógrafo, jardineiro, motorista de ônibus |
 | Lago | Ao lado do Bosque | Pescar 22 achados no píer | Salva-vidas |
 | Bosque | Entre o lago e o camping | Achar o esquilo Paçoca, visitar a casa na árvore |  |
@@ -69,14 +69,14 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 
 |   |   |
 | --- | --- |
-| ![Pracinha](imagens/lugares/pracinha.webp)<br>**Pracinha** | ![Avenida da Diversão](imagens/lugares/avenida.webp)<br>**Avenida da Diversão** |
+| ![Pracinha](imagens/guia/mundi.png)<br>**Pracinha** | ![Avenida da Diversão](imagens/lugares/avenida.webp)<br>**Avenida da Diversão** |
 | ![Rua das Delícias](imagens/lugares/delicias.webp)<br>**Rua das Delícias** | ![Condomínio Hanami](imagens/lugares/hanami.webp)<br>**Condomínio Hanami** |
 
 ### Passeios
 
 |   |   |
 | --- | --- |
-| ![Praia](imagens/lugares/praia.webp)<br>**Praia** | ![Parque de diversões](imagens/lugares/parque.webp)<br>**Parque de diversões** |
+| ![Praia](imagens/lugares/praia.webp)<br>**Praia** | ![Parque de diversões](imagens/guia/tamoai-verao-orla.png)<br>**Parque de diversões** |
 | ![Zoológico](imagens/lugares/zoo.webp)<br>**Zoológico** | ![Lago](imagens/lugares/lago.webp)<br>**Lago** |
 | ![Bosque](imagens/lugares/bosque.webp)<br>**Bosque** | ![Casa na árvore](imagens/lugares/arvore.webp)<br>**Casa na árvore** |
 | ![Camping](imagens/lugares/camping.webp)<br>**Camping** | ![Vila de Natal](imagens/lugares/natal.webp)<br>**Vila de Natal** |
@@ -135,6 +135,8 @@ A vila do norte muda de tema com o ano: Sakuras, Páscoa, Festa Junina, Lanterna
 ## Guarda-roupa
 
 A roupa é livre ao criar o personagem. Depois, roupa nova se compra na Loja de roupas, na Rua das Delícias, e fica no guarda-roupa. Cada peça é comprada em uma cor. Rosto, cabelo e corpo continuam livres.
+
+![Peças de roupa da Raza](imagens/guia/roupas.png)
 
 ## Strikeland
 

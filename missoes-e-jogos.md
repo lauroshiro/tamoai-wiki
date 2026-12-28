@@ -34,16 +34,20 @@ Sempre há três pedidos da cidade, sem prazo. Quando você termina um, chega ou
 
 ## Missões dos moradores
 
-Quem tem uma missão para dar aparece com um sinal amarelo no nome. Clique na pessoa e escolha Missão. As pistas ficam no botão do pergaminho.
+Quem tem uma missão para dar aparece com um sinal amarelo no nome. Clique na pessoa e escolha Missão. Leia o pedido e escolha Aceitar ou Recusar. Se recusar, você pode conversar de novo e aceitar mais tarde. As pistas ficam no botão do pergaminho.
+
+<img src="imagens/guia/convite-lurdes.png" width="290" alt="Dona Lurdes explica o pedido antes de você aceitar ou recusar">
+
+O progresso de missões iniciadas em versões anteriores continua valendo. Para os pedidos com estrela verde, veja [como coletar objetos no trabalho](carreira.md#pedidos-da-sua-profissão).
 
 | Missão | Quem dá | Onde está | Prêmio (moedas) |
 | --- | --- | --- | --- |
-| Os enigmas do Haiku | Haiku | Pracinha | 160 |
+| Os enigmas do Hanshin | [Hanshin](hanshin.md) | Pracinha | 160 |
 | Os três bilhetes | Magda | Avenida da Diversão | 120 |
 | A receita perdida | Seu Nilo | Rua das Delícias | 120 |
 | O álbum da Íris | Íris | Pracinha | 100 |
 | A carta mais comprida | Cacau | Rua das Delícias | 100 |
-| O osso da Lani | Bento | Pracinha | 80 |
+| A concha dourada | Bento | Pracinha | 80 |
 | Cadê o patinho? | Binho | Campina | 80 |
 | O novelo fujão | Dona Lurdes | Pracinha | 60 |
 | Pipoca sem manteiga | Seu Zeca | Pracinha | 60 |
@@ -53,9 +57,9 @@ Quem tem uma missão para dar aparece com um sinal amarelo no nome. Clique na pe
 
 Abra só a missão em que você travou.
 
-<details><summary>Os enigmas do Haiku</summary>
+<details><summary>Os enigmas do Hanshin</summary>
 
-Visite o Boliche, o Museu e o Camping. Depois volte ao Haiku.
+Visite o Boliche, o Museu e o Camping. Depois volte ao Hanshin.
 
 </details>
 
@@ -83,9 +87,9 @@ Entregue a carta ao Papai Noel, na Vila de Natal, e conte a resposta para a Caca
 
 </details>
 
-<details><summary>O osso da Lani</summary>
+<details><summary>A concha dourada</summary>
 
-O osso dourado está na Praia. Depois de pegar, chame a Lani e entregue.
+Procure a concha dourada na areia da Praia e leve ao Bento na Pracinha.
 
 </details>
 

@@ -11,6 +11,14 @@ São 80 apartamentos em dois prédios de dez andares, com quatro por andar. Dá 
 
 Entre no saguão, chame o elevador e escolha o andar. Os vagos aparecem mobiliados, para você ver a planta por dentro.
 
+## Como comparar as plantas
+
+Na lista do prédio, use **Por andar** para ver a planta junto do número de cada apartamento. Se já sabe quantos quartos quer, escolha **Por planta**. Assim dá para comparar os preços do mesmo modelo em vários andares antes de visitar. Toque no número para conhecer o imóvel.
+
+| Por andar | Por planta |
+| --- | --- |
+| <img src="imagens/guia/listagem-cel.png" alt="Lista por andar no Royal Parc" width="290"> | <img src="imagens/guia/plantas-cel.png" alt="Apartamentos agrupados por planta" width="290"> |
+
 ## A vista
 
 Do El Meridiano se vê o mar e o condomínio Hanami; do Royal Parc, a serra nevada, o parque e a catedral. A vista muda com o horário (manhã, dia, tardezinha e noite) e, quanto mais alto o andar, menor fica a cidade.
@@ -46,6 +54,6 @@ Valores em moedas. O aluguel é por dia em que você joga. A compra sobe 4% por 
 Doze moradores da cidade têm casa nos prédios, e a porta deles está sempre aberta.
 
 - **El Meridiano:** Dona Lurdes (11), Odair (14), Seu Zeca (24), Bento (52), Zulmira (73) e Professor Dirceu (92).
-- **Royal Parc:** Neide (12), Chef Kenji (34), Íris (41), Suzi (63), Reitora Aurora (82) e Haiku (104).
+- **Royal Parc:** Neide (12), Chef Kenji (34), Íris (41), Suzi (63), Reitora Aurora (82) e [Hanshin](hanshin.md) (104).
 
 ![Apartamento do Royal Parc à noite](imagens/lugares/apartamento-royal-parc-noite.webp)

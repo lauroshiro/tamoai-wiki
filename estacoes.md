@@ -2,6 +2,14 @@
 
 Lumīnara muda sozinha: há quatro estações, uma por semana, e o tempo vira a cada meia hora, igual para todo mundo. No botão do sol, em “Tempo e estação”, você escolhe outra estação ou outro tempo só para a sua tela.
 
+## Inverno na orla
+
+A neve vai rareando perto do mar. A areia e os caminhos do zoológico ficam livres da cobertura de neve da estação. Para comparar, abra **Tempo e estação** no botão do sol.
+
+| Verão | Inverno |
+| --- | --- |
+| ![Orla no verão](imagens/guia/tamoai-verao.png) | ![Orla no inverno](imagens/guia/tamoai-inverno.png) |
+
 ## A pracinha em cada estação
 
 |   |   |

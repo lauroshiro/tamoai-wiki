@@ -6,7 +6,9 @@ O tamoAI é uma cidade em pixels onde você trabalha, estuda, monta a sua casa, 
 
 **[Jogar agora](https://tamoai.kenshiro-analytics.workers.dev/)**: abre no navegador, no computador ou no celular, sem instalar nada. Se quiser, instale como app. Crie um usuário e um PIN, ou entre com o Google.
 
-![A pracinha de Lumīnara, com a fonte, a biblioteca, a catedral e a montanha-russa](imagens/lugares/pracinha.webp)
+**[Novidades da 3.16.0](novidades.md)** · [Conversar com Hanshin](hanshin.md) · [Comparar apartamentos](apartamentos.md) · [Consultar preços de móveis](catalogo.md)
+
+![Avenida dos Ipês, parque de diversões, orla e praça](imagens/guia/mundi.png)
 
 De perto, é assim que você joga: ande, sente, converse por texto ou voz e fale com os moradores.
 
@@ -16,7 +18,7 @@ De perto, é assim que você joga: ande, sente, converse por texto ou voz e fale
 
 |   |   |
 | --- | --- |
-| ![Parque de diversões](imagens/lugares/parque.webp)<br>**Parque de diversões**<br>Dez atrações, cada uma com o seu minigame. | ![Praia](imagens/lugares/praia.webp)<br>**Praia**<br>Surfe, castelo de areia e conchinhas. |
+| ![Parque de diversões](imagens/guia/tamoai-trilhas.png)<br>**Parque de diversões**<br>Dez atrações, cada uma com o seu minigame. | ![Praia](imagens/lugares/praia.webp)<br>**Praia**<br>Surfe, castelo de areia e conchinhas. |
 | ![Rua das Delícias](imagens/lugares/delicias.webp)<br>**Rua das Delícias**<br>Padaria, sorveteria, japonês e pizzaria. | ![Bosque](imagens/lugares/bosque.webp)<br>**Bosque**<br>Tem uma casa na árvore, e ela pede senha. |
 | ![Camping](imagens/lugares/camping.webp)<br>**Camping**<br>Fogueira, violão e marshmallow. | ![Zoológico](imagens/lugares/zoo.webp)<br>**Zoológico**<br>Um minigame para cada bicho. |
 
@@ -79,7 +81,7 @@ E dá para levar um destes para passear. [Conheça os pets](pets.md).
 ## Como começar
 
 1. Monte o seu personagem. Você começa com 100 moedas, sem experiência e sem diploma.
-2. Na pracinha, procure quem tem sinal amarelo no nome e faça as primeiras missões.
+2. Procure o sinal amarelo na pracinha. Ouça o pedido do morador e toque em **Aceitar** para começar a missão.
 3. Vá a qualquer loja, fale com quem atende e jogue o seu primeiro turno.
 4. Junte moedas para um curso da Faculdade. O mais barato custa 50 por semestre.
 5. Com o salário maior, vá ao condomínio Hanami: compre um terreno para construir, ou alugue ou compre uma casa pronta.
@@ -96,12 +98,16 @@ Os preços imitam o dólar: um lanche custa o preço americano, e casa, carro e 
 
 ## O mapa
 
+Abra o [Mundinho](controles.md#mapa-da-ilha) para viajar. O parque fica na Avenida dos Ipês, a caminho do Hanami.
+
 ![A ilha do tamoAI vista de cima](imagens/mapa.webp)
 
 ## Páginas
 
 | Página | O que tem |
 | --- | --- |
+| [Hanshin, o Sábio](hanshin.md) | Onde encontrá-lo, como pedir dicas e quando a IA responde |
+| [Catálogo de móveis](catalogo.md) | Preços por modelo e fotos das coleções |
 | [Carreira](carreira.md) | As 25 profissões, os salários, os 125 minigames e como subir rápido |
 | [Faculdade](faculdade.md) | Cursos, preços, provas e descontos |
 | [Pets](pets.md) | Pets para adotar, personalizar e aquários |
@@ -119,7 +125,7 @@ Os preços imitam o dólar: um lanche custa o preço americano, e casa, carro e 
 
 Aqui ficam o guia, as imagens e as novidades do jogo. O código do tamoAI é privado.
 
-Este wiki descreve a versão 3.14.1.
+Esta wiki acompanha a versão [3.16.0](novidades.md).
 
 Textos e imagens do tamoAI: todos os direitos reservados.
 

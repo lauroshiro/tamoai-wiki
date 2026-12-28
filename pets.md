@@ -4,6 +4,12 @@ No Pet shop dá para adotar 24 pets. Um passeia com você, e todo mundo vê. Os 
 
 ![Os 24 pets](imagens/lugares/pets.webp)
 
+## Passear com um pet compartilhado
+
+Quando um pet tem dois tutores, ele aparece para ambos em **Meus pets**. Quem chamou por último leva o bichinho. Ele mantém o mesmo nome e visual e acompanha você na escada rolante, no degrau de trás.
+
+Toque na casinha de cachorro para descobrir quais pets moram ali.
+
 ## Quem dá para adotar
 
 | Grupo | Pets | Preço em moedas |

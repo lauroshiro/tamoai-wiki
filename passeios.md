@@ -19,6 +19,20 @@ São 39 jogos, abertos a todo mundo, sem precisar de emprego. No Parque, dá par
 
 ## Parque de diversões
 
+Siga pela Avenida dos Ipês em direção ao Hanami ou pegue a trilha ao lado da MeloyRerlin. Também dá para escolher **Parque de diversões** no mapa. Ao sul dos brinquedos, o calçadão acompanha a praia.
+
+![Trilha entre as lojas e o parque](imagens/guia/tamoai-trilhas.png)
+
+<details><summary>Prévia da curva da praia junto ao Hanami</summary>
+
+| Antes | Prévia ao entardecer |
+| --- | --- |
+| ![Encontro da água com a areia antes do ajuste](imagens/guia/orla-antes.png) | ![Curva da orla no inverno](imagens/guia/orla-final.png) |
+
+![Prévia da mesma curva durante o dia](imagens/guia/orla-dia.png)
+
+</details>
+
 |   |   |   |
 | --- | --- | --- |
 | ![Freio da roda](imagens/passeios/roda.webp)<br>**Freio da roda**<br>Roda-gigante. Toque para frear. A cabine que pisca tem que parar em cima da plataforma. Ela ainda anda um pouco depois do freio. | ![Pé no freio](imagens/passeios/russa.webp)<br>**Pé no freio**<br>Montanha-russa. Segure para acelerar e solte para frear. Pegue as moedas, mas chegue devagar nos trilhos laranja: rápido demais, o carrinho voa. | ![Pega a argola](imagens/passeios/carrossel.webp)<br>**Pega a argola**<br>Carrossel. O cavalo sobe e desce. Toque quando a argola passar bem na altura da sua mão. |

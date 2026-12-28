@@ -57,15 +57,31 @@ A piscina custa 6.600: 2.400 do buraco e 4.200 do azulejo e da água. Terreno, d
 - **Espelhar:** na casa ampliada, vira a planta por dentro ou troca os lados da porta, de graça e com os móveis.
 - **Varanda externa:** o andar de cima da casa ampliada pode ter varanda para fora, de graça.
 - **Quintal:** custa 3.000 moedas, em volta da casa ampliada, com cerca, portão, caminho, entrada de carro, árvores, flores e fogueira com bancos.
-- **Paredes e pisos:** cada cômodo pode ter a sua parede (25 opções) e o seu piso (18 opções), de graça. Na casa alugada, a cor vale para a casa toda.
+- **Paredes e pisos:** cada cômodo pode ter a sua parede (25 opções) e o seu piso (43 opções), de graça. Na casa alugada, a cor vale para a casa toda.
 - **Mudar a fachada:** monte a frente em peças (volumes, lajes, pilares, muros, pergolados, janelas, painéis, portões, luzes, floreiras e pisos) ou comece de um dos oito modelos, entre eles a casa da família. Mover, pintar e tirar é de graça; só se paga peça nova.
 - **Ver como vai ficar:** mostra a casa pronta antes da obra.
 
 O jogo mostra o preço de cada mudança antes de cobrar.
 
+## Como trocar o piso
+
+1. No 5º andar da MeloyRerlin, toque nas amostras para comparar os 43 pisos. Os acabamentos são gratuitos. Você pode escolher direto em casa.
+2. Abra **Minha casa → Paredes e pisos**. Na casa construída, escolha o cômodo. Na alugada, a escolha vale para a casa inteira.
+3. Se você é dono da Casa 10, **Escolher para casa 10** na loja abre o painel com a amostra selecionada. Confira a prévia e toque em **Aplicar**. A mudança vale para os dois andares. Repita para paredes, portas ou janelas. Para desfazer só uma escolha, selecione **Original** naquela linha e aplique.
+
+<details><summary>Ver as 43 amostras, do mármore Carrara à madeira mel</summary>
+
+![Mostruário de pisos da MeloyRerlin](imagens/guia/pisos.png)
+
+</details>
+
 ## Móveis e decoração
 
-O que você compra fica guardado até ser colocado. Para virar uma peça, toque nela enquanto arruma a casa e escolha Girar.
+O que você compra fica guardado até ser colocado. Para virar uma peça, toque nela enquanto arruma a casa e use **Girar** para percorrer as quatro direções. Confira a posição e toque em **Colocar**. Um quadro precisa de parede livre.
+
+Na Casa 10, entre no andar que quer mudar e abra **Minha casa → Móveis e jardim → Arrumar a casa**. Selecione uma peça para reposicionar. Quando a opção **Guardar** estiver disponível, você também pode retirá-la do ambiente.
+
+[Consulte os preços de 135 peças por modelo](catalogo.md), incluindo a galeria do 3º andar da Topstop.
 
 Nas lojas, tocar em um produto mostra o nome, o valor e quantas moedas você tem. Só depois do “Comprar” as moedas saem.
 
@@ -90,9 +106,11 @@ São cinco andares, cada um com oito ambientes montados. Ao lado do elevador há
 
 Luzes, velas e neons acendem e apagam. O gato da sorte, o pêndulo, o cuco e a ampulheta se mexem.
 
-### MeloyRerlin: cozinha, banheiro e jardim
+### MeloyRerlin
 
-Cada departamento fica em um andar. O elevador, no fundo da loja, leva a todos.
+O elevador ao fundo dá acesso aos seis pisos da loja. Jardim e obra ficam no térreo, cozinha no 1º, eletros no 2º e banheiro no 3º. No 4º você encontra cozinha e serviço. No 5º ficam pisos e marcenaria. Veja o [catálogo dos novos andares](catalogo.md).
+
+Alguns preços dos primeiros departamentos estão na tabela abaixo.
 
 | Seção | Peças e preços |
 | --- | --- |
@@ -100,6 +118,20 @@ Cada departamento fica em um andar. O elevador, no fundo da loja, leva a todos.
 | Banheiro | Vaso sanitário 30, pia de banheiro 45, chuveiro 90, banheira 180, lavabo de mármore 65, pia dupla 90, bancada com pia 60, chuveiro duplo 160, vidro de box 12, piso de box 10 |
 | Eletros | TV com rack 75, máquina de lavar 85, tanque e bancada 30, ventilador 6, luminária de teto baixo 9, ar-condicionado 60, armário baixo 40, TV de parede 70 |
 | Jardim | Árvore de sombra 35, ipê-rosa 45, pinheiro 30, palmeira 60, canteiros (rosa, amarelo, lilás) 8, arbusto 5, caminho de pedra 3, cerca branca 4, banco de jardim 22, lampião 40, espreguiçadeira 18, churrasqueira 140, fogueira 45, casinha de cachorro 18, fonte 95, gnomo 3, mesa com guarda-sol 38, deck de madeira grande 48, deck de madeira 12, passarela de madeira 40, círculo de pedrisco 8, oliveira 50, lavanda 5, tronco de sentar 9, tronco com manta vermelha 12, tronco com manta verde 12, casinha do gás 14, balizador 8 |
+
+### Como instalar uma torneira
+
+1. Compre a torneira na seção de banheiro da MeloyRerlin. Cada unidade serve para uma cuba.
+2. Ao arrumar os móveis, selecione a **pia** de cozinha ou banheiro. O menu **Torneira** aparece nas peças compatíveis. Numa pia dupla, escolha **Cuba 1** e **Cuba 2** separadamente. Para usar o mesmo modelo nas duas, tenha duas unidades.
+3. Confira a posição com **Girar** e confirme com **Colocar**. Se voltar à torneira original, a avulsa retorna ao estoque.
+
+![Exemplos de pias com uma ou duas torneiras](imagens/guia/bicas.png)
+
+<details><summary>Ver as pias montadas em quatro direções</summary>
+
+![Três pias com torneiras instaladas em quatro direções](imagens/guia/vistas.png)
+
+</details>
 
 ### Vender o que você comprou
 

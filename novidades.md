@@ -2,6 +2,53 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.16.0 · Da pracinha à orla
+
+_28/12/2026_
+
+- O parque de diversões mudou para a Avenida dos Ipês e ganhou uma orla. A pracinha cresceu até o calçadão. Arraste o mapa e use a roda do mouse para aproximar.
+- Hanshin conserta um banco perto da praça e também recebe visitas no Royal Parc 104. Você pode usar o guia local ou, se tiver pelo menos 18 anos, ativar a IA na conversa.
+- Ouça o pedido antes de aceitar uma missão. Nos trabalhos, procure o brilho dourado e interaja com o objeto. O progresso das missões antigas continua valendo.
+- A MeloyRerlin ganhou dois andares e a Topstop ganhou uma galeria. Na casa 10, abra Minha casa para trocar os acabamentos.
+- Nos prédios, compare os apartamentos por andar ou por planta. No mapa, os atalhos de moradia acompanham os imóveis do seu personagem.
+- A trilha das lojas chega ao parque. No inverno, a neve diminui perto da praia e a areia continua à vista.
+
+## 3.15.0 · A câmera no mouse
+
+_28/12/2026_
+
+- No computador, role a rodinha do mouse para aproximar e afastar a vista.
+- Dentro dos lugares, aperte a rodinha e arraste para o lado para girar a vista. Continue arrastando para dar a volta inteira.
+- O botão do dash agora mostra alguém correndo.
+
+## 3.14.5 · Pet com dois tutores
+
+_28/12/2026_
+
+- O pet compartilhado aparece para os dois tutores. Quem chamou por último leva para passear. O nome e o visual são os mesmos para os dois.
+
+## 3.14.4 · Uma conta, um personagem
+
+_28/12/2026_
+
+- Ao abrir a mesma conta em outro aparelho ou aba, o jogo pausa na tela anterior. Seu personagem e seus pets aparecem uma vez só.
+
+## 3.14.3 · De quem é a casinha?
+
+_28/12/2026_
+
+- A casinha de cachorro agora mostra o nome dos pets que moram na casa quando você clica nela. Dá também para ler a plaquinha.
+- O banco de jardim fica no lugar certo quando você gira a casa ou a loja, e quem senta nele não fica mais no encosto. Os canteiros também foram arrumados.
+
+## 3.14.2 · Cada coisa no seu lugar
+
+_28/12/2026_
+
+- Seu pet agora sobe e desce a escada rolante com você, parado no degrau de trás.
+- Dá para duas pessoas dormirem na mesma cama, mesmo quando ela está encostada na parede.
+- Nos apartamentos, as cadeiras ficam viradas para a mesa, e o espelho da pia e o chuveiro não flutuam mais quando a parede desce.
+- Na espreguiçadeira, você senta no assento, e não no encosto.
+
 ## 3.14.1 · Som em Opções
 
 _28/12/2026_

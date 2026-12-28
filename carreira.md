@@ -22,7 +22,7 @@ Você tem um emprego e só trabalha onde contratam a sua profissão. As tabelas 
 - **Trocar de emprego:** faça o mesmo em um lugar que contrata a profissão nova. O jogo pergunta antes de trocar.
 - **Voltar:** a experiência da profissão antiga fica guardada, e você continua do mesmo cargo.
 
-Na dúvida, pergunte ao Haiku, na pracinha: “Onde eu posso trabalhar?”.
+Na dúvida, pergunte ao [Hanshin](hanshin.md), na pracinha: “Onde eu posso trabalhar?”.
 
 ## Como funciona um turno
 
@@ -168,7 +168,7 @@ São 125 minigames, cinco por profissão. Eles se revezam a cada turno e ficam m
 Quem tem emprego recebe pedidos feitos só para a sua profissão. O primeiro chega cerca de um minuto depois de entrar, e outro aparece uns três minutos depois de cada entrega.
 
 1. Um morador da pracinha, da Rua das Delícias ou da Avenida aparece com uma estrela verde no nome. Converse e aceite.
-2. Busque o que falta no lugar que ele disser. O painel de Missões mostra o lugar, com um botão para ir.
+2. Abra **Missões** e use o botão para ir ao destino. Lá dentro, procure o objeto com brilho dourado e interaja com ele para fazer a coleta. Por exemplo, no pedido **Painel para todos**, o analista de dados precisa procurar as planilhas dentro do WorkWe.
 3. Volte e faça o trabalho. Errar não custa nada: a tela diz o que ainda não combina.
 
 Cada pedido paga dois turnos do seu salário e 60 de experiência. As pistas mudam a cada vez.
