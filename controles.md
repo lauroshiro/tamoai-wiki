@@ -16,7 +16,7 @@ No computador, quase tudo tem uma tecla. No celular, encoste o dedo em qualquer 
 
 ## Gestos
 
-No celular, eles ficam no botão Gestos.
+No celular e no computador, eles ficam na mãozinha, no canto da tela. No computador, cada botão mostra a sua tecla, e G abre e fecha.
 
 | Gesto | Tecla |
 | --- | --- |
@@ -43,7 +43,7 @@ No celular, ficam à mão só o microfone e a conversa. Os outros botões estão
 - **Microfone:** fala por voz com quem está perto.
 - **Balãozinho:** conversa.
 - **Casinha:** a lista dos seus imóveis. Um toque leva você até lá na hora. No celular, fica no Menu.
-- **Engrenagem:** velocidade, joystick, lado dos botões de gestos, mini mapa, zoom, nomes, filtro da conversa e conta.
+- **Engrenagem:** velocidade, joystick, lado dos botões de gestos, mini mapa, zoom, nomes e conta. Links, contatos e palavrões são escondidos sempre.
 - **Trilha:** troca a música. Na opção Do lugar, cada ambiente toca a sua.
 
 A placa do canto de cima mostra quantas pessoas estão online. Toque nela para ver a lista e ir até alguém. Para silenciar, toque em “Ver lista completa”.

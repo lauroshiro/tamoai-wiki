@@ -2,6 +2,29 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.12.4 · Gestos à vista no computador
+
+_28/12/2026_
+
+- A mãozinha dos gestos agora aparece também no computador. Cada botão mostra o nome do gesto e a tecla dele; G abre e fecha.
+- O tutorial ganhou um passo sobre os gestos.
+- Prefere a tela limpa? Desligue em Opções, em “Botões de gestos”.
+
+## 3.12.3 · Conversa sem palavrões
+
+_28/12/2026_
+
+- Palavrões agora são escondidos sempre, para todo mundo: na conversa, no WhatsUp, nos apelidos, nas cartinhas e nos quadros do museu.
+- A opção de ligar e desligar o filtro saiu. Links e contatos também continuam escondidos.
+
+## 3.12.2 · Um tutorial para aprender andando
+
+_28/12/2026_
+
+- Quem chega à cidade agora anda de verdade no tutorial: no celular, o joystick aparece embaixo do dedo; no computador, valem as setas e o clique no chão.
+- O tutorial mostra onde as Missões ficam no menu e abre o mapa no final.
+- Se a página recarregar no meio, o tutorial volta. Para rever, abra Missões e toque em “Ver o mini tutorial”.
+
 ## 3.12.1 · Seu personagem mora na sua conta
 
 _28/12/2026_
