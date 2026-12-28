@@ -1,0 +1,91 @@
+# Controles e convivência
+
+No computador, quase tudo tem uma tecla. No celular, encoste o dedo em qualquer lugar e arraste: o joystick aparece ali. Um toque rápido usa objetos e fala com pessoas. Com dois dedos juntos, a câmera passeia e o personagem fica parado; um passo, ou o botão “Voltar para mim”, traz a câmera de volta. Afastar ou juntar os dedos dá zoom no jogo e, em lugar fechado, girar os dois em sentidos opostos mostra o outro lado. O botão do cadeado tranca o personagem no lugar: aí o joystick, ou as setas, movem a câmera, o que ajuda a arrumar a casa. O mapa do mundo tem zoom, com os botões + e − ou com dois dedos. Em todo lugar fechado (casa, apartamento, lojas, restaurantes, cinema, faculdade), o botão da seta em círculo, ao lado do + e do −, gira a vista: são quatro lados, um por toque; serve também para arrumar os móveis.
+
+## Andar e agir
+
+| Ação | Computador | Celular |
+| --- | --- | --- |
+| Andar | Setas, W A S D ou clique no chão | Arraste o dedo em qualquer lugar da tela |
+| Correr | Segure Shift | Escolha a velocidade em Opções |
+| Dash | Espaço | Botão Dash |
+| Usar o que está perto | Tecla E, ou clique no objeto | Toque no objeto |
+| Usar o item da mão | I (segure para acabar com tudo) | Botão do item |
+| Trabalhar | T | Botão da maleta, sempre perto dos gestos; acende onde dá para trabalhar e, com cadeado, mostra a Carreira ou as vagas do lugar |
+| Conversar | Enter abre e envia; Enter vazio fecha | Botão do balãozinho |
+
+## Gestos
+
+No celular, eles ficam no botão Gestos.
+
+| Gesto | Tecla |
+| --- | --- |
+| Joia, ou high-five se segurar perto de alguém | J |
+| Bater continência | F |
+| Coração coreano, sem ninguém por perto | B |
+| Soco de luva | P |
+| Sim | Y |
+| Não | N |
+| Cumprimentar quem está perto | B |
+
+O cumprimento da tecla B muda com a dupla. Crianças brincam de adoleta, avós fazem cafuné e a família se abraça.
+
+## Botões do alto da tela
+
+No celular, ficam à mão só o microfone e a conversa. Os outros botões estão no Menu, o botão de três riscos, com o nome de cada um.
+
+- **Mundinho:** mapa da ilha, com viagem na hora.
+- **Pergaminho:** pistas das missões abertas e lista das completas.
+- **Livro vermelho:** seus dados, placares e medalhas. Lá dentro, "Rever a chegada de ônibus" mostra a historinha de quem chega à cidade.
+- **Maleta:** carreira, vagas, faculdade e marcos.
+- **Sol ou lua:** fixa manhã, dia, tardezinha ou noite. Sem fixar, o jogo segue o relógio do aparelho.
+- **Carinha:** muda o visual do personagem.
+- **Microfone:** fala por voz com quem está perto.
+- **Balãozinho:** conversa.
+- **Casinha:** a lista dos seus imóveis. Um toque leva você até lá na hora. No celular, fica no Menu.
+- **Engrenagem:** velocidade, joystick, lado dos botões de gestos, mini mapa, zoom, nomes, filtro da conversa e conta.
+- **Trilha:** troca a música. Na opção Do lugar, cada ambiente toca a sua.
+
+A placa do canto de cima mostra quantas pessoas estão online. Toque nela para ver a lista e ir até alguém. Para silenciar, toque em “Ver lista completa”.
+
+## Conversar
+
+- **Com pessoas:** a voz alcança só quem está perto, no mesmo ambiente.
+- **Com moradores:** clique na pessoa e escolha Conversar.
+- **Pausa:** escreva `/afk` e o personagem dorme. Ande ou repita o comando para acordar.
+- **WhatsUp:** conversa privada em grupos de até 10 pessoas. Quando chega mensagem, o botão da conversa vira o do WhatsUp e mostra quantas mensagens são e em quantas conversas.
+
+## Lani
+
+A Lani é a golden da casa. Escreva “lani, vem!”, “senta”, “deita” ou “pega a bola” na conversa, ou clique nela. No Pet shop dá para dar banho, o que rende 24 moedas, e escolher roupinhas.
+
+## Namoro
+
+1. Toque na pessoa e escolha “Pedir em namoro”. Ela pode aceitar ou recusar.
+2. O casal dá as mãos para andar junto. Entre adultos, a tecla B vira beijo.
+3. Dois adultos que namoram podem se casar. Um compra o par de alianças na Virava, toca no outro e escolhe “Pedir em casamento”.
+4. Com o sim, os dois ficam noivos e usam a aliança. Juntos no mesmo lugar, escolhem “Casar agora”. Na Catedral, o Pastor Augusto celebra.
+5. Qualquer um dos dois pode terminar quando quiser. As alianças voltam para quem comprou.
+
+## Conta no site
+
+Para jogar, você cria uma conta com usuário e PIN, ou entra com o Google. Quem já tem conta liga o Google em Opções, Sua conta. O personagem, as moedas, as missões e a carreira voltam em qualquer aparelho. Quem esquece o PIN toca em “Esqueci o PIN” na tela de entrar, e quem cuida do jogo passa um PIN provisório.
+
+## Cadeira de rodas
+
+No botão da carinha, em Cadeira, escolha o modelo (manual, esportiva ou motorizada) e a cor. A cadeira vai a todos os lugares, na mesma velocidade de quem anda.
+
+![Subindo a escada com os foguetinhos](imagens/cadeira-de-rodas.webp)
+
+- **Dash e escada:** ela acende dois foguetinhos atrás.
+- **Sofá, banco e cama:** o personagem passa para o assento, e a cadeira espera ao lado.
+
+[Voltar ao início do wiki](README.md)
+
+## Estações e clima
+
+Há quatro estações, uma por semana, começando pelo inverno em 28/12. O tempo muda a cada meia hora, igual para todo mundo. O botão do sol permite escolher outra estação.
+
+## Troféus, gestos e AFK
+
+Quem chega longe nas faculdades e nas carreiras ganha troféus. Todo gesto tem sua tecla de atalho, e há um botão para ficar AFK.

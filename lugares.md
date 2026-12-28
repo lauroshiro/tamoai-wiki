@@ -1,0 +1,99 @@
+# Lugares
+
+A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar. Com pressa, abra o Mapa e toque em um lugar: você aparece lá na hora.
+
+## Como a ilha se divide
+
+- **Norte:** Serra Gelada, Mirante da neve, Pinheiral nevado e Vila de Natal.
+- **Centro:** pracinha, ponto de ônibus, Avenida da Diversão e Rua das Delícias.
+- **Oeste:** condomínio Hanami, com a casa da família, quatro casas prontas, cinco terrenos e a Geep.
+- **Entre o centro e a praia:** Campina dos patos, Pomar, Campo da colina, Vale verde, lago, bosque e camping.
+- **Sul:** a Orla, de ponta a ponta, com a Praia no leste.
+
+## Pracinha e arredores
+
+| Lugar | O que fazer | Quem contrata |
+| --- | --- | --- |
+| Pracinha | Fonte dos desejos, pipoca, balanço, escorregador, rampa de skate, xadrez e damas | Motorista de ônibus |
+| Biblioteca | Ler livrinhos por tema, sentar na lareira, girar o globo | Atendente |
+| Catedral reformada | Ver os vitrais, ouvir o órgão, conversar com o Pastor Augusto e assistir ao culto, a cada 5 minutos, com a igreja cheia |  |
+| burgerQueen | Pedir no balcão ou no totem, brincar na piscina de bolinhas e no pula-pula | Atendente, cozinheiro, gerente de loja |
+| Fliperameiro (sala de jogos) | Cobrinha, Quebra-blocos, Repete as luzes, hóquei, sinuca, ursinhos e dança | Atendente |
+
+## Rua das Delícias
+
+| Lugar | O que fazer | Quem contrata |
+| --- | --- | --- |
+| Paula Bellista (padaria) | Enrolar pão de queijo com a Zulmira, fazer carinho no gato Farofa | Atendente, cozinheiro, gerente de loja, confeiteiro |
+| Bonki (sorveteria) | Montar o sorvete com os sabores que quiser | Atendente, vendedor, gerente de loja, confeiteiro |
+| Daigen (restaurante japonês) | Pegar pratos da esteira, ver as carpas | Atendente, cozinheiro, gerente de loja |
+| Dominio’s (pizzaria) | Montar a pizza e tirar do forno na hora certa | Atendente, cozinheiro, gerente de loja |
+| Zetp (pet shop) | [Adotar pets e comprar aquários](pets.md), dar banho na Lani, vestir a Lani, brincar com o hamster Pingo | Veterinário, cuidador de animais, vendedor, gerente de loja |
+| Raza (loja de roupas) | Trocar o visual, com looks prontos, e desfilar | Vendedor, atendente, gerente de loja |
+| Escolinha | Lousa, massinha e atividades | Professor, professor de língua estrangeira |
+
+## Avenida da Diversão e o beco atrás dela
+
+| Lugar | O que fazer | Quem contrata |
+| --- | --- | --- |
+| Museu | Pintar um quadro e pendurar para todos verem, ouvir o dinossauro rugir | Atendente, artesão, astronauta, fotógrafo |
+| Karaokê | Cantar com a letra acendendo na hora certa | DJ, atendente |
+| Lootfuse (balada anos 80) | Fazer o passinho com estrela, pedir música ao DJ Fita | DJ, atendente |
+| Cinemakr (cinema) | Escolher a sessão e assistir junto com quem está lá | Atendente |
+| Strikeland (boliche) | Jogar boliche e sinuca | Atendente |
+| Interlados (kartódromo) | Correr de kart, com ou sem outras pessoas | Atendente, engenheiro, mecânico |
+| Camp Luz (estádio) | Bater e defender pênaltis | Atendente, médico |
+| UFL (faculdade) | Estudar e fazer provas | Professor, professor de língua estrangeira, médico, atendente, astronauta |
+| WorkWe (coworking) | Trabalhar em profissões de computador | Assistente virtual, analista de dados, engenheiro de software, engenheiro, product designer, arquiteto, advogado, professor de língua estrangeira |
+| Topstop | Comprar móveis e decoração em cinco andares: sala e jantar, quarto e luzes, plantas e objetos, quadros e tapetes, paredes e festa | Vendedor, atendente, gerente de loja, arquiteto |
+| MeloyRerlin | Comprar em quatro andares, um por departamento: jardim e obra no térreo, cozinha no 1º, eletros no 2º e banheiro no 3º, com escada rolante | Vendedor, atendente, gerente de loja, engenheiro, arquiteto, jardineiro, artesão |
+
+## Passeios
+
+| Lugar | Onde fica | O que fazer | Quem contrata |
+| --- | --- | --- | --- |
+| Praia | Ponta leste da Orla | Surfar, fazer castelo, catar conchinhas, cavar o X na areia | Salva-vidas, vendedor, fotógrafo |
+| Parque de diversões | Pelo Mapa | Roda-gigante, montanha-russa, carrossel, marreta da força, tiro aos patinhos, argolas, bate-bate, máquina de pelúcia; cada atração tem um minigame, normal ou radical | Atendente, fotógrafo, mecânico |
+| Zoológico | Entre a pracinha e a orla | Ver 26 bichos, andar de trenzinho, completar o caderno, jogar um minigame para cada bicho | Cuidador de animais, veterinário, atendente, fotógrafo, jardineiro, motorista de ônibus |
+| Lago | Ao lado do Bosque | Pescar 22 achados no píer | Salva-vidas |
+| Bosque | Entre o lago e o camping | Achar o esquilo Paçoca, visitar a casa na árvore |  |
+| Camping | Depois do Bosque | Assar marshmallow, tocar violão, achar constelações | Astronauta, fotógrafo, jardineiro |
+| Vila de Natal | Norte, entre as montanhas | Patinar, abrir presentes, jogar bola de neve, escrever ao Papai Noel | Salva-vidas, atendente, artesão, confeiteiro |
+| MenteDivertida | Campina, em frente ao laguinho dos patos | Montar blocos, quebra-cabeça, piano de chão, comprar brinquedos | Vendedor, atendente, gerente de loja |
+| Virava | Campina, ao lado da MenteDivertida | Experimentar e comprar colares, brincos e alianças | Vendedor, atendente, gerente de loja, artesão |
+| Geep | Entrada do condomínio Hanami | Ver e comprar carros | Vendedor, atendente, gerente de loja, mecânico |
+
+## Imagens dos lugares
+
+|   |   |   |
+| --- | --- | --- |
+| ![Pracinha](imagens/lugares/pracinha.webp)<br>**Pracinha** | ![Biblioteca](imagens/lugares/biblioteca.webp)<br>**Biblioteca** | ![Catedral reformada](imagens/lugares/catedral.webp)<br>**Catedral reformada** |
+| ![burgerQueen](imagens/lugares/burger.webp)<br>**burgerQueen** | ![Sala de jogos](imagens/lugares/jogos.webp)<br>**Fliperameiro (sala de jogos)** | ![Padaria](imagens/lugares/padaria.webp)<br>**Paula Bellista (padaria)** |
+| ![Sorveteria](imagens/lugares/sorveteria.webp)<br>**Bonki (sorveteria)** | ![Restaurante japonês](imagens/lugares/japones.webp)<br>**Daigen (restaurante japonês)** | ![Pizzaria](imagens/lugares/pizzaria.webp)<br>**Dominio’s (pizzaria)** |
+| ![Pet shop](imagens/lugares/pet.webp)<br>**Zetp (pet shop)** | ![Loja de roupas](imagens/lugares/roupas.webp)<br>**Raza (loja de roupas)** | ![Escolinha](imagens/lugares/escolinha.webp)<br>**Escolinha** |
+| ![Museu](imagens/lugares/museu.webp)<br>**Museu** | ![Karaokê](imagens/lugares/karaoke.webp)<br>**Karaokê** | ![Balada anos 80](imagens/lugares/balada.webp)<br>**Lootfuse (balada anos 80)** |
+| ![Cinema](imagens/lugares/cinema.webp)<br>**Cinemakr (cinema)** | ![Boliche](imagens/lugares/boliche.webp)<br>**Strikeland (boliche)** | ![Kartódromo](imagens/lugares/kart.webp)<br>**Interlados (kartódromo)** |
+| ![Estádio](imagens/lugares/estadio.webp)<br>**Camp Luz (estádio)** | ![Faculdade](imagens/lugares/faculdade.webp)<br>**UFL (faculdade)** | ![Coworking](imagens/lugares/coworking.webp)<br>**WorkWe (coworking)** |
+| ![Topstop](imagens/lugares/topstop.webp)<br>**Topstop** | ![MeloyRerlin](imagens/lugares/meloy.webp)<br>**MeloyRerlin** | ![Praia](imagens/lugares/praia.webp)<br>**Praia** |
+| ![Parque de diversões](imagens/lugares/parque.webp)<br>**Parque de diversões** | ![Zoológico](imagens/lugares/zoo.webp)<br>**Zoológico** | ![Lago](imagens/lugares/lago.webp)<br>**Lago** |
+| ![Bosque](imagens/lugares/bosque.webp)<br>**Bosque** | ![Casa na árvore](imagens/lugares/arvore.webp)<br>**Casa na árvore** | ![Camping](imagens/lugares/camping.webp)<br>**Camping** |
+| ![Vila de Natal](imagens/lugares/natal.webp)<br>**Vila de Natal** | ![MenteDivertida](imagens/lugares/brinquedos.webp)<br>**MenteDivertida** | ![Geep](imagens/lugares/carros.webp)<br>**Geep** |
+
+[Voltar ao início do wiki](README.md)
+
+## Vila do norte e Papai Noel
+
+A vila do norte muda de tema com o ano: Sakuras, Páscoa, Festa Junina, Lanternas, Halloween e Natal. O Papai Noel aparece só no Natal e dá um presente por dia.
+
+## Guarda-roupa
+
+A roupa é livre ao criar o personagem. Depois, roupa nova se compra na Loja de roupas, na Rua das Delícias, e fica no guarda-roupa. Cada peça é comprada em uma cor. Rosto, cabelo e corpo continuam livres.
+
+## Strikeland
+
+Quem ganha no boliche ganha festa, e o computador do Strikeland guarda o histórico de boliche e sinuca, partida a partida, com data e hora.
+
+## Culto e violão
+
+- **Catedral:** durante o culto, uma linha do tempo no alto da tela mostra a parte da liturgia e o que vem depois. Tocar nela abre a ordem inteira. Enquanto o órgão toca, a música do lugar pausa e depois continua de onde parou.
+- **Camping:** o violão tem seis músicas para escolher: Canção da fogueira, Greensleeves, Para Elisa, Ode à Alegria, Brilha, brilha, estrelinha e Noite Feliz. Quem está no Camping também ouve.

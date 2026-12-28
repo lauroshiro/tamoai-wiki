@@ -1,0 +1,762 @@
+# Novidades do tamoAI
+
+O que mudou em cada versão, da mais nova para a mais antiga.
+
+## 3.12.0 · Becos, garagem e corrida de trenó
+
+_28/12/2026_
+
+- O trenó da Vila de Natal agora sai do lugar: na Corrida dos presentes, desvie, pule, abaixe e junte presentes pela neve.
+- El Meridiano e Royal Parc ganharam garagem no subsolo. Quem mora lá vê os próprios carros: é só descer pelo elevador.
+- Os muros entre as lojas saíram: corte caminho por becos na pracinha, na Avenida da Diversão e na Rua das Delícias. Eles têm latas de lixo, caçambas, caixotes e depósitos.
+- Ao sair de um prédio ou de uma loja, você sai sempre na frente da porta.
+- Postes e bancos trocaram de lugar, e nada mais esconde quem está sentado. No balanço e nas cadeiras da WorkWe, agora dá para sentar direito.
+- A UFL e a WorkWe ganharam um caminho de pedra até a porta.
+- Quando um prédio fica na sua frente, ele some para você se ver.
+- O mapa foi refeito e muda junto com a vila do norte: neve, só no Natal.
+
+## 3.11.1 · Música sem atropelo e pets que voam
+
+_28/12/2026_
+
+- No culto da Catedral, uma linha do tempo mostra em que parte da liturgia vocês estão e o que vem depois. Toque nela para ver a ordem inteira.
+- Quando a Dona Noemi toca o órgão, a música do lugar faz silêncio e depois continua de onde parou.
+- O violão do Camping agora tem seis músicas para você escolher, e quem está por perto também ouve.
+- Cacatua, cegonha e os dragões que têm asas ora andam, ora voam ao seu lado durante o passeio.
+
+## 3.11.0 · O seu livro começou a ser escrito
+
+_28/12/2026_
+
+- Cada dia jogado agora vira um capítulo do seu livro, com três a cinco coisas que você fez. Ele aparece quando você volta no dia seguinte, ou quando escolhe “Dormir e encerrar o dia” na cama.
+- Em Seus dados, a aba História guarda todos os capítulos: é a sua história até aqui.
+- Seus dados ficou bem maior: presentes do Papai Noel, jogos e brinquedos dos passeios, músicas, filmes, pedidos, treinos e muito mais.
+- São dez medalhas e três troféus novos, e mais recordes na lista.
+- Ficou mais de uma hora fora do jogo? Você acorda na sua cama, se tiver casa com cama.
+
+## 3.10.2 · Tapete é no chão
+
+_28/12/2026_
+
+- Tapetes e capachos agora ficam sempre por baixo do seu personagem, em qualquer lugar e de qualquer lado que você olhe.
+
+## 3.10.1 · Festa no Strikeland
+
+_28/12/2026_
+
+- Ganhou no boliche? Agora tem festa: luzes, confete e os pinos pulando com você.
+- O computador do Strikeland mostra o histórico de boliche e sinuca, partida a partida, com data e hora.
+- O histórico vale para as partidas terminadas a partir desta versão.
+- A marca tamoAI chegou à abertura, aos favoritos e ao atalho do celular.
+
+## 3.10.0 · Missões de profissão por cargo
+
+_28/12/2026_
+
+- São 247 missões de profissão, sorteadas conforme o seu cargo.
+- Toda profissão tem três missões de pistas e, a partir de sênior, três com jogo próprio.
+- Quem chega a gerente ganha mais três, e quem chega a diretor, CEO ou CTO, mais três.
+- Cada profissão tem uma missão que só aparece em uma época do ano.
+
+## 3.9.2 · Bem-vindo a Lumīnara
+
+_28/12/2026_
+
+- A cidade ganhou nome: Lumīnara. Olhe a placa na chegada.
+- A faculdade agora é a UFL, Universidade Federal de Lumīnara, e o estádio é o Camp Luz.
+- Nomes novos na rua: Paula Bellista (padaria), Bonki (sorveteria), Daigen (japonês), Dominio’s (pizzaria), Zetp (pet shop), Raza (roupas), Lootfuse (balada), Cinemakr (cinema), Strikeland (boliche), Interlados (kart), WorkWe (coworking) e Fliperameiro (jogos).
+- A Raza foi reformada por dentro e por fora: ficou maior, com passarela no meio, três provadores e um espelhão com lâmpadas.
+
+## 3.9.1 · Guarda-roupa e roupas para comprar
+
+_28/12/2026_
+
+- A roupa é livre ao criar o personagem. Depois, roupa nova se compra na Loja de roupas, na Rua das Delícias. O que você já estava usando é seu.
+- O botão da carinha virou também o seu guarda-roupa: lá ficam todas as peças que você tem. Rosto, cabelo e corpo continuam livres.
+- No provador dá para experimentar tudo antes de comprar, e o que você comprou pode ser vendido por 75% do valor.
+- O Papai Noel agora também dá roupas que você ainda não tem.
+
+## 3.9.0 · Jogos dos bichos, pedidos e veterinário
+
+_28/12/2026_
+
+- Cada bicho do Zoológico agora tem o seu próprio minigame.
+- No Parque, dez atrações têm jogo, no nível normal ou radical, que paga o dobro.
+- Quem trabalha recebe pedidos só para a sua profissão: o médico prepara um remédio, o arquiteto planeja a casa de um morador.
+- Profissão nova: veterinário. De tempos em tempos um bicho do Zoológico adoece e precisa de você.
+
+## 3.8.4 · A vila do norte muda com o ano
+
+_28/12/2026_
+
+- A Vila de Natal agora troca de tema: Sakuras em fevereiro, Páscoa em março e abril, Festa Junina de maio a julho, Lanternas em agosto e setembro, Halloween em outubro e novembro, e Natal de novo em dezembro.
+- Cada tema tem casas, árvores, chão, barraca, moradores e cinco surpresas por dia. A pista de patinação fica o ano todo.
+- As montanhas em volta mudam junto: cerejeiras na época das Sakuras, flores na Páscoa, capim dourado na Festa Junina, bambus nas Lanternas, laranja no Halloween e neve no Natal.
+- O Papai Noel aparece só no Natal e dá um presente por dia: decoração, moedas, brinquedo, doce e, com sorte, um pet.
+- Para espiar antes da hora, toque no botão do sol, abra “Tempo e estação” e escolha a vila.
+
+## 3.8.3 · Casamento, joias e venda de itens
+
+_28/12/2026_
+
+- Dois adultos que namoram já podem se casar: pedido com alianças, noivado e cerimônia. Na Catedral, o Pastor Augusto celebra.
+- Abriu a Virava, a joalheria da Campina, com colares, brincos e alianças. Dá para experimentar antes de comprar.
+- Móveis, carros, brinquedos e joias podem ser vendidos por 75% do valor pago.
+- A MeloyRerlin ganhou escada rolante nos quatro andares.
+
+## 3.8.2 · O outono ficou mais laranja
+
+_28/12/2026_
+
+- As árvores vão perdendo as folhas ao longo da semana de outono, até sobrarem só os galhos. Cada uma no seu tempo.
+- As cores do outono ficaram mais alaranjadas.
+- As folhas e as pétalas agora caem das copas, devagar. A ventania saiu.
+
+## 3.8.1 · Troféus de carreira e atalhos dos gestos
+
+_28/12/2026_
+
+- São sete troféus para quem estuda e trabalha: formar-se nas faculdades e chegar a pleno, sênior, gerente, diretor e CEO em várias profissões. Vão do bronze ao ouro, e o que você já fez conta.
+- A sua estante fica em Carreira e em Seus dados. Toque em outra pessoa para ver os troféus dela.
+- Todo gesto agora tem tecla e botão: H bate a mão com quem está perto e C faz um coração. G mostra a lista inteira.
+- Vai sair um pouquinho? O botão da lua, ou a tecla Z, põe o personagem para dormir, sem precisar escrever /afk.
+- No celular, em Opções, dá para fixar até dois gestos na tela.
+
+## 3.8.0 · Nove jogos nos passeios
+
+_28/12/2026_
+
+- No aquário: Hora da comida, Mergulho da tartaruga e Vidro limpinho.
+- No zoológico: Chuva de melancia, Pula, Mola! e De quem é a pegada?. O mapa da entrada abre todos.
+- No parque: argolas, bate-bate e máquina de pelúcia, por 2 moedas a partida.
+- Cada partida paga até 30 moedas, e o seu recorde aparece em Seus dados.
+
+## 3.7.9 · A cidade ganhou estações e clima
+
+_28/12/2026_
+
+- Agora há quatro estações, uma por semana: inverno com neve no chão, nas árvores e nos telhados; primavera cheia de flores e de pétalas no ar; verão; e outono com folhas caindo.
+- O tempo muda a cada meia hora, igual para todo mundo: sol, nuvens que passam, garoa, chuva com poças, tempestade com trovão, neblina, neve e nevasca.
+- No botão do sol, em “Tempo e estação”, dá para ver a previsão, escolher a estação e o tempo que você quer ver, e desligar os efeitos ou o som.
+- Chove no quintal de casa também, e a vista dos apartamentos acompanha.
+
+## 3.7.8 · Trabalho sem pergunta repetida
+
+_28/12/2026_
+
+- Os minigames de trabalho ganharam mais de 1.400 perguntas, frases e desafios novos, em todas as profissões. O jogo lembra o que você já viu, também de um turno para o outro, e mostra primeiro o que é novo.
+- No celular, o WhatsUp abre menor, na parte de baixo da tela, e dá para continuar vendo o jogo. A setinha no alto dele aumenta e diminui.
+- O botão “Minha casa” não fica mais por cima da janela do trabalho e dos jogos.
+- Os postes da Avenida da Diversão acendem de tarde e de noite também para quem está passando por eles.
+- Ao girar a vista, com os dedos ou no botão, aparece um aviso de “Girando…” enquanto o lugar é montado.
+
+## 3.7.7 · A câmera na sua mão
+
+_28/12/2026_
+
+- Botão do cadeado, ao lado do + e do −: o personagem fica no lugar e o joystick, ou as setas, movem a câmera. Bom para arrumar a casa.
+- Gire dois dedos em sentidos opostos para ver qualquer lugar fechado de outro lado.
+- Afaste ou junte dois dedos para dar zoom no jogo.
+- O mapa do mundo ficou nítido em qualquer zoom, chega mais perto e mostra os prédios e as lojas novas.
+
+## 3.7.6 · Topstop com escada rolante
+
+_28/12/2026_
+
+- A Topstop cresceu: cada andar tem oito ambientes montados, com sala, jantar, quarto, escritório, galeria e estufa, e corredor largo para passear.
+- Escada rolante entre os andares: é só pisar nela. O elevador continua lá.
+- O botão de girar agora funciona em todo lugar fechado: lojas, restaurantes, cinema, karaokê, balada, boliche, museu, biblioteca, faculdade e os outros. São quatro lados, um por toque.
+- Tapete não fica mais por cima da cama.
+
+## 3.7.5 · Cinco minigames por profissão
+
+_28/12/2026_
+
+- Agora são 120 minigames: cinco para cada uma das 24 profissões, e eles se revezam a cada turno.
+- Na confeitaria dá para montar o bolo do pedido, empilhar camadas, confeitar com o bico, cobrir cupcakes na esteira e pôr morangos em volta.
+- Cada promoção deixa todos eles mais difíceis. Conta e número, só nas profissões de exatas.
+- A profissão agora é só de cada pessoa: a oferta de carreira da casa saiu. Quem já tinha aceitado continua como está.
+
+## 3.7.4 · Toque sem zoom, WhatsUp e provas novas
+
+_27/12/2026_
+
+- Tocar duas vezes não dá mais zoom no navegador, e segurar o dedo não seleciona mais a tela.
+- Chegou mensagem no WhatsUp? O botão da conversa vira o do WhatsUp e mostra quantas mensagens são e em quantas conversas.
+- As provas da faculdade têm 480 perguntas novas. Cada semestre tem um assunto e é mais difícil que o anterior; quem refaz recebe outras perguntas.
+
+## 3.7.3 · Topstop: cinco andares de decoração
+
+_27/12/2026_
+
+- A Topstop agora tem elevador e cinco andares: sala e jantar, quarto e luzes, plantas e objetos, quadros e tapetes, paredes e festa.
+- São mais de cem peças novas: vasos, plantas, luminárias, neons, esculturas, quadros, tapetes, cortinas, papéis de parede e enfeites de festa.
+- Muitas acendem, tocam ou se mexem. O que você compra vai para a sua lista em Arrumar.
+- Apartamento visto pelos lados: de tarde e de noite ele não aparece mais cortado.
+
+## 3.7.2 · A casa em quatro lados
+
+_27/12/2026_
+
+- O botão de girar agora dá a volta inteira na casa e no apartamento, um lado por toque: original, direita, trás e esquerda.
+- Os quadros aparecem também quando a parede deles está à vista.
+
+## 3.7.1 · Uma luz mais justa
+
+_27/12/2026_
+
+- A sua luz agora conta o que você já viveu: missões, medalhas e a casa que já estava mobiliada. Quem joga há mais tempo já começa com ela mais forte.
+- O painel do lampião ficou mais curto.
+
+## 3.7.0 · A sua luz
+
+_27/12/2026_
+
+- Um lampião no alto da tela cresce com o que você constrói e com os dias bem vividos. Se você passar um tempo fora, ele baixa, mas nunca apaga.
+- As missões ganharam uma jornada com marcos e lembranças para a casa, três primeiros passos e pedidos da cidade que não acabam nunca, sem prazo.
+- As moedas têm tela própria: total ganho, total gasto, maior gasto e últimas compras.
+- Quem chega à cidade vê um mini tutorial. Para rever, abra Missões.
+- O nome do lugar agora fica junto do mapinha.
+
+## 3.6.8 · Sobe?
+
+_27/12/2026_
+
+- A MeloyRerlin agora tem quatro andares, um para cada departamento: jardim e obra no térreo, cozinha, eletros e banheiro. O elevador fica no fundo.
+- Todas as peças do catálogo estão no mostruário.
+
+## 3.6.7 · Para casa num toque
+
+_27/12/2026_
+
+- O botão “Minha casa”, com uma casinha, mostra todos os seus lugares e leva você na hora. No celular ele fica no Menu.
+- Cada família pode ter até 3 imóveis, contando casas, terrenos e apartamentos.
+
+## 3.6.6 · A casa do outro lado
+
+_27/12/2026_
+
+- Dentro de casa e do apartamento há um botão para girar a vista e ver o outro lado. Dá para andar e arrumar os móveis assim.
+- Só a sua tela gira: para as outras pessoas nada muda.
+- Quadros e coisas de parede aparecem na vista normal.
+- Nas lojas, tudo mostra o valor e pergunta antes de cobrar, também os brinquedos e os pets.
+
+## 3.6.5 · Promoção com festa
+
+_27/12/2026_
+
+- Subir de cargo agora tem cena própria: seu personagem pula para o próximo degrau da escadinha.
+- O caminho de pleno a sênior ficou mais longo, e os cargos seguintes, mais ainda. Ninguém perdeu o cargo que já tinha.
+- A tecla T continua pagando igual, mas para ser promovido é preciso acertar no minigame.
+
+## 3.6.4 · Hora do banho
+
+_27/12/2026_
+
+- Os chuveiros agora têm “Tomar banho”: xampu e espuma na cabeça, corpo escondido como na TV, toalha no final e a roupa de volta. Quem está por perto vê também.
+- Crianças tomam banho atrás da cortina de patinhos.
+- O mapa do mundo tem zoom: use + e −, ou dois dedos, para separar os lugares que ficam perto um do outro.
+- O minigame de trabalho agora dura 50 segundos, para dar tempo de se divertir. Pelo T, sem companhia, continuam 20.
+
+## 3.6.3 · Olhe em volta com dois dedos
+
+_27/12/2026_
+
+- No celular, arraste com dois dedos para ver o que acontece na cidade sem sair do lugar. Um passo, ou o botão “Voltar para mim”, traz a câmera de volta.
+- O culto da Catedral agora tem gente: o pessoal entra, se senta e sai depois da bênção. A câmera vai para o pastor, e cada fala fica na tela até a próxima.
+- O mini mapa ficou menor no celular e some dentro dos lugares fechados. O mapa inteiro continua no Menu.
+- Os preços dos apartamentos cabem na tela do celular.
+- O presente comprado para a Lani é dela: ela vem, abre e brinca. Em Meus pets, a família da casa vê a Lani.
+- As lojas de móveis perguntam antes de vender e sabem se você tem casa ou apartamento.
+- O confeiteiro comemora cada bolo certo.
+
+## 3.6.2 · A maleta sempre à mão
+
+_27/12/2026_
+
+- No celular, a maleta agora fica sempre perto dos gestos. Onde você pode trabalhar, ela acende; onde não dá, aparece com um cadeado, e o toque mostra a sua carreira ou as vagas do lugar.
+
+## 3.6.1 · Dados de pet
+
+_27/12/2026_
+
+- Em Seus dados, quem tem pet agora vê os números dele: carinhos, brincadeiras, passeios juntos e truques. Quem passeia com você no alto da tela é o seu pet.
+- As medalhas “Braço de ouro” e “Xodó dos bichos” contam os seus pets.
+
+## 3.6.0 · O último ônibus
+
+_27/12/2026_
+
+- Quem chega à cidade agora vem no último ônibus da noite e conhece o Contador, um passageiro que conta os dias.
+- O botão de Seus dados virou o livro que ele entrega. Lá dentro, “Rever a chegada de ônibus” mostra a historinha para quem já morava aqui.
+
+## 3.5.1 · Cada pet com o seu brinquedo
+
+_27/12/2026_
+
+- O gatinho agora caça um ratinho: se agacha, salta com as patinhas, dá tapinhas e traz na boca.
+- Os outros pets também ganharam brinquedo e brincadeira próprios: o golden pega o patinho no ar, o husky puxa a corda, o ornitorrinco mergulha atrás do camarão e o dragão chinês dança em volta da pérola.
+- Clique no pet para jogar o brinquedo dele, ou peça pelo chat: “Pipoca, pega!”.
+
+## 3.5.0 · Dá para fazer a casa da família inteirinha
+
+_27/12/2026_
+
+- A casa ampliada agora pode ter quintal em volta, por 3.000 moedas: cerca, portão, caminho até a porta, entrada de carro, árvores, flores e uma fogueira com bancos.
+- As lojas vendem as peças da casa da família: quadros, espelhos, painéis de parede, tapetes, sofá, bancada, closet, box, deck, oliveira e muito mais. E a Geep vende o Compass.
+- Cada cômodo pode ter a sua parede e o seu piso, de graça. Quadros e painéis vão em qualquer parede inteira, também nas de dentro.
+- Dá para espelhar a casa por dentro e trocar os lados da porta, de graça e com os móveis.
+- O andar de cima pode ter varanda externa, também de graça, e pelo vão dá para ver o térreo lá embaixo. A escada larga da casa da família também está na planta.
+
+## 3.4.3 · Conta sem e-mail
+
+_27/12/2026_
+
+- Criar conta não pede mais e-mail: basta usuário e PIN, ou o Google.
+
+## 3.4.2 · Entrar com o Google
+
+_27/12/2026_
+
+- Dá para criar a conta e entrar com o Google, sem decorar PIN.
+- Já tem conta? Entre com o usuário e o PIN, abra “Sua conta” em Opções e toque em “Ligar ao Google”. Tudo o que é seu continua lá.
+
+## 3.4.1 · Jogo aberto para quem tem o link
+
+_26/12/2026_
+
+- Acabou a senha geral: quem tem o link cria a própria conta e joga.
+- Na tela de entrar tem o botão “Esqueci o PIN”.
+- Quem jogava como visitante agora cria uma conta, e o que está no aparelho vai junto.
+
+## 3.4.0 · Casa maior por dentro
+
+_26/12/2026_
+
+- Em “Minha casa”, dá para ampliar: cada andar passa de 16 por 12 para 28 por 14 ladrilhos, por 5.000 moedas. Seus cômodos e móveis ficam onde estão.
+- Na casa ampliada, a escada e a entrada mudam de lugar, e dá para fazer varanda, garagem e um vão aberto para a sala.
+- O modelo “Casa da família” tem os mesmos cômodos da casa da família, nos dois andares. Tem também a Simétrica, a Galeria e o papel em branco.
+
+## 3.3.0 · Monte a sua casa, peça por peça
+
+_26/12/2026_
+
+- O Hanami cresceu: três ruas, cerejeiras e terrenos do mesmo tamanho do da casa da família.
+- A fachada agora é montada em peças: volumes, lajes, pilares, muros, pergolados, vidros, painéis, portões, luzes, jardins e pisos. Arraste, estique, pinte e escolha o material de cada uma.
+- Dá para refazer a frente da casa da família, ou começar por ela: é um dos oito modelos prontos.
+- Ume, Momiji, Sakura e Kaede foram refeitas, maiores e mais bonitas.
+- Quem já tinha terreno, casa, móveis, jardim, piscina ou carro continua com tudo. A sua casa foi passada para o terreno maior, e mover e pintar as peças é de graça.
+
+## 3.2.10 · Pets, aquários e a Lani de cara nova
+
+_26/12/2026_
+
+- No Pet shop dá para adotar 24 pets: gatinhos, cachorros de várias raças, porquinho, panda-vermelho, ornitorrinco, cegonha, cacatua, dodô e cinco dragões: medieval, chinês, wyvern, hidra e serpente emplumada.
+- Um pet passeia com você e todo mundo vê. Os outros ficam na sua casa. Quem tem asa vem voando quando é chamado.
+- Clique no pet para fazer carinho, jogar a bolinha, chamar, mandar sentar ou deitar e ver o truque. No chat também vale: Pipoca, vem!
+- Personalize cada um: cor, roupinhas, chapéus e nome. Tudo no botão da patinha.
+- Aquários de quatro tamanhos para a casa. Dentro vai o que você pescou no lago, inclusive a bota velha.
+- A Lani foi redesenhada, com todas as roupas, chapéus e cortes de tosa.
+
+## 3.2.9 · Turnos mais curtos
+
+_26/12/2026_
+
+- O turno de trabalho agora dura 20 segundos, em vez de 45, e paga o mesmo. Vale sem companhia e no minigame.
+- Os minigames mais compridos encolheram para caber no tempo novo.
+- Os nomes das profissões ficaram mais simples. Quando você assume um emprego, o nome acompanha o gênero do seu personagem.
+
+## 3.2.8 · O carro é de quem mora
+
+_26/12/2026_
+
+- Agora só os donos da casa mexem no carro dela: ligar os faróis, buzinar e sair para passear.
+
+## 3.2.7 · Um emprego de cada vez
+
+_26/12/2026_
+
+- Agora você tem um emprego e só trabalha onde contratam a sua profissão. Em outro lugar, a maleta pergunta se você quer trocar.
+- Cada profissão tem a sua experiência: a nova começa em JR, e a antiga fica guardada para quando você voltar. As missões contam só para a profissão do momento.
+- O Haiku, na pracinha, virou o explicador do jogo: pergunte onde trabalhar, o que fazer primeiro, como ganhar moedas ou como qualquer coisa funciona. As respostas vêm em linhas curtas, com emojis.
+- Consertado: dava para ficar preso no banco ao levantar mudando de direção.
+
+## 3.2.6 · Condomínio Hanami e a vista dos apartamentos
+
+_26/12/2026_
+
+- A Rua dos Bordos virou o condomínio Hanami, cheio de cerejeiras em flor.
+- Quatro casas prontas, duas térreas e dois sobrados, inspiradas em condomínios de verdade. Entre para visitar, alugue por dia ou compre já mobiliada.
+- Ficam cinco terrenos para quem quer construir. Quem já tinha terreno ou casa continua com tudo.
+- Cada apartamento tem a sua vista, conforme o prédio e o andar: o mar e o Hanami no El Meridiano, a serra e a catedral no Royal Parc. Ela muda com o horário, e à noite as janelas e os postes acendem.
+- Dá para entrar em todos os apartamentos. Os vagos aparecem mobiliados, para você ver a planta por dentro.
+- Agora também dá para comprar: você paga uma vez e não tem mais aluguel. No El Meridiano, a partir de 4.150 moedas; no Royal Parc, a partir de 10.000. Quanto mais alto o andar, maior o preço.
+- Quem compra pode reformar e trocar para outra planta do prédio. Quem aluga fica com a planta do apartamento.
+- Doze moradores da cidade agora têm casa nos prédios. Passe para um café com a Dona Lurdes, no 11 do El Meridiano.
+
+## 3.2.5 · Apartamentos e cabelos novos
+
+_26/12/2026_
+
+- Dois prédios de dez andares: o El Meridiano, na nova Avenida dos Ipês, e o Royal Parc, atrás da pracinha.
+- São 14 plantas prontas, de 1 quarto a 3 suítes, todas com varanda. Você escolhe uma, muda as cores e arruma os seus móveis.
+- O aluguel vai de 30 a 100 moedas por dia, só nos dias em que você joga. Se faltar moeda, vira dívida com juros, mas o apartamento continua seu.
+- O Royal Parc tem piscina de borda infinita na cobertura, academia e área kids, tudo aberto a visitas.
+- A Rua dos Bordos ficou mais longe, no fim da Avenida dos Ipês. Casas e terrenos continuam os mesmos.
+- Cabelos novos no editor: 17 estilos, cada um curto, médio ou longo, com lado, undercut e luzes à sua escolha.
+- Você também muda a cor da sobrancelha e põe pintas no rosto, tocando nele de perto.
+
+## 3.2.4 · Ande de qualquer lugar da tela
+
+_26/12/2026_
+
+- No celular, o joystick não fica mais parado no canto. Encoste o dedo em qualquer lugar e arraste: ele aparece ali e some quando você solta.
+- Um toque rápido continua abrindo objetos, portas e conversas, mesmo no meio do caminho.
+- Em Opções dá para mudar o tamanho do joystick e o lado dos botões de gestos.
+- Sem ninguém por perto, Saudar (ou a tecla B) faz um coração coreano com os dedos.
+
+## 3.2.3 · Todo mundo voltou a dar passos
+
+_26/12/2026_
+
+- O andar foi corrigido: os adultos deslizavam quase sem mexer as pernas. Agora pernas e braços acompanham cada passo.
+- O chão da Rua dos Bordos foi refeito, com grama contínua, trilhas inteiras e entradas de pedra.
+- A gola das roupas ficou mais justa no pescoço.
+- Os bancos das áreas públicas agora estão virados de frente.
+
+## 3.2.2 · Personagens novos e um mundo com volume
+
+_26/12/2026_
+
+- Todo mundo foi redesenhado: corpo mais alto e proporcional, crianças menores e contorno suave. Seu personagem continua com tudo o que você escolheu.
+- Dá para escolher o formato da sobrancelha. Fica no botão da carinha, em Rosto.
+- O joinha, a continência e o olho asiático foram refeitos. No modo AFK, o personagem dorme com a cabeça para trás.
+- Todos os bichos foram refeitos com volume: zoológico, fazendinha, aquário, floresta, lago e pet shop.
+- O parque ganhou roda-gigante, carrossel e montanha-russa de verdade, com cavalinhos que giram. Bancos, barracas, arcos de flores, fonte, trenó, barracas de camping e muito mais também foram refeitos.
+- Menos postes pelo caminho, mais bem espalhados. De dia eles ficam apagados e acendem no fim da tarde.
+- Lojas, letreiros, toldos, placas e a vila de Natal ganharam volume: nada mais parece recortado em papel. Cada prédio tem um telhado só dele.
+- À noite, vitrines, letreiros, janelas, postes e fogueiras brilham e iluminam o que está em volta.
+- O contorno preto dos objetos deu lugar a um traço mais suave.
+- O sino da catedral balança e toca em toda hora fechada, uma batida para cada hora. Quanto mais perto, mais alto.
+- Os nomes das lojas não ficam mais escondidos atrás da porta.
+
+## 3.2.1 · Mundo mais leve
+
+_25/12/2026_
+
+- O jogo engasga menos no celular enquanto os arredores aparecem, principalmente na praia.
+
+## 3.2 · O mundo de cara nova
+
+_25/12/2026_
+
+- Árvores, plantas, flores e pedras foram redesenhadas, da praia à serra.
+- O mar foi redesenhado, com ondas que quebram na areia, e os rios correm até o lago atrás das lojas.
+- Calçadas, praças, ruas e trilhas ganharam pisos novos, e a grama é uma só no mundo inteiro.
+- Os postes são novos e acendem de verdade à noite. Duas pontes dos rios ganharam corrimão.
+- Quando você passa atrás de uma árvore, ela fica transparente.
+
+## 3.1.16 · Tela mais limpa no celular
+
+_25/12/2026_
+
+- No celular, os botões ficam guardados no Menu, com o nome de cada um. Conversa e microfone continuam à mão.
+- O mini mapa do celular mostra de perto o que está em volta de você. Toque nele para ver o mundo inteiro.
+- Falar com moradores ficou mais fácil no celular: as opções aparecem embaixo, em botões grandes, e a cena sobe para ninguém ficar escondido.
+- A placa do canto ficou menor. Toque nela para ver quem está online e ir até a pessoa.
+
+## 3.1.15 · Cadeira de rodas com foguetinhos
+
+_25/12/2026_
+
+- O personagem pode usar cadeira de rodas: manual, esportiva ou motorizada, na cor que você quiser. Fica no botão da carinha, em Cadeira.
+- No dash e ao subir escada, a cadeira acende dois foguetinhos.
+- No sofá, no banco e na cama, ela espera ao lado.
+
+## 3.1.14 · Um minigame por cargo
+
+_25/12/2026_
+
+- Cada promoção agora traz um minigame novo: são 128, um para cada cargo de cada profissão, e a dificuldade sobe junto.
+- Quem segue a trilha técnica em dados, software ou engenharia também tem os seus, do especialista ao CTO.
+- Salários maiores de pleno para cima: sênior ganha 2,5 vezes o salário de JR, e CEO, 8,75 vezes.
+- Na maleta, a escadinha mostra qual é o minigame de cada cargo.
+
+## 3.1.13 · Product designer
+
+_25/12/2026_
+
+- Profissão nova: product designer, no coworking ou em casa, para quem se formou em Ciência da Computação ou Arquitetura. No minigame, ache a tela que funciona.
+- Em dados, CTO e CEO agora ganham 500 moedas por turno.
+- Nas lojas, o nome do que está exposto já mostra o preço com o desconto do seu diploma.
+
+## 3.1.12 · Mais profissões e marcos
+
+_25/12/2026_
+
+- Oito profissões novas, cada uma com o seu minigame: professor de língua estrangeira, confeiteiro, artesão, astronauta, mecânico, fotógrafo, jardineiro e motorista de ônibus.
+- Marcos de trabalho e de enfeitar a casa: 21 metas, e cada uma paga moedas na hora. Ficam na maleta, na aba Marcos.
+- Quem se forma em Arquitetura paga 15% menos na MeloyRerlin e na Topstop. Quem se forma em Engenharia, na MeloyRerlin e na Geep.
+
+## 3.1.11 · A loja de carros agora é Geep
+
+_25/12/2026_
+
+- A tamoCAR mudou de nome: agora é Geep, no mesmo lugar e com os mesmos carros.
+- O carro da casa da Rua dos Bordos foi redesenhado: mais alto, com a grade de sete aberturas, teto preto e faróis finos. O nome também mudou, para Geep Compass Night Eagle.
+
+## 3.1.10 · Mãos à obra: trabalho e faculdade
+
+_25/12/2026_
+
+- Quinze profissões, de atendente a médico. Fale com quem atende em uma loja, sente no coworking ou abra o notebook de casa. A maleta, no alto da tela, mostra as vagas.
+- T faz um turno sozinho. O minigame da profissão paga o mesmo e dá o triplo de experiência.
+- A escadinha: JR, pleno, sênior, gerente, coordenador, diretor e CEO, com o salário subindo junto. Atendente, vendedor e cozinheiro vão até sênior e daí viram gerente de loja. Cada missão feita também conta.
+- Em dados, software e engenharia, depois de sênior você escolhe: gestão ou trilha técnica, com especialista, tech lead, principal e CTO.
+- Lugares novos no beco atrás da Avenida: a Faculdade, com seis cursos, e o Coworking.
+
+## 3.1.9 · Loja de brinquedos
+
+_25/12/2026_
+
+- A MenteDivertida abriu na Campina, em frente ao laguinho dos patos. Lá dentro pode mexer em tudo.
+- Nove brinquedos para levar na mão: pião, ioiô, bolhas de sabão, avião, dinossauro, a Lani de pelúcia e mais. Aperte I para brincar; segure para brincar mais forte.
+- Comprou, é seu: com a mão vazia, o mesmo botão abre a sua caixa de brinquedos.
+- Monte com blocos e ponha na vitrine para todo mundo ver, faça quebra-cabeças e toque piano com os pés.
+- Treze brinquedos grandes para a sua casa, do trenzinho à piscina de bolinhas.
+- Consertado: a tecla E tinha parado de funcionar.
+
+## 3.1.8 · Gire os móveis
+
+_25/12/2026_
+
+- Ao arrumar a casa, toque em um móvel e depois em Girar: camas, armários, geladeira, piano e quase todo o resto agora viram para os quatro lados. Tapetes têm duas posições.
+- Quadros e a TV também vão na outra parede. Vale para a sua casa e para o jardim.
+
+## 3.1.7 · Onde a gente passa o tempo
+
+_25/12/2026_
+
+- O jogo agora conta quanto tempo passamos em cada lugar, para sabermos onde caprichar mais.
+- São só números, sem ler conversas. No site, quem tem conta tem um resumo guardado por dia; no jogo do Claude, fica só no seu aparelho.
+
+## 3.1.6 · A casa da rua ganhou donos
+
+_24/12/2026_
+
+- Quem cuida da casa pronta da Rua dos Bordos agora pode mudar os móveis de lugar, nos dois andares, e trazer móveis das lojas.
+- Também dá para construir uma piscina no quintal ou no jardim da frente. Todo mundo que visitar vê a casa do jeito novo.
+
+## 3.1.5 · De frente para a rua
+
+_24/12/2026_
+
+- As casas dos lotes 5 a 9 agora ficam viradas para a rua, com porta, jardim, piscina e garagem desse lado.
+- Para entrar, toque na casa ou ande até a porta.
+- Consertado: dentro das casas novas, uma pessoa não via nem ouvia a outra.
+- Consertado: quem estava parado onde uma casa subia ficava preso dentro dela.
+
+## 3.1.4 · Ver antes de construir
+
+_24/12/2026_
+
+- Em “Minha casa”, o botão “Ver como vai ficar” mostra a casa pronta antes da obra.
+- As cores de dentro agora aparecem em uma sala de amostra.
+
+## 3.1.3 · Placa que responde
+
+_24/12/2026_
+
+- A placa da sua casa abre o menu certo: obra, fachada, planta e jardim.
+- Ajuste no desenho do chão, que às vezes aparecia em faixas trocadas no iPad e no iPhone.
+
+## 3.1.2 · Moderna de luxo
+
+_24/12/2026_
+
+- Modelo novo em “Mudar a fachada”, no lugar do Navio: painel de madeira, laje preta com luz embutida, garagem coberta e pergolado.
+- Dá para usar só uma parte: a garagem, a laje e o ripado também se escolhem sozinhos.
+- Nos painéis da casa, a imagem fica parada e só as opções deslizam.
+
+## 3.1.1 · Fachada do seu jeito
+
+_24/12/2026_
+
+- Em “Minha casa”, toque em “Mudar a fachada”: porta em qualquer lugar, janelas onde você quiser e quatro modelos de cada.
+- Tijolinho, madeira ou base de pedra; marquise, toldo ou varandinha; flores, chaminé e um telhado novo, de quatro águas.
+- Seis fachadas prontas para começar: Clássica, Moderna, Chalé, Tijolinho, Praia e Navio.
+- Saiu o letreiro da casa da Rua dos Bordos: agora ela é só a casa da família.
+
+## 3.1 · Moedas em dólar e planta livre
+
+_24/12/2026_
+
+- Todos os preços foram refeitos, com o dólar como base: lanche custa o preço americano; casa, carro e móveis custam um décimo.
+- Jogos, missões e bicos pagam cerca de três vezes mais.
+- Todo mundo começa com 100 moedas. Quem tinha menos foi completado até 100, e ninguém perdeu nada.
+- Em “Minha casa”, toque em “Mudar a planta” e desenhe paredes, portas e janelas de dentro, ou comece de um modelo pronto.
+- Dê nome aos cômodos. No sobrado, cada andar tem a sua planta.
+
+## 3.0 · Um lugar para chamar de seu
+
+_24/12/2026_
+
+- Compre um terreno na Rua dos Bordos e construa a sua casa por etapas: fundação, cada parede, telhado e pintura.
+- Térrea ou sobrado, com ou sem piscina, telhado de telha ou plano, e as cores que você quiser. Junte moedas, porque obra é cara!
+- Três lojas novas atrás da avenida: MeloyRerlin (casa e jardim), Topstop (móveis e decoração) e tamoCAR, com sete carros.
+- Em casa, toque em “Minha casa” para arrumar os móveis. Quem passar pode entrar e visitar.
+- Toque em outra pessoa para cumprimentar, dar as mãos ou pedir em namoro. No site, terreno e namoro precisam de conta.
+
+## 2.8 · Xadrez na pracinha
+
+_24/12/2026_
+
+- Mesa nova na pracinha, com todas as regras: roque, promoção, en passant e os empates.
+- Quatro versões: Blitz, Padrão, Com tempo (vocês escolhem) e Sem tempo.
+- Rating para cada versão nas partidas entre pessoas. No site, os dois precisam de conta.
+- Sozinho, jogue contra o computador em três níveis, com um rating separado.
+
+## 2.7.1 · Personagens mais lisos
+
+_24/12/2026_
+
+- Saiu o contorno preto: cada pessoa agora tem uma borda suave, no tom do cabelo, da pele e da roupa.
+
+## 2.7 · Bairro novo e chegada de ônibus
+
+_24/12/2026_
+
+- A Rua dos Bordos, no fim da avenida: uma rua sem saída com jardim no meio, a casa da família e nove terrenos à venda.
+- Quem joga pela primeira vez desce do ônibus em frente à pracinha, de mala e tudo.
+- O mapa cresceu para o oeste, com costa nova.
+
+## 2.6.2 · Peixe grande dá trabalho
+
+_24/12/2026_
+
+- Na pescaria, quanto maior o peixe, mais difícil de pegar: lambari é moleza, a lula-rainha é para mestres.
+- Antes de cada arranque aparece um “!” em cima da linha: solte na hora.
+- A barra mostra o porte do que você fisgou, de pequeno a gigante.
+
+## 2.6.1 · Braços no lugar
+
+_24/12/2026_
+
+- De lado, o braço agora leva o copo e o celular direitinho até o rosto.
+- Ninguém mais anda com um braço sobrando.
+
+## 2.6 · WhatsUp
+
+_24/12/2026_
+
+- No site, o celular verde no alto da tela abre as conversas privadas, em grupos de até 10 pessoas. Precisa de conta.
+- Quem está no WhatsUp aparece mexendo no celular.
+- Escolha o modelo e a cor do seu celular na tela do personagem.
+
+## 2.5.1 · Tela de início mais simples
+
+_24/12/2026_
+
+- Um botão só para começar a jogar.
+
+## 2.5 · Registro de novidades
+
+_24/12/2026_
+
+- Este registro! Toque no número da versão, na tela de início ou em Opções, para ver o que mudou.
+- Quando o jogo ganha versão nova, aparece um aviso depois que você entra.
+
+## 2.4.1 · Cobrinha retrô
+
+_24/12/2026_
+
+- A cobrinha voltou aos quadradinhos, andando de casa em casa.
+
+## 2.4 · O que está na sua mão
+
+_24/12/2026_
+
+- Tecla I (ou o botão no celular): um toque dá um golinho ou uma mordida, segurar acaba com tudo.
+- Copo vazio? O I joga a embalagem fora. Mire na lixeira!
+- Bebês, crianças, adolescentes, adultos e idosos bebem e comem cada um do seu jeito.
+- Cobrinha no celular é só deslizar o dedo, e ela atravessa as paredes.
+- Em Opções, escolha de que lado fica o joystick.
+
+## 2.3 · Seus dados
+
+_24/12/2026_
+
+- Tempo de jogo, metros andados, comidas, bolinhas e até cocôs: tudo contado.
+- Placar contra o computador e contra pessoas, e 54 medalhas para ganhar.
+- Você volta ao mesmo lugar onde parou.
+
+## 2.2 · Joystick e conversa
+
+_24/12/2026_
+
+- Joystick no celular e botões menores, só com ícone.
+- A conversa aparece por cima de tudo, até no meio de um jogo.
+- Digite /afk e seu personagem dorme, com direito a baba.
+- Dá para jogar a bolinha da Lani sentado.
+- No site, você pode criar uma conta com PIN para levar seu personagem a outro aparelho.
+
+## 2.1 · Sinuca e voz
+
+_24/12/2026_
+
+- Mesa de sinuca no boliche e na sala de jogos.
+- O boliche começa com um clique na pista.
+- A voz chega a todos os convidados, com ondas em cima de quem fala.
+
+## 2.0 · Uma ilha só
+
+_23/12/2026_
+
+- A cidade inteira virou uma ilha: praia ao sul, montanhas e neve ao norte, tudo a pé.
+- O mapa do mundo leva você direto para qualquer lugar.
+
+## 1.6 · Zoológico imenso
+
+_23/12/2026_
+
+- Muito mais bichos, um trenzinho e um caderno para anotar quem você já viu.
+
+## 1.5 · Bosque e missões
+
+_23/12/2026_
+
+- Bosque com casa na árvore, que só abre com senha.
+- Missões dos moradores e catedral reformada.
+- Criaturas raras na pescaria.
+
+## 1.3 · Cidade a pé
+
+_23/12/2026_
+
+- Caminhe da casa até os lugares, sem depender do ônibus.
+
+## 1.2 · Oráculo e mini mapa
+
+_23/12/2026_
+
+- Um oráculo na pracinha responde suas dúvidas sobre o jogo.
+- Mini mapa no canto da tela e fogueira nos fundos da casa.
+
+## 1.1 · Gestos
+
+_23/12/2026_
+
+- Continência, soco, sim, não e um cumprimento diferente para cada dupla.
+- Tela de Opções e filtro na conversa.
+
+## 0.99 · Os 21 lugares
+
+_23/12/2026_
+
+- Cinema, karaokê, balada, boliche, kart, estádio, lago, museu, restaurantes e muito mais.
+
+## 0.1 · O começo
+
+_23/12/2026_
+
+- Uma casa, uma família, um toca-discos e a Lani, a golden retriever.
