@@ -48,7 +48,7 @@ No celular, ficam à mão só o microfone e a conversa. Os outros botões estão
 - **Engrenagem:** velocidade, joystick, lado dos botões de gestos, mini mapa, zoom, nomes e conta. Links, contatos e palavrões são escondidos sempre.
 - **Trilha:** troca a música. Na opção Do lugar, cada ambiente toca a sua.
 
-A placa do canto de cima mostra quantas pessoas estão online. Toque nela para ver a lista e ir até alguém. Para silenciar, toque em “Ver lista completa”.
+A placa do canto de cima mostra quantas pessoas estão online. Toque nela para ver a lista e ir até alguém. O botão 📇 abre o cartão de visita da pessoa: profissão, onde mora, há quantos dias está na cidade e outras curiosidades. O mesmo cartão aparece ao tocar em alguém. Quem sai do jogo deitado em uma cama continua dormindo ali, e também tem cartão. Para silenciar, toque em “Ver lista completa”.
 
 ## Conversar
 

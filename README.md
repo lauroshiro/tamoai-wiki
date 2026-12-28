@@ -119,7 +119,7 @@ Os preços imitam o dólar: um lanche custa o preço americano, e casa, carro e 
 
 Aqui ficam o guia, as imagens e as novidades do jogo. O código do tamoAI é privado.
 
-Este wiki descreve a versão 3.12.6.
+Este wiki descreve a versão 3.13.0.
 
 Textos e imagens do tamoAI: todos os direitos reservados.
 
