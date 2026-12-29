@@ -1,5 +1,7 @@
 # Casa, móveis e carros
 
+Quer dividir o imóvel com seu par? [Veja como convidar e aceitar em Morar juntos](controles.md#morar-juntos).
+
 [Veja como o aluguel e a compra afetam a satisfação geral](satisfacao.md#satisfação-geral-e-moradia). Só o maior bônus de moradia conta.
 
 Ter uma casa térrea pronta custa 9.000 moedas: 2.500 do terreno e 6.500 da obra. Você paga uma etapa de cada vez.

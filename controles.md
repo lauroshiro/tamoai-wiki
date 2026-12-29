@@ -81,6 +81,22 @@ A Lani é o pet da família da casa 10 do Hanami. Quem é da casa leva a Lani pa
 4. Com o sim, os dois ficam noivos e usam a aliança. Juntos no mesmo lugar, escolhem “Casar agora”. Na Catedral, o Pastor Augusto celebra.
 5. Qualquer um dos dois pode terminar quando quiser. As alianças voltam para quem comprou.
 
+## Morar juntos
+
+Vale para quem namora, está noivo ou já se casou. Cada casa pronta ou apartamento, próprio ou alugado, tem seu convite.
+
+1. O titular toca no par ou abre **Minha casa → Morar juntos**. Escolhe o imóvel e toca em **Convidar**.
+2. O par abre **Minha casa → Morar juntos** e escolhe **Aceitar** ou **Recusar**. O convite fica salvo mesmo se o par estiver offline.
+3. Com o aceite, os dois encontram o imóvel no mapa e em **Minha casa**. Dentro dele, o par pode abrir **Nossa casa → Arrumar os móveis** para colocar, mover e girar peças.
+
+| Convite | Depois do aceite | Dentro do apê |
+| --- | --- | --- |
+| ![Convite para morar juntos](imagens/guia/morar-convite.png) | ![Apartamento compartilhado](imagens/guia/morar-aceito.png) | ![Decoração compartilhada](imagens/guia/morar-nossa.png) |
+
+O imóvel conta para a [satisfação geral](satisfacao.md#satisfação-geral-e-moradia) dos dois. O limite continua em três imóveis, e só o maior bônus vale. O titular paga o aluguel e decide sobre venda, devolução e retirada dos móveis.
+
+Qualquer um pode tocar em **Parar de compartilhar** sem terminar o namoro. Se o relacionamento acabar, o compartilhamento termina automaticamente. O contrato e as peças colocadas ficam com o titular.
+
 ## Conta no site
 
 Se abrir a mesma conta em outra aba ou aparelho, a tela anterior pausa. O personagem e os pets aparecem uma vez só. Duas contas diferentes podem usar o mesmo apelido.

@@ -1,5 +1,7 @@
 # Apartamentos
 
+Quer dividir o imóvel com seu par? [Veja como convidar e aceitar em Morar juntos](controles.md#morar-juntos).
+
 [Veja como o aluguel e a compra afetam a satisfação geral](satisfacao.md#satisfação-geral-e-moradia). Só o maior bônus de moradia conta.
 
 São 80 apartamentos em dois prédios de dez andares, com quatro por andar. Dá para visitar todos, alugar por dia ou comprar.
