@@ -41,8 +41,8 @@ Qualquer diploma também permite ser professor ou professor de língua estrangei
 
 | Diploma | Desconto | Lojas |
 | --- | --- | --- |
-| Arquitetura | 15% | MeloyRerlin e Topstop |
-| Engenharia | 15% | MeloyRerlin e Geep |
+| Arquitetura | 15% | Leroy Merloy e Topstop |
+| Engenharia | 15% | Leroy Merloy e Geep |
 
 O desconto vale para tudo o que essas lojas vendem e já aparece no preço.
 

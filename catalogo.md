@@ -1,8 +1,8 @@
 # Catálogo de móveis e decoração
 
-Preços de 135 peças em moedas. Na MeloyRerlin, as torneiras são vendidas por unidade. Os [43 pisos](casa.md#como-trocar-o-piso) são gratuitos. Veja também [como instalar as torneiras](casa.md#como-instalar-uma-torneira) e os [outros móveis da casa](casa.md#móveis-e-decoração).
+Preços de 135 peças em moedas. Na Leroy Merloy, as torneiras são vendidas por unidade. Os [43 pisos](casa.md#como-trocar-o-piso) são gratuitos. Veja também [como instalar as torneiras](casa.md#como-instalar-uma-torneira) e os [outros móveis da casa](casa.md#móveis-e-decoração).
 
-## Banheiro · MeloyRerlin · 3º andar
+## Banheiro · Leroy Merloy · 3º andar
 
 <details><summary>Ver modelos de banheiro e quarto</summary>
 
@@ -42,7 +42,7 @@ Preços de 135 peças em moedas. Na MeloyRerlin, as torneiras são vendidas por 
 | Pia Calacatta suspensa | 95 |
 | Lavatório de travertino | 100 |
 
-## Cozinha e serviço · MeloyRerlin · 4º andar
+## Cozinha e serviço · Leroy Merloy · 4º andar
 
 <details><summary>Ver modelos de cozinha e serviço</summary>
 
@@ -89,7 +89,7 @@ Preços de 135 peças em moedas. Na MeloyRerlin, as torneiras são vendidas por 
 | Forno de pizza | 165 |
 | Geladeira retrô | 180 |
 
-## Marcenaria · MeloyRerlin · 5º andar
+## Marcenaria · Leroy Merloy · 5º andar
 
 <details><summary>Ver modelos de marcenaria</summary>
 

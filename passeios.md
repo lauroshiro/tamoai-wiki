@@ -19,7 +19,7 @@ São 39 jogos, abertos a todo mundo, sem precisar de emprego. No Parque, dá par
 
 ## Parque de diversões
 
-Siga pela Avenida dos Ipês em direção ao Hanami ou pegue a trilha ao lado da MeloyRerlin. Também dá para escolher **Parque de diversões** no mapa. Ao sul dos brinquedos, o calçadão acompanha a praia.
+Siga pela Avenida dos Ipês em direção ao Hanami ou pegue a trilha ao lado da Leroy Merloy. Também dá para escolher **Parque de diversões** no mapa. Ao sul dos brinquedos, o calçadão acompanha a praia.
 
 ![Trilha entre as lojas e o parque](imagens/guia/tamoai-trilhas.png)
 

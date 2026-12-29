@@ -66,11 +66,11 @@ Todas param em sênior. O valor é em moedas por turno.
 | DJ | 36 | 63 | 90 | Karaokê, Balada |
 | Fotógrafo | 36 | 63 | 90 | Praia, Parque, Zoológico, Museu, Camping |
 | Assistente virtual | 35 | 61 | 88 | Coworking, home office |
-| Artesão | 34 | 60 | 85 | Museu, MeloyRerlin, Vila de Natal |
+| Artesão | 34 | 60 | 85 | Museu, Leroy Merloy, Vila de Natal |
 | Salva-vidas | 34 | 60 | 85 | Praia, Lago, Vila de Natal |
 | Cozinheiro | 32 | 56 | 80 | burgerQueen, Padaria, Restaurante japonês, Pizzaria |
-| Jardineiro | 32 | 56 | 80 | Zoológico, MeloyRerlin, Camping |
-| Vendedor | 32 | 56 | 80 | Praia, Topstop, MeloyRerlin, Geep, Sorveteria, MenteDivertida, Pet shop, Loja de roupas |
+| Jardineiro | 32 | 56 | 80 | Zoológico, Leroy Merloy, Camping |
+| Vendedor | 32 | 56 | 80 | Praia, Topstop, Leroy Merloy, Geep, Sorveteria, MenteDivertida, Pet shop, Loja de roupas |
 | Cuidador de animais | 30 | 53 | 75 | Zoológico, Pet shop |
 | Atendente | 28 | 49 | 70 | Quase todas as lojas e passeios |
 
@@ -103,10 +103,10 @@ O que cada uma pede e onde trabalha:
 | Psicólogo | Psicologia | Faculdade |
 | Advogado | Direito | Coworking, home office |
 | Analista de dados | Computação, Engenharia ou Administração | Coworking, home office |
-| Engenheiro | Engenharia | MeloyRerlin, Kartódromo, Coworking |
+| Engenheiro | Engenharia | Leroy Merloy, Kartódromo, Coworking |
 | Gerente de loja | Administração, ou sênior como atendente, vendedor, cozinheiro ou confeiteiro | As lojas e os lugares de comer |
 | Product designer | Computação ou Arquitetura | Coworking, home office |
-| Arquiteto | Arquitetura | Topstop, MeloyRerlin, Coworking, home office |
+| Arquiteto | Arquitetura | Topstop, Leroy Merloy, Coworking, home office |
 | Professor de língua estrangeira | Qualquer curso | Faculdade, Escolinha, Coworking, home office |
 | Professor | Qualquer curso | Faculdade, Escolinha |
 

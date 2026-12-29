@@ -46,7 +46,7 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | UFL (faculdade) | Estudar e fazer provas | Professor, professor de língua estrangeira, médico, atendente, astronauta |
 | WorkWe (coworking) | Trabalhar em profissões de computador | Assistente virtual, analista de dados, engenheiro de software, engenheiro, product designer, arquiteto, advogado, professor de língua estrangeira |
 | Topstop | Comprar móveis e decoração em cinco andares: sala e jantar, quarto e luzes, plantas e objetos, [galeria de quadros e tapetes](catalogo.md), paredes e festa | Vendedor, atendente, gerente de loja, arquiteto |
-| MeloyRerlin | [Seis andares](casa.md) com jardim e obra no térreo, cozinha no 1º, eletros no 2º, banheiro no 3º, cozinha e serviço no 4º, pisos e marcenaria no 5º | Vendedor, atendente, gerente de loja, engenheiro, arquiteto, jardineiro, artesão |
+| Leroy Merloy | [Seis andares](casa.md) com jardim e obra no térreo, cozinha no 1º, eletros no 2º, banheiro no 3º, cozinha e serviço no 4º, pisos e marcenaria no 5º | Vendedor, atendente, gerente de loja, engenheiro, arquiteto, jardineiro, artesão |
 
 ## Passeios
 
@@ -114,8 +114,8 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | ![Zetp (pet shop)](imagens/lugares/pet.webp)<br>**Zetp (pet shop)** | ![MenteDivertida (brinquedos)](imagens/lugares/brinquedos.webp)<br>**MenteDivertida (brinquedos)** |
 | ![Geep (carros)](imagens/lugares/carros.webp)<br>**Geep (carros)** | ![Topstop, sala e jantar](imagens/lugares/topstop.webp)<br>**Topstop, sala e jantar** |
 | ![Topstop, quarto e luzes](imagens/lugares/topstop-quarto.webp)<br>**Topstop, quarto e luzes** | ![Topstop, plantas e objetos](imagens/lugares/topstop-plantas.webp)<br>**Topstop, plantas e objetos** |
-| ![MeloyRerlin, jardim e obra](imagens/lugares/meloy.webp)<br>**MeloyRerlin, jardim e obra** | ![MeloyRerlin, cozinha](imagens/lugares/meloy-cozinha.webp)<br>**MeloyRerlin, cozinha** |
-| ![MeloyRerlin, banheiro](imagens/lugares/meloy-banheiro.webp)<br>**MeloyRerlin, banheiro** |  |
+| ![Leroy Merloy, jardim e obra](imagens/lugares/meloy.webp)<br>**Leroy Merloy, jardim e obra** | ![Leroy Merloy, cozinha](imagens/lugares/meloy-cozinha.webp)<br>**Leroy Merloy, cozinha** |
+| ![Leroy Merloy, banheiro](imagens/lugares/meloy-banheiro.webp)<br>**Leroy Merloy, banheiro** |  |
 
 ### Prédios
 

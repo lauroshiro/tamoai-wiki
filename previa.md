@@ -10,7 +10,7 @@ Na Casa 10, abra **Minha casa → Paredes e pisos → Paredes → Usar pisos**. 
 | --- | --- |
 | <img src="imagens/previa/galeria.png" width="235" alt="Galeria de revestimentos na Casa 10"> | ![Parede em Carrara e piso de madeira](imagens/previa/carrara.png) |
 
-## MeloyRerlin
+## Leroy Merloy
 
 ### 5º andar · Pisos
 

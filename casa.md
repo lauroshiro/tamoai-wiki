@@ -67,13 +67,13 @@ O jogo mostra o preço de cada mudança antes de cobrar.
 
 ## Como trocar o piso
 
-1. No 5º andar da MeloyRerlin, toque nas amostras para comparar os 43 pisos. Os acabamentos são gratuitos. Você pode escolher direto em casa.
+1. No 5º andar da Leroy Merloy, toque nas amostras para comparar os 43 pisos. Os acabamentos são gratuitos. Você pode escolher direto em casa.
 2. Abra **Minha casa → Paredes e pisos**. Na casa construída, escolha o cômodo. Na alugada, a escolha vale para a casa inteira.
 3. Se você é dono da Casa 10, **Escolher para casa 10** na loja abre o painel com a amostra selecionada. Confira a prévia e toque em **Aplicar**. A mudança vale para os dois andares. Repita para paredes, portas ou janelas. Para desfazer só uma escolha, selecione **Original** naquela linha e aplique.
 
 <details><summary>Ver as 43 amostras, do mármore Carrara à madeira mel</summary>
 
-![Mostruário de pisos da MeloyRerlin](imagens/guia/pisos.png)
+![Mostruário de pisos da Leroy Merloy](imagens/guia/pisos.png)
 
 </details>
 
@@ -108,7 +108,9 @@ São cinco andares, cada um com oito ambientes montados. Ao lado do elevador há
 
 Luzes, velas e neons acendem e apagam. O gato da sorte, o pêndulo, o cuco e a ampulheta se mexem.
 
-### MeloyRerlin
+### Leroy Merloy
+
+![Fachada da Leroy Merloy](imagens/lugares/leroy-merloy.png)
 
 O elevador ao fundo dá acesso aos seis pisos da loja. Jardim e obra ficam no térreo, cozinha no 1º, eletros no 2º e banheiro no 3º. No 4º você encontra cozinha e serviço. No 5º ficam pisos e marcenaria. Veja o [catálogo dos novos andares](catalogo.md).
 
@@ -123,7 +125,7 @@ Alguns preços dos primeiros departamentos estão na tabela abaixo.
 
 ### Como instalar uma torneira
 
-1. Compre a torneira na seção de banheiro da MeloyRerlin. Cada unidade serve para uma cuba.
+1. Compre a torneira na seção de banheiro da Leroy Merloy. Cada unidade serve para uma cuba.
 2. Ao arrumar os móveis, selecione a **pia** de cozinha ou banheiro. O menu **Torneira** aparece nas peças compatíveis. Numa pia dupla, escolha **Cuba 1** e **Cuba 2** separadamente. Para usar o mesmo modelo nas duas, tenha duas unidades.
 3. Confira a posição com **Girar** e confirme com **Colocar**. Se voltar à torneira original, a avulsa retorna ao estoque.
 

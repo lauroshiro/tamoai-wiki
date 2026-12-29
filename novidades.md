@@ -2,6 +2,11 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.16.2 · 29/12/2026
+
+- Cada conta existente na publicação recebeu **200 moedas** de presente uma única vez. Novas contas continuam começando com 300 moedas.
+- A loja de casa e jardim agora se chama **Leroy Merloy**. Continua ao lado da Topstop.
+
 ## 3.16.1 · 29/12/2026
 
 - Novos jogadores começam com **300 moedas**. Quem já jogava mantém o saldo.
@@ -31,7 +36,7 @@ _28/12/2026_
 - O parque de diversões mudou para a Avenida dos Ipês e ganhou uma orla. A pracinha cresceu até o calçadão. Arraste o mapa e use a roda do mouse para aproximar.
 - Hanshin conserta um banco perto da praça e também recebe visitas no Royal Parc 104. Você pode usar o guia local ou, se tiver pelo menos 18 anos, ativar a IA na conversa.
 - Ouça o pedido antes de aceitar uma missão. Nos trabalhos, procure o brilho dourado e interaja com o objeto. O progresso das missões antigas continua valendo.
-- A MeloyRerlin ganhou dois andares e a Topstop ganhou uma galeria. Na casa 10, abra Minha casa para trocar os acabamentos.
+- A Leroy Merloy ganhou dois andares e a Topstop ganhou uma galeria. Na casa 10, abra Minha casa para trocar os acabamentos.
 - Nos prédios, compare os apartamentos por andar ou por planta. No mapa, os atalhos de moradia acompanham os imóveis do seu personagem.
 - A trilha das lojas chega ao parque. No inverno, a neve diminui perto da praia e a areia continua à vista.
 
@@ -250,7 +255,7 @@ _28/12/2026_
 - Dois adultos que namoram já podem se casar: pedido com alianças, noivado e cerimônia. Na Catedral, o Pastor Augusto celebra.
 - Abriu a Virava, a joalheria da Campina, com colares, brincos e alianças. Dá para experimentar antes de comprar.
 - Móveis, carros, brinquedos e joias podem ser vendidos por 75% do valor pago.
-- A MeloyRerlin ganhou escada rolante nos quatro andares.
+- A Leroy Merloy ganhou escada rolante nos quatro andares.
 
 ## 3.8.2 · O outono ficou mais laranja
 
@@ -370,7 +375,7 @@ _27/12/2026_
 
 _27/12/2026_
 
-- A MeloyRerlin agora tem quatro andares, um para cada departamento: jardim e obra no térreo, cozinha, eletros e banheiro. O elevador fica no fundo.
+- A Leroy Merloy agora tem quatro andares, um para cada departamento: jardim e obra no térreo, cozinha, eletros e banheiro. O elevador fica no fundo.
 - Todas as peças do catálogo estão no mostruário.
 
 ## 3.6.7 · Para casa num toque
@@ -644,7 +649,7 @@ _25/12/2026_
 
 - Oito profissões novas, cada uma com o seu minigame: professor de língua estrangeira, confeiteiro, artesão, astronauta, mecânico, fotógrafo, jardineiro e motorista de ônibus.
 - Marcos de trabalho e de enfeitar a casa: 21 metas, e cada uma paga moedas na hora. Ficam na maleta, na aba Marcos.
-- Quem se forma em Arquitetura paga 15% menos na MeloyRerlin e na Topstop. Quem se forma em Engenharia, na MeloyRerlin e na Geep.
+- Quem se forma em Arquitetura paga 15% menos na Leroy Merloy e na Topstop. Quem se forma em Engenharia, na Leroy Merloy e na Geep.
 
 ## 3.1.11 · A loja de carros agora é Geep
 
@@ -751,7 +756,7 @@ _24/12/2026_
 
 - Compre um terreno na Rua dos Bordos e construa a sua casa por etapas: fundação, cada parede, telhado e pintura.
 - Térrea ou sobrado, com ou sem piscina, telhado de telha ou plano, e as cores que você quiser. Junte moedas, porque obra é cara!
-- Três lojas novas atrás da avenida: MeloyRerlin (casa e jardim), Topstop (móveis e decoração) e tamoCAR, com sete carros.
+- Três lojas novas atrás da avenida: Leroy Merloy (casa e jardim), Topstop (móveis e decoração) e tamoCAR, com sete carros.
 - Em casa, toque em “Minha casa” para arrumar os móveis. Quem passar pode entrar e visitar.
 - Toque em outra pessoa para cumprimentar, dar as mãos ou pedir em namoro. No site, terreno e namoro precisam de conta.
 
