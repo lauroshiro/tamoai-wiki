@@ -4,6 +4,36 @@ No Pet shop dá para adotar 24 pets. Um passeia com você, e todo mundo vê. Os 
 
 ![Os 24 pets](imagens/lugares/pets.webp)
 
+## Cuidados
+
+Abra **patinha → Meus pets → Cuidados** no cartão do bichinho. No [Casual](satisfacao.md), as três barras ficam em 50% sem exigir ração. No Real, cada pet tem sua própria rotina e seu próprio estoque.
+
+| Barra | Como preencher no Real |
+| --- | --- |
+| Diversão | Passeie com o pet. A distância rende pontos em blocos de pelo menos 5 metros. Bola, truques e esconde-esconde dão 50 pontos por vez. |
+| Alimentação | Na Zetp, toque na **Prateleira de rações**, escolha **Comprar ração** e selecione o pet. Use **Servir agora** para abrir os cuidados e escolha a porção na bolsa. |
+| Banho | Na Zetp, selecione **Dar banho** e escolha o pet. O banho vale no dia e nos dois dias seguintes. O primeiro banho completo do dia rende 24 moedas, uma vez por jogador. |
+
+Diversão e alimentação recomeçam a cada dia de Brasília. A satisfação do dia é a média das três barras. A geral inclui a média de hoje e as notas dos dias registrados. **Equilibrar tudo** no lampião também cuida dos seus pets e da Lani se ela for da sua família.
+
+O retrato fica **triste** abaixo de 40%, **satisfeito** de 40% a 79% e **radiante** a partir de 80%. O dragão medieval aparece nas três variantes.
+
+![Expressões dos pets lado a lado](imagens/lugares/expressoes.png)
+
+### Rações por grupo
+
+Cada coluna indica o preço em moedas e o ganho em pontos de alimentação. A barra para em 100. Se já tiver 70, a porção de 3 moedas completa a barra.
+
+| Grupo | 3 · +30 | 6 · +45 | 10 · +60 | 16 · +80 | 24 · +100 |
+| --- | --- | --- | --- | --- | --- |
+| Gatos | Frango | Salmão | Atum e abóbora | Pato e arroz | Truta e camarão |
+| Cachorros e Lani | Carne | Frango e arroz | Cordeiro | Salmão e batata | Peru e legumes |
+| Aves | Grãos | Milho e aveia | Papa de frutas | Mix tropical | Seleção da mata |
+| Dragões | Pedrinhas de brasa | Carvão crocante | Cristais de lava | Rubi defumado | Banquete vulcânico |
+| Porquinho | Milho | Aveia | Maçã | Abóbora e raízes | Pomar especial |
+| Panda-vermelho | Bambu | Brotos | Folhas e maçã | Pera e bambu | Bosque de brotos |
+| Ornitorrinco | Larvas | Minhocas | Insetos | Camarõezinhos | Seleção do rio |
+
 ## Passear com um pet compartilhado
 
 Quando um pet tem dois tutores, ele aparece para ambos em **Meus pets**. Quem chamou por último leva o bichinho. Ele mantém o mesmo nome e visual e acompanha você na escada rolante, no degrau de trás.
@@ -31,6 +61,8 @@ Em “Seus dados”, os cartões somam o que você fez com todos os pets. Logo a
 ## Personalizar
 
 O botão da patinha abre Meus pets. Ali você escolhe quem passeia, muda o nome e troca cor, roupinha e chapéu. O dragão medieval pode ser de fogo, gelo ou floresta.
+
+Para mudar um dragão, abra **Personalizar → Cor das escamas**. Experimente **Girar** e **Outra pose** antes de confirmar em **Ficou lindo!**. A primeira amostra restaura a cor natural.
 
 ![Tela de personalizar](imagens/lugares/pets-personalizar.webp)
 

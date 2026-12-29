@@ -1,7 +1,8 @@
 # Minigames de cada profissão
 
-São 125 minigames: cinco para cada profissão. Eles se revezam a cada turno, aparecem em todos os cargos e ficam mais difíceis a cada promoção. Conta e número só existem nas profissões de exatas: dados, software, engenharia, arquitetura e astronauta.
+São 130 minigames: cinco para cada profissão. Eles se revezam a cada turno, aparecem em todos os cargos e ficam mais difíceis a cada promoção.
 
+- [Psicólogo](#psicólogo)
 - [Advogado](#advogado)
 - [Analista de dados](#analista-de-dados)
 - [Arquiteto](#arquiteto)
@@ -27,6 +28,18 @@ São 125 minigames: cinco para cada profissão. Eles se revezam a cada turno, ap
 - [Salva-vidas](#salva-vidas)
 - [Vendedor](#vendedor)
 - [Veterinário](#veterinário)
+
+## Psicólogo
+
+Na clínica da [Faculdade](faculdade.md), escolha uma resposta em cada rodada.
+
+| Jogo | O que observar |
+| --- | --- |
+| Escuta | Identifique o que a pessoa contou. |
+| Acolhimento | Reconheça o sentimento sem julgar. |
+| Sigilo | Proteja a privacidade da consulta. |
+| Agenda | Confira a duração e o fim de cada atendimento. |
+| Resumo | Preserve o sentido do relato. |
 
 ## Advogado
 

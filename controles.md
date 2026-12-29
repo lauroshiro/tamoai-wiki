@@ -1,5 +1,7 @@
 # Controles e convivência
 
+**Lampião** · [Troque entre Casual e Real](satisfacao.md), consulte os avisos e toque nos ícones para ler as dicas. Digite `/afk` no chat para descansar por 20 segundos.
+
 No computador, quase tudo tem uma tecla. No celular, encoste o dedo em qualquer lugar e arraste: o joystick aparece ali. Um toque rápido usa objetos e fala com pessoas. Com dois dedos juntos, a câmera passeia e o personagem fica parado; um passo, ou o botão “Voltar para mim”, traz a câmera de volta. Afastar ou juntar os dedos dá zoom no jogo e, em lugar fechado, girar os dois em sentidos opostos mostra o outro lado. O botão do cadeado tranca o personagem no lugar: aí o joystick, ou as setas, movem a câmera, o que ajuda a arrumar a casa. O mapa do mundo tem zoom, com os botões + e − ou com dois dedos. Em todo lugar fechado (casa, apartamento, lojas, restaurantes, cinema, faculdade), o botão da seta em círculo, ao lado do + e do −, gira a vista: são quatro lados, um por toque; serve também para arrumar os móveis.
 
 ## Andar e agir

@@ -2,6 +2,14 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## Satisfação, pets e Psicologia
+
+- O [lampião](satisfacao.md) reúne a nota de hoje, a satisfação geral, os avisos e as dicas dos oito indicadores. Escolha Casual ou Real e use **Equilibrar tudo** uma vez por dia.
+- A [moradia](satisfacao.md#satisfação-geral-e-moradia) muda o limite da satisfação geral. Descansar em casa, na natureza ou sentado na orla recupera energia. Quem ainda não tem cama pode usar `/afk`.
+- [Cada pet](pets.md#cuidados) tem retrato com três expressões, diversão, alimentação e banho. A Zetp atende todos os pets e vende cinco rações por grupo.
+- [Psicologia](faculdade.md) é o sétimo curso. A clínica oferece consultas com Clara e uma [carreira com cinco minigames](minigames.md#psicólogo). A consulta e o culto completo recuperam energia e social e aliviam brainrot e burnout.
+- No painel restrito do dono, a lista de jogadores ganhou retratos e atualização própria. Os cartões mostram moedas ganhas, gastas e saldo.
+
 ## 3.16.0 · Da pracinha à orla
 
 _28/12/2026_

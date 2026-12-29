@@ -6,7 +6,9 @@ O tamoAI é uma cidade em pixels onde você trabalha, estuda, monta a sua casa, 
 
 **[Jogar agora](https://tamoai.kenshiro-analytics.workers.dev/)**: abre no navegador, no computador ou no celular, sem instalar nada. Se quiser, instale como app. Crie um usuário e um PIN, ou entre com o Google.
 
-**[Novidades da 3.16.0](novidades.md)** · [Conversar com Hanshin](hanshin.md) · [Comparar apartamentos](apartamentos.md) · [Consultar preços de móveis](catalogo.md)
+**[Satisfação e modos de jogo](satisfacao.md)** · [Cuidar dos pets](pets.md#cuidados)
+
+**[Novidades](novidades.md)** · [Conversar com Hanshin](hanshin.md) · [Comparar apartamentos](apartamentos.md) · [Consultar preços de móveis](catalogo.md)
 
 ![Avenida dos Ipês, parque de diversões, orla e praça](imagens/guia/mundi.png)
 
@@ -46,7 +48,7 @@ São quatro estações, uma por semana, com sol, chuva, neblina e neve. A vila d
 
 ## Minigames para todo gosto
 
-São 125 minigames de trabalho, cinco para cada uma das 25 profissões, e mais 39 nos passeios.
+São 130 minigames de trabalho, cinco para cada uma das 26 profissões, e mais 39 nos passeios.
 
 |   |   |   |
 | --- | --- | --- |
@@ -110,7 +112,8 @@ Abra o [Mundinho](controles.md#mapa-da-ilha) para viajar. O parque fica na Aveni
 | --- | --- |
 | [Hanshin, o Sábio](hanshin.md) | Onde encontrá-lo, como pedir dicas e quando a IA responde |
 | [Catálogo de móveis](catalogo.md) | Preços por modelo e fotos das coleções |
-| [Carreira](carreira.md) | As 25 profissões, os salários, os 125 minigames e como subir rápido |
+| [Satisfação](satisfacao.md) | Casual e Real, rotina, descanso, nota do dia e bônus de moradia |
+| [Carreira](carreira.md) | As 26 profissões, os salários, os 130 minigames e como subir rápido |
 | [Faculdade](faculdade.md) | Cursos, preços, provas e descontos |
 | [Pets](pets.md) | Pets para adotar, personalizar e aquários |
 | [Casa](casa.md) | Terreno, obra, móveis, carros e marcos de decoração |
@@ -120,14 +123,14 @@ Abra o [Mundinho](controles.md#mapa-da-ilha) para viajar. O parque fica na Aveni
 | [Controles](controles.md) | Teclas, botões, conversa, namoro e conta |
 | [Minigames dos passeios](passeios.md) | Os 39 jogos do zoológico, do parque e da vila do norte |
 | [Estações e temas](estacoes.md) | A cidade nas quatro estações, à noite, na chuva e em cada festa |
-| [Minigames de trabalho](minigames.md) | Imagens dos 125 minigames, por profissão |
+| [Minigames de trabalho](minigames.md) | Guia dos 130 minigames, por profissão |
 | [Novidades](novidades.md) | O que mudou em cada versão, desde a 0.1 |
 
 ## Sobre este repositório
 
 Aqui ficam o guia, as imagens e as novidades do jogo. O código do tamoAI é privado.
 
-Esta wiki acompanha a versão [3.16.0](novidades.md).
+[Histórico das atualizações](novidades.md)
 
 Textos e imagens do tamoAI: todos os direitos reservados.
 

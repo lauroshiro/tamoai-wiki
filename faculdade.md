@@ -1,6 +1,8 @@
 # Faculdade
 
-A Faculdade fica no beco atrás da Avenida da Diversão e tem seis cursos de oito semestres. Um diploma abre as profissões que chegam a CEO.
+**Clínica universitária** · Fale com Clara, escolha **Consulta gratuita**, diga o que pesou no seu dia e toque em **Concluir consulta**. Social e energia chegam a 100%, brainrot e burnout vão a zero. Para trabalhar na clínica, forme-se em Psicologia. [Ver os cinco minigames](minigames.md#psicólogo).
+
+A Faculdade fica no beco atrás da Avenida da Diversão e tem sete cursos de oito semestres. Um diploma abre as profissões que chegam a CEO.
 
 ![Faculdade](imagens/lugares/faculdade.webp)
 
@@ -20,6 +22,7 @@ Preços em moedas. O menor total é o de quem acerta tudo em todas as provas.
 | Curso | Por semestre | Curso inteiro | Menor total | Profissões que abre |
 | --- | --- | --- | --- | --- |
 | Administração | 50 | 400 | 225 | Gerente de loja, analista de dados |
+| Psicologia | 60 | 480 | 270 | Psicólogo |
 | Direito | 60 | 480 | 270 | Advogado |
 | Arquitetura | 60 | 480 | 270 | Arquiteto, product designer |
 | Ciência da Computação | 60 | 480 | 270 | Engenheiro de software, analista de dados, product designer, astronauta |

@@ -4,7 +4,7 @@ As dez missões dos moradores rendem 920 moedas ao todo e 300 de experiência na
 
 ## A sua luz
 
-O lampião no alto da tela mostra como vai a sua vida na cidade. Toque nele para ver o que já o acende e o que ainda pode ajudar. Ele não dá moedas.
+Abra o lampião e expanda **Sua luz e conquistas**. Os pontos de luz abaixo contam conquistas. As [notas de satisfação](satisfacao.md) acompanham a rotina e a moradia. Ele não dá moedas.
 
 | O que você constrói | Quanto acende |
 | --- | --- |

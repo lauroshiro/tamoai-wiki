@@ -1,5 +1,7 @@
 # Apartamentos
 
+[Veja como o aluguel e a compra afetam a satisfação geral](satisfacao.md#satisfação-geral-e-moradia). Só o maior bônus de moradia conta.
+
 São 80 apartamentos em dois prédios de dez andares, com quatro por andar. Dá para visitar todos, alugar por dia ou comprar.
 
 ![Apartamento do 10º andar do El Meridiano, ao entardecer](imagens/lugares/apartamento-el-meridiano.webp)

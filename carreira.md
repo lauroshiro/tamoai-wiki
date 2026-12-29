@@ -1,6 +1,6 @@
 # Trabalho e carreira
 
-Você sobe de cargo com experiência, e o jeito mais rápido de ganhar experiência é jogar o minigame da profissão. São 25 profissões: 13 vão até sênior e 12 chegam a CEO.
+Você sobe de cargo com experiência, e o jeito mais rápido de ganhar experiência é jogar o minigame da profissão. São 26 profissões: 13 vão até sênior e 13 chegam a CEO.
 
 ![Coworking](imagens/lugares/coworking.webp)
 
@@ -82,6 +82,7 @@ Todas param em sênior. O valor é em moedas por turno.
 | Médico | 100 | 175 | 250 | 325 | 400 | 560 | 875 |
 | Veterinário | 85 | 149 | 213 | 276 | 340 | 476 | 744 |
 | Engenheiro de software | 80 | 140 | 200 | 260 | 320 | 448 | 700 |
+| Psicólogo | 75 | 131 | 188 | 244 | 300 | 420 | 656 |
 | Advogado | 75 | 131 | 188 | 244 | 300 | 420 | 656 |
 | Analista de dados | 65 | 114 | 163 | 211 | 260 | 364 | 625 |
 | Engenheiro | 70 | 123 | 175 | 228 | 280 | 392 | 613 |
@@ -99,6 +100,7 @@ O que cada uma pede e onde trabalha:
 | Médico | Medicina | Estádio, Faculdade |
 | Veterinário | Medicina | Zoológico, Pet shop |
 | Engenheiro de software | Computação | Coworking, home office |
+| Psicólogo | Psicologia | Faculdade |
 | Advogado | Direito | Coworking, home office |
 | Analista de dados | Computação, Engenharia ou Administração | Coworking, home office |
 | Engenheiro | Engenharia | MeloyRerlin, Kartódromo, Coworking |
@@ -133,10 +135,11 @@ Cada marco paga uma vez só, na hora. Eles ficam na maleta, na aba Marcos.
 
 Veja as [imagens de todos os minigames](minigames.md).
 
-São 125 minigames, cinco por profissão. Eles se revezam a cada turno e ficam mais difíceis a cada cargo: mais rápidos, com mais peças e menos folga para errar.
+São 130 minigames, cinco por profissão. Eles se revezam a cada turno e ficam mais difíceis a cada cargo: mais rápidos, com mais peças e menos folga para errar.
 
 | Profissão | Minigames |
 | --- | --- |
+| Psicólogo | Escuta, Acolhimento, Sigilo, Agenda, Resumo |
 | Advogado | Prova que desmente, Cláusula trocada, Protesto!, Mural de pistas, Convença o júri |
 | Analista de dados | Leia o gráfico, SQL na ordem, Número estranho, Chave com chave, Próximo ponto |
 | Arquiteto | Fachada simétrica, Planta no terreno, Escala do desenho, Luz da manhã, Da planta ao volume |
@@ -177,11 +180,11 @@ Todas as missões aparecem por sorteio, e as últimas que você fez ficam de for
 
 | A partir de | O que entra | Quem recebe |
 | --- | --- | --- |
-| JR | 3 missões de pistas: leia o que a pessoa conta e escolha o que combina | Todas as 25 profissões |
-| JR, na época certa | 1 missão de época: inverno, primavera, verão, outono, Natal (dezembro) ou festa junina (junho) | Todas as 25 profissões |
-| Sênior | 3 missões com um jogo próprio | Todas as 25 profissões |
-| Gerente ou especialista | mais 3 missões com jogo próprio, como montar a equipe | As 12 profissões que passam de sênior |
-| Diretor, principal, CEO ou CTO | mais 3, entre elas a reunião das cinco decisões | As 12 profissões que passam de sênior |
+| JR | 3 missões de pistas: leia o que a pessoa conta e escolha o que combina | Todas as 26 profissões |
+| JR, na época certa | 1 missão de época: inverno, primavera, verão, outono, Natal (dezembro) ou festa junina (junho) | Todas as 26 profissões |
+| Sênior | 3 missões com um jogo próprio | Todas as 26 profissões |
+| Gerente ou especialista | mais 3 missões com jogo próprio, como montar a equipe | As 13 profissões que passam de sênior |
+| Diretor, principal, CEO ou CTO | mais 3, entre elas a reunião das cinco decisões | As 13 profissões que passam de sênior |
 
 São 247 missões. Alguns exemplos de jogo próprio:
 
