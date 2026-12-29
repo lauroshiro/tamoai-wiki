@@ -2,6 +2,10 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## Piloto do Hanshin · 29/12/2026
+
+Durante sete dias, o [chat do Hanshin](hanshin.md) usa apenas respostas de IA. A consulta leva em conta até duas trocas recentes. Jogadores adultos podem escolher compartilhar as próximas mensagens com o dono para avaliar a qualidade. O painel separa o consumo de geração e de moderação.
+
 ## Cores dos dragões
 
 Agora você pode combinar as [cores das escamas e da crina ou dos detalhes](pets.md#cores-dos-dragões) nos sete modelos. Cada modelo tem 196 combinações.
