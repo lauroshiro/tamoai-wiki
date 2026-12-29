@@ -2,6 +2,10 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## Cores dos dragões
+
+Agora você pode combinar as [cores das escamas e da crina ou dos detalhes](pets.md#cores-dos-dragões) nos sete modelos. Cada modelo tem 196 combinações.
+
 ## Satisfação, pets e Psicologia
 
 - O [lampião](satisfacao.md) reúne a nota de hoje, a satisfação geral, os avisos e as dicas dos oito indicadores. Escolha Casual ou Real e use **Equilibrar tudo** uma vez por dia.

@@ -62,9 +62,15 @@ Em “Seus dados”, os cartões somam o que você fez com todos os pets. Logo a
 
 O botão da patinha abre Meus pets. Ali você escolhe quem passeia, muda o nome e troca cor, roupinha e chapéu. O dragão medieval pode ser de fogo, gelo ou floresta.
 
-Para mudar um dragão, abra **Personalizar → Cor das escamas**. Experimente **Girar** e **Outra pose** antes de confirmar em **Ficou lindo!**. A primeira amostra restaura a cor natural.
-
 ![Tela de personalizar](imagens/lugares/pets-personalizar.webp)
+
+### Cores dos dragões
+
+Em **Meus pets → Personalizar**, escolha a **Cor das escamas** e depois a **Cor da crina** no dragão chinês ou a **Cor dos detalhes** nos demais. Cada seletor tem 14 opções, incluindo a natural. Você pode restaurar uma cor sem alterar a outra.
+
+Para fazer o dragão do meio, escolha **Branco** nas escamas e **Turquesa** na crina. Use **Girar** e **Outra pose** para conferir o resultado. Salve em **Ficou lindo!**
+
+![Dragão chinês natural, branco com crina turquesa e preto com crina dourada](imagens/lugares/dragoes.png)
 
 ## Aquários
 
