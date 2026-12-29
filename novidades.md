@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.16.1 · 29/12/2026
+
+- Novos jogadores começam com **300 moedas**. Quem já jogava mantém o saldo.
+- Ao alugar ou comprar um [apartamento vazio](apartamentos.md#o-que-fica-no-apartamento), você fica com a cama de casal do quarto principal que viu na visita.
+- A [troca de cor dos pets](pets.md#personalizar) custa **15 moedas** por confirmação. Você pode experimentar à vontade antes de decidir.
+
 ## Piloto do Hanshin · 29/12/2026
 
 Durante sete dias, o [chat do Hanshin](hanshin.md) usa apenas respostas de IA. A consulta leva em conta até duas trocas recentes. Jogadores adultos podem escolher compartilhar as próximas mensagens com o dono para avaliar a qualidade. O painel separa o consumo de geração e de moderação.

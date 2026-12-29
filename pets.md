@@ -60,15 +60,17 @@ Em “Seus dados”, os cartões somam o que você fez com todos os pets. Logo a
 
 ## Personalizar
 
-O botão da patinha abre Meus pets. Ali você escolhe quem passeia, muda o nome e troca cor, roupinha e chapéu. O dragão medieval pode ser de fogo, gelo ou floresta.
+Fale com a Bia na Zetp e escolha **Personalizar pets** ou abra **Meus pets** pelo botão da patinha. Escolha o bichinho e toque em **Personalizar**.
 
-![Tela de personalizar](imagens/lugares/pets-personalizar.webp)
+Experimentar cores é grátis. Se escolher uma cor diferente, o botão mostra **Confirmar · 15 moedas**. Você só paga ao confirmar. Mudar duas cores do dragão de uma vez custa as mesmas 15 moedas. Trocar apenas a roupinha ou o chapéu continua grátis. O dragão medieval pode ser de fogo, gelo ou floresta.
+
+![Provador da Zetp com o preço da troca de cor](imagens/lugares/pets-cor.png)
 
 ### Cores dos dragões
 
 Em **Meus pets → Personalizar**, escolha a **Cor das escamas** e depois a **Cor da crina** no dragão chinês ou a **Cor dos detalhes** nos demais. Cada seletor tem 14 opções, incluindo a natural. Você pode restaurar uma cor sem alterar a outra.
 
-Para fazer o dragão do meio, escolha **Branco** nas escamas e **Turquesa** na crina. Use **Girar** e **Outra pose** para conferir o resultado. Salve em **Ficou lindo!**
+Para fazer o dragão do meio, escolha **Branco** nas escamas e **Turquesa** na crina. Use **Girar** e **Outra pose** para conferir o resultado. Salve em **Confirmar · 15 moedas**.
 
 ![Dragão chinês natural, branco com crina turquesa e preto com crina dourada](imagens/lugares/dragoes.png)
 

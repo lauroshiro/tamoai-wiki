@@ -13,6 +13,16 @@ São 80 apartamentos em dois prédios de dez andares, com quatro por andar. Dá 
 
 Entre no saguão, chame o elevador e escolha o andar. Os vagos aparecem mobiliados, para você ver a planta por dentro.
 
+## O que fica no apartamento
+
+Ao alugar ou comprar um apê vazio, você fica com **a cama de casal do quarto principal** na posição em que a viu durante a visita. Se houver várias suítes, procure a maior delas. A cozinha, os banheiros e a área de serviço também vêm prontos. Os outros móveis são só para a visita.
+
+Você pode deitar na cama logo no primeiro dia. Se decidir movê-la ou guardá-la, sua escolha fica salva. Seus móveis acompanham você quando muda de apartamento.
+
+![Quarto principal depois de alugar no El Meridiano](imagens/lugares/ape-cama.png)
+
+[Veja também a suíte depois da compra no Royal Parc](imagens/lugares/ape-cama-royal.png)
+
 ## Como comparar as plantas
 
 Na lista do prédio, use **Por andar** para ver a planta junto do número de cada apartamento. Se já sabe quantos quartos quer, escolha **Por planta**. Assim dá para comparar os preços do mesmo modelo em vários andares antes de visitar. Toque no número para conhecer o imóvel.
