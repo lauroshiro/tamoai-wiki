@@ -115,6 +115,26 @@ Cada bicho entra do seu jeito: o cachorro fareja a porta, o gato salta, a cacatu
 | Ornitorrinco | Banheira de madeira 30, tronco oco 35, toca do rio 40, cabana de junco 45, laguinho 55 |
 | Dragões | Caverna de pedra 90, ninho de lava 130, torre do castelo 180, templo de jade 200, monte de tesouro 250 |
 
+### Casinhas dos bichos raros e do veado
+
+As casinhas dos 10 bichos raros da [Mata do Respiro](mata.md) e a do veado não são vendidas em loja. Quem faz é o Hanshin, na pracinha: fale com ele e escolha **Encomendar casinha de bicho da mata**. Ela fica pronta na hora e vai para a sua lista de móveis. Para encomendar, o bicho precisa morar com você. Há três acabamentos, natural, noite e ouro, pelo mesmo preço.
+
+| Bicho | Casinha | Preço em lumens |
+| --- | --- | --- |
+| Unicórnio | Pavilhão do Arco-Íris | 4.000 |
+| Cervo prateado | Clareira da Lua | 3.500 |
+| Urso-espírito | Cabana do Inverno | 3.000 |
+| Onça-pintada | Templo da Selva | 2.400 |
+| Lince-da-serra | Gruta de Cristal | 2.400 |
+| Bode-montanhês | Pico do Vento | 2.000 |
+| Lobo-guará | Rancho do Cerrado | 2.000 |
+| Raposa-da-aurora | Toca da Aurora | 1.800 |
+| Lebre-de-chifres | Casa-Cogumelo | 1.500 |
+| Tamanduá-bandeira | Cupinzeiro Real | 1.500 |
+| Veado | Abrigo da Clareira | 900 |
+
+A Clareira da Lua mostra a fase que você escolher: nova, crescente, cheia ou minguante. Em **Muda sozinha**, ela acompanha a lua de verdade. Depois de colocada, toque nela em casa para mudar a fase de graça. Os outros bichos silvestres comuns usam as casinhas de cachorro.
+
 ## Aquários
 
 Os aquários também são vendidos no Pet shop, em quatro tamanhos, de £5 a £500. Coloque em casa, clique e escolha quem mora nele entre os peixes que você já pescou no lago. A bota velha também vale.

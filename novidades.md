@@ -2,6 +2,15 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.34.0 · 30/12/2026
+
+**Casinhas sob encomenda**
+
+- Os 10 bichos raros da [Mata do Respiro](mata.md) e o veado agora têm [casinha própria](pets.md), como o Pavilhão do Arco-Íris do unicórnio e o Templo da Selva da onça-pintada.
+- Elas não estão em loja nenhuma. Fale com o Hanshin, na pracinha, e escolha **Encomendar casinha de bicho da mata**: ele faz à mão, na sua frente, em três acabamentos.
+- Custam de £900 a £4.000, e o bicho precisa morar com você.
+- Na Clareira da Lua, do cervo prateado, você escolhe a fase da lua ou deixa que ela acompanhe a de verdade.
+
 ## 3.33.0 · 30/12/2026
 
 **O parque chega à praia**
