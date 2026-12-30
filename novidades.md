@@ -2,6 +2,11 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.21.0 · 30/12/2026
+
+- Seus dados agora separa o seu tempo de jogo: quanto foi no modo Casual e quanto foi no Real. Tudo o que você jogou até aqui entrou em Casual.
+- Duas [medalhas](missoes-e-jogos.md#medalhas) novas, Sem pressa (Casual) e Vida real (Real), e dois troféus: Devagar também chega (Casual) e Um dia de cada vez (Real).
+
 ## 3.20.0 · 30/12/2026
 
 - A Leroy Merloy tem dez coisas novas de [jardim](casa.md): mangueira, regador, irrigador, laguinho de carpas, treliça com rosas, cata-vento, banheira de passarinho, espantalho, carrinho florido e mesa de piquenique.

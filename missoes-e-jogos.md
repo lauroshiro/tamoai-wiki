@@ -234,6 +234,8 @@ Cada medalha tem três níveis. Elas ficam em Seus dados, no botão do livro ver
 | Medalha | O que conta | Níveis |
 | --- | --- | --- |
 | Tô em casa | Tempo de jogo | 1 h, 10 h, 50 h |
+| Sem pressa | Tempo jogado no modo Casual | 2 h, 15 h e 60 h |
+| Vida real | Tempo jogado no modo Real | 1 h, 10 h e 50 h |
 | Pé na estrada | Distância caminhada | 500 m, 5 km, 42,2 km |
 | Pé de vento | Distância corrida | 200 m, 2 km, 10 km |
 | Turista | Lugares visitados | 10, 20, 30 |
@@ -266,3 +268,4 @@ Cada medalha tem três níveis. Elas ficam em Seus dados, no botão do livro ver
 - **O seu livro:** cada dia jogado vira um capítulo, com três a cinco coisas que você fez. Ele aparece quando você volta no dia seguinte ou quando escolhe "Dormir e encerrar o dia" na cama. Dia com menos de três acontecimentos se junta ao próximo. O dia vira às 4 da manhã. Tudo fica em Seus dados, na aba História.
 - **Medalhas novas:** Sapatinho na janela, Olhos de surpresa, Lugar na fila, Frio na barriga, Mais uma volta, Luz, palco e pista, Amizade com o mato, Mão na roda, Suor do bem e Autor da própria história.
 - **Troféus novos:** Um livro inteiro (7, 30 e 100 capítulos), Placar da cidade (recorde em 8, 20 e 40 jogos) e Luz acesa para os outros (15, 60 e 200 pedidos e missões).
+- **Troféus de tempo de jogo:** Devagar também chega (modo Casual) e Um dia de cada vez (modo Real), com 5, 30 e 100 horas em cada modo. O que foi jogado antes da versão 3.21.0 conta como Casual.
