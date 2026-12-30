@@ -135,3 +135,19 @@ Quem chega longe nas faculdades e nas carreiras ganha troféus. Todo gesto tem s
 ## Instalar o app
 
 Dá para instalar o tamoAI no celular e no computador, pelo botão “Instalar o app”, na tela de início ou em Opções. No iPhone, o jogo mostra o passo a passo.
+
+## Se a internet cair
+
+Com o jogo já aberto, dá para continuar jogando sem internet. O progresso fica guardado no aparelho e vai para a sua conta quando a internet volta, mesmo que você feche o jogo antes disso.
+
+Se você jogou em outro aparelho nesse meio tempo, os dois progressos se juntam: luminários, experiência e contadores somam, recordes ficam com o melhor, e coleções se unem. Em roupa, casamento e visual do pet, vale o que já estava na conta. Um aviso no alto da tela diz que juntou.
+
+Na casa, dá para arrumar os móveis e trocar as cores. Se ela também mudou em outro aparelho, ou pela pessoa que mora com você, as mudanças se juntam. Na mesma peça ou no mesmo lugar, fica a última, e o que não couber volta para a sua lista.
+
+Conversar, transferir luminários, comprar ou alugar imóveis, fazer obra e casar precisam de internet. O aluguel não é cobrado pelos dias jogados sem ela.
+
+## Jogar sem internet
+
+Para abrir o jogo sem internet, baixe a cidade antes: em Opções, toque em Baixar para jogar sem internet. São cerca de 11 MB, e o melhor é usar o wi-fi. É preciso já ter entrado na sua conta naquele aparelho.
+
+Depois disso, o jogo abre até sem sinal, com a sua casa como estava na última conexão. A cópia se atualiza sozinha quando sai uma versão nova. Para liberar o espaço, toque em Apagar a cópia, no mesmo lugar. O seu progresso não é apagado.

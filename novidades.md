@@ -2,6 +2,14 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.28.0 · 30/12/2026
+
+- Dá para [jogar sem internet](controles.md#jogar-sem-internet): em Opções, toque em Baixar para jogar sem internet. A cidade inteira fica guardada no aparelho, cerca de 11 MB, e o jogo abre até sem sinal. A cópia se atualiza sozinha a cada versão nova.
+- Se a internet cair, [continue jogando](controles.md#se-a-internet-cair): o que você fez se soma ao que já estava na conta, mesmo que você tenha jogado em outro aparelho no meio.
+- Vale também se você fechar o jogo sem internet e abrir de novo depois. Um aviso no alto da tela diz quando os dois foram juntados.
+- Dá para arrumar os móveis e trocar as cores da casa sem internet. Se ela também mudou em outro aparelho, fica a última mudança, e o que não couber volta para a sua lista.
+- Conversar, transferir luminários, casar, fazer obra e comprar ou alugar imóveis continuam pedindo internet.
+
 ## 3.27.0 · 30/12/2026
 
 - Dá para [transferir luminários](controles.md#transferir-luminários): toque no seu saldo ou na outra pessoa. O valor chega na hora, mesmo se ela estiver fora do jogo. Contas novas esperam 24 horas.
