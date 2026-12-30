@@ -123,7 +123,9 @@ Alguns preços dos primeiros departamentos estão na tabela abaixo.
 | Cozinha | Geladeira 160, fogão com bancada 130, torre de fornos 240, ilha de mármore 300, pia com armário 70, armário de despensa 70 |
 | Banheiro | Vaso sanitário 30, pia de banheiro 45, chuveiro 90, banheira 180, lavabo de mármore 65, pia dupla 90, bancada com pia 60, chuveiro duplo 160, vidro de box 12, piso de box 10 |
 | Eletros | TV com rack 75, máquina de lavar 85, tanque e bancada 30, ventilador 6, luminária de teto baixo 9, ar-condicionado 60, armário baixo 40, TV de parede 70 |
-| Jardim | Árvore de sombra 35, ipê-rosa 45, pinheiro 30, palmeira 60, canteiros (rosa, amarelo, lilás) 8, arbusto 5, caminho de pedra 3, cerca branca 4, banco de jardim 22, lampião 40, espreguiçadeira 18, churrasqueira 140, fogueira 45, fonte 95, gnomo 3, mesa com guarda-sol 38, deck de madeira grande 48, deck de madeira 12, passarela de madeira 40, círculo de pedrisco 8, oliveira 50, lavanda 5, tronco de sentar 9, tronco com manta vermelha 12, tronco com manta verde 12, casinha do gás 14, balizador 8 |
+| Jardim | Árvore de sombra 35, ipê-rosa 45, pinheiro 30, palmeira 60, canteiros (rosa, amarelo, lilás) 8, arbusto 5, caminho de pedra 3, cerca branca 4, banco de jardim 22, lampião 40, espreguiçadeira 18, churrasqueira 140, fogueira 45, fonte 95, gnomo 3, mesa com guarda-sol 38, deck de madeira grande 48, deck de madeira 12, passarela de madeira 40, círculo de pedrisco 8, oliveira 50, lavanda 5, tronco de sentar 9, tronco com manta vermelha 12, tronco com manta verde 12, casinha do gás 14, balizador 8, mangueira de jardim 30, regador 6, irrigador 24, carrinho de mão florido 18, laguinho de carpas 85, treliça com rosas 22, cata-vento 10, banheira de passarinho 20, espantalho 12, mesa de piquenique 36 |
+
+Com a mangueira de jardim no quintal ou na varanda, toque nela para [dar banho nos pets](pets.md#cuidados) ou regar as plantas. O irrigador liga e desliga.
 
 As casinhas dos pets têm uma seção só delas: veja a lista em [Pets](pets.md#casinhas).
 

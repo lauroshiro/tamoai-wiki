@@ -16,7 +16,7 @@ Abra **patinha → Meus pets → Cuidados** no cartão do bichinho. No [Casual](
 | --- | --- |
 | Diversão | Passeie com o pet. A distância rende pontos em blocos de pelo menos 5 metros. Bola, truques e esconde-esconde dão 50 pontos por vez. |
 | Alimentação | Na Zetp, toque na **Prateleira de rações**, escolha **Comprar ração** e selecione o pet. Depois, toque no pet e em **Alimentar**, ou use **Servir** nos cuidados. Com a barriga em 100%, ele não aceita mais. |
-| Banho | Na Zetp, selecione **Dar banho** e escolha o pet. O banho vale no dia e nos dois dias seguintes. O primeiro banho completo do dia rende 24 moedas, uma vez por jogador. |
+| Banho | Em casa, com a [mangueira de jardim](casa.md) por perto, toque nela ou no pet e escolha **Dar banho**: é de graça. Na Zetp, selecione **Dar banho** e escolha o pet. O banho vale no dia e nos dois dias seguintes. O primeiro banho completo do dia rende 24 moedas, uma vez por jogador, em casa ou na Zetp. |
 
 Diversão e alimentação recomeçam a cada dia de Brasília. A satisfação do dia é a média das três barras. A geral inclui a média de hoje e as notas dos dias registrados. **Equilibrar tudo** no lampião também cuida dos seus pets e da Lani se ela for da sua família.
 

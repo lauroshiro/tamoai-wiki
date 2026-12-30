@@ -2,6 +2,17 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.20.0 · 30/12/2026
+
+- A Leroy Merloy tem dez coisas novas de [jardim](casa.md): mangueira, regador, irrigador, laguinho de carpas, treliça com rosas, cata-vento, banheira de passarinho, espantalho, carrinho florido e mesa de piquenique.
+- Com a mangueira no quintal ou na varanda, dá para [dar banho nos pets](pets.md#cuidados) em casa. Toque nela ou no pet e escolha Dar banho.
+- A mangueira também rega as plantas, e o irrigador liga e desliga.
+
+## 3.19.1 · 30/12/2026
+
+- O tutorial agora explica a satisfação: a do dia e a geral, o que enche cada barra e a diferença entre Casual e Real. Para rever, abra Missões e toque em “Ver o mini tutorial”.
+- Dá para tocar nas dicas e trocar de modo durante o tutorial, sem sair dele.
+
 ## 3.19.0 · 30/12/2026
 
 - Toque no seu pet e escolha [Alimentar](pets.md#cuidados): ele come na tigela na sua frente. No Casual é de graça. No Real, ele come a ração que você comprou na Zetp.
