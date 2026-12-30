@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.19.0 · 30/12/2026
+
+- Toque no seu pet e escolha [Alimentar](pets.md#cuidados): ele come na tigela na sua frente. No Casual é de graça. No Real, ele come a ração que você comprou na Zetp.
+- Quando o que você toca tem mais de quatro opções, elas aparecem em volta dele, cada uma com o seu desenho. As que têm o sinal de mais abrem outras; toque no meio para voltar.
+- O [Hanshin](hanshin.md) agora sabe explicar como alimentar os pets.
+
 ## 3.18.1 · 30/12/2026
 
 - A pracinha estava lotada, e cinco moradores se espalharam pela cidade: Dona Lurdes na Avenida dos Ipês, Bento na Orla, Íris na Orla do parque, Téo na Rua do Lago e Duda na Biblioteca. As [missões](missoes-e-jogos.md) são as mesmas.

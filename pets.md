@@ -8,12 +8,14 @@ Ao adotar, escolha o nome e se o pet é macho ou fêmea. Para quem já tem pet, 
 
 ## Cuidados
 
-Abra **patinha → Meus pets → Cuidados** no cartão do bichinho. No [Casual](satisfacao.md), que já vem ligado, as três barras ficam em 50% e a ração não aparece à venda. Para dar ração, toque no lampião e escolha **Real**. Nele, cada pet tem sua própria rotina e seu próprio estoque.
+Para alimentar, toque no seu pet e em **Alimentar**: ele come na tigela na sua frente.
+
+Abra **patinha → Meus pets → Cuidados** no cartão do bichinho. No [Casual](satisfacao.md), que já vem ligado, as três barras ficam em 50%, a ração não aparece à venda e alimentar é de graça. No **Real**, que se escolhe no lampião, cada pet tem sua própria rotina e seu próprio estoque.
 
 | Barra | Como preencher no Real |
 | --- | --- |
 | Diversão | Passeie com o pet. A distância rende pontos em blocos de pelo menos 5 metros. Bola, truques e esconde-esconde dão 50 pontos por vez. |
-| Alimentação | Na Zetp, toque na **Prateleira de rações**, escolha **Comprar ração** e selecione o pet. Use **Servir agora** para abrir os cuidados e escolha a porção na bolsa. Se o pet estiver por perto, ele come na tigela na sua frente. |
+| Alimentação | Na Zetp, toque na **Prateleira de rações**, escolha **Comprar ração** e selecione o pet. Depois, toque no pet e em **Alimentar**, ou use **Servir** nos cuidados. Com a barriga em 100%, ele não aceita mais. |
 | Banho | Na Zetp, selecione **Dar banho** e escolha o pet. O banho vale no dia e nos dois dias seguintes. O primeiro banho completo do dia rende 24 moedas, uma vez por jogador. |
 
 Diversão e alimentação recomeçam a cada dia de Brasília. A satisfação do dia é a média das três barras. A geral inclui a média de hoje e as notas dos dias registrados. **Equilibrar tudo** no lampião também cuida dos seus pets e da Lani se ela for da sua família.
@@ -54,7 +56,7 @@ Toque na casinha de cachorro para descobrir quais pets moram ali.
 
 ## Brincar
 
-Clique no pet para fazer carinho, jogar o brinquedo dele (cada um tem o seu e brinca do seu jeito), chamar, mandar sentar ou deitar e ver o truque dele. No chat, use o nome: "Pipoca, vem!". Quem voa vem voando.
+Clique no pet e as opções aparecem em volta dele. Faça carinho e alimente. Em **Brincar**, jogue o brinquedo dele (cada um tem o seu e brinca do seu jeito) e veja o truque. Em **Comandos**, chame e mande sentar ou deitar. No chat, use o nome: "Pipoca, vem!". Quem voa vem voando.
 
 ## Dados de cada pet
 
