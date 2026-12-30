@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.29.0 · 30/12/2026
+
+- Quem mora junto tem uma [lista da casa](controles.md#lista-da-casa): o que sai do lugar vai para ela, e os dois veem e usam.
+- Os dois podem guardar móveis. Vender continua só com o titular.
+- Na casa original do Hanami, a lista é de todos os donos.
+
 ## 3.28.0 · 30/12/2026
 
 - Dá para [jogar sem internet](controles.md#jogar-sem-internet): em Opções, toque em Baixar para jogar sem internet. A cidade inteira fica guardada no aparelho, cerca de 11 MB, e o jogo abre até sem sinal. A cópia se atualiza sozinha a cada versão nova.

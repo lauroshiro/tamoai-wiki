@@ -87,13 +87,19 @@ Vale para quem namora, está noivo ou já se casou. Cada casa pronta ou apartame
 
 1. O titular toca no par ou abre **Minha casa → Morar juntos**. Escolhe o imóvel e toca em **Convidar**.
 2. O par abre **Minha casa → Morar juntos** e escolhe **Aceitar** ou **Recusar**. O convite fica salvo mesmo se o par estiver offline.
-3. Com o aceite, os dois encontram o imóvel no mapa e em **Minha casa**. Dentro dele, o par pode abrir **Nossa casa → Arrumar os móveis** para colocar, mover e girar peças.
+3. Com o aceite, os dois encontram o imóvel no mapa e em **Minha casa**. Dentro dele, o par pode abrir **Nossa casa → Arrumar os móveis** para colocar, mover, girar e guardar peças.
 
 | Convite | Depois do aceite | Dentro do apê |
 | --- | --- | --- |
 | ![Convite para morar juntos](imagens/guia/morar-convite.png) | ![Apartamento compartilhado](imagens/guia/morar-aceito.png) | ![Decoração compartilhada](imagens/guia/morar-nossa.png) |
 
-O imóvel conta para a [satisfação geral](satisfacao.md#satisfação-geral-e-moradia) dos dois. O limite continua em três imóveis, e só o maior bônus vale. O titular decide sobre venda, devolução e retirada dos móveis.
+O imóvel conta para a [satisfação geral](satisfacao.md#satisfação-geral-e-moradia) dos dois. O limite continua em três imóveis, e só o maior bônus vale. O titular decide sobre a venda e a devolução.
+
+### Lista da casa
+
+Em **Arrumar os móveis**, as peças guardadas aparecem em dois grupos: **Da casa**, que é dos dois, e **Só suas**. O que sai do lugar vai para a lista da casa. O que cada um compra fica na própria lista até ser colocado.
+
+Se o casal deixar de morar junto, a lista da casa fica com o imóvel, para o titular.
 
 ### Quem paga o aluguel
 
@@ -142,7 +148,7 @@ Com o jogo já aberto, dá para continuar jogando sem internet. O progresso fica
 
 Se você jogou em outro aparelho nesse meio tempo, os dois progressos se juntam: luminários, experiência e contadores somam, recordes ficam com o melhor, e coleções se unem. Em roupa, casamento e visual do pet, vale o que já estava na conta. Um aviso no alto da tela diz que juntou.
 
-Na casa, dá para arrumar os móveis e trocar as cores. Se ela também mudou em outro aparelho, ou pela pessoa que mora com você, as mudanças se juntam. Na mesma peça ou no mesmo lugar, fica a última, e o que não couber volta para a sua lista.
+Na casa, dá para arrumar os móveis e trocar as cores. Se ela também mudou em outro aparelho, ou pela pessoa que mora com você, as mudanças se juntam. Na mesma peça ou no mesmo lugar, fica a última, e o que não couber volta para a sua lista, ou para a [lista da casa](#lista-da-casa) de quem mora junto.
 
 Conversar, transferir luminários, comprar ou alugar imóveis, fazer obra e casar precisam de internet. O aluguel não é cobrado pelos dias jogados sem ela.
 
