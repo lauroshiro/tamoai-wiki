@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.19.0 · 30/12/2026
+
+- Toque no seu pet e escolha [Alimentar](pets.md#cuidados): ele come na tigela na sua frente. No Casual é de graça. No Real, ele come a ração que você comprou na Zetp.
+- Quando o que você toca tem mais de quatro opções, elas aparecem em volta dele, cada uma com o seu desenho. As que têm o sinal de mais abrem outras; toque no meio para voltar.
+- O [Hanshin](hanshin.md) agora sabe explicar como alimentar os pets.
+
 ## 3.18.0 · 30/12/2026
 
 - Cada tipo de pet ganhou cinco [casinhas](pets.md#casinhas), à venda na Leroy Merloy. Cada bicho entra do seu jeito e continua brincando lá dentro. A casinha de pássaros cresceu para a cacatua caber.
