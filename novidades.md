@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.24.0 · 30/12/2026
+
+- O cuidado com um [pet](pets.md) compartilhado agora vale para todos os tutores: comida e brincadeira somam na mesma barra, e o banho de um conta para o outro.
+- Em Meus pets, Cuidados, aparece quem já cuidou hoje. Se os dois estiverem no jogo, o aviso chega na hora.
+- A ração sai da bolsa de quem serviu. Quem joga no Casual também ajuda quem joga no Real.
+
 ## 3.23.0 · 30/12/2026
 
 - Quando você sai do jogo, o [pet](pets.md) que passeava com você vai para casa e fica andando por lá, junto com os outros. Quem visita a sua casa pode fazer carinho e perguntar de quem são.

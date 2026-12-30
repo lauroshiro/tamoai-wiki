@@ -44,6 +44,8 @@ Cada coluna indica o preço em moedas e o ganho em pontos de alimentação. A ba
 
 Quando um pet tem dois tutores, ele aparece para ambos em **Meus pets**. Quem chamou por último leva o bichinho. Ele mantém o mesmo nome e visual e acompanha você na escada rolante, no degrau de trás.
 
+O cuidado também é dos dois. No **Real**, a comida e a brincadeira de cada tutor somam na mesma barra, até 100%, e o banho de um vale para o outro por três dias. A ração sai da bolsa de quem serviu. Quem joga no **Casual** também ajuda: o que faz conta para o tutor que está no Real. Em **Meus pets**, **Cuidados**, aparece quem já cuidou hoje.
+
 Toque na casinha de cachorro para descobrir quais pets moram ali.
 
 ## Quem dá para adotar
