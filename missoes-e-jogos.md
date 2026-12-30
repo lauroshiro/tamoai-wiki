@@ -196,7 +196,7 @@ No xadrez há partidas Blitz, Padrão, Com tempo e Sem tempo. Contra pessoas, o 
 
 ## Coleções
 
-- **Caderno do Zoológico:** 26 bichos. São £15 a cada 5 bichos e mais 120 ao completar, o que libera a Capivara Dourada.
+- **Caderno do Zoológico:** 26 bichos. São £15 a cada 5 bichos e mais £120 ao completar, o que libera a Capivara Dourada.
 - **Alimentar os bichos:** dar comida a todos no mesmo dia rende £36.
 - **Caderno do Lago:** 22 achados. Alguns aparecem mais à noite.
 
