@@ -2,6 +2,13 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.22.0 · 30/12/2026
+
+- Seus dados conta os seus dias seguidos no jogo e guarda a maior sequência. Quem já tinha capítulos no livro começa com os dias que estão nele.
+- Entraram também banhos e refeições dos pets, dias que terminaram com a satisfação em 80% ou mais, cultos, consultas, perguntas ao Hanshin, dias de chuva e de neve, estações, roupas, carros, reformas, casamentos, violão e gelo.
+- São treze [medalhas](missoes-e-jogos.md#medalhas) novas e dois troféus: A luz da varanda, por dias seguidos, e De bem com a vida, por dias que terminaram bem.
+- Joinhas e joias compradas somavam no mesmo número. Agora cada uma tem o seu.
+
 ## 3.21.1 · 30/12/2026
 
 - Ao abrir o jogo, aparece a cidade à noite com o logo e uma barra que mostra o carregamento, no lugar dos botões vazios.

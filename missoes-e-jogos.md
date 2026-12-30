@@ -258,6 +258,19 @@ Cada medalha tem três níveis. Elas ficam em Seus dados, no botão do livro ver
 | Lar, doce lar | Móveis colocados | 1, 15, 60 |
 | Papo de pescador | Peixes | 5, 25, 100 |
 | Soneca olímpica | Tempo cochilando | 5 min, 1 h, 8 h |
+| Chama acesa | Maior sequência de dias seguidos | 3, 7, 30 |
+| Travesseiro leve | Dias que terminaram com satisfação de 80% ou mais | 1, 10, 40 |
+| Cheirinho de xampu | Banhos em pets (só para quem tem pet) | 2, 15, 60 |
+| Mestre da tigela | Refeições servidas aos pets (só para quem tem pet) | 5, 40, 150 |
+| Cabeça no lugar | Cultos e consultas completos | 1, 8, 30 |
+| Boa prosa | Perguntas ao Hanshin | 5, 30, 120 |
+| Faça chuva, faça neve | Dias de chuva ou neve | 2, 10, 40 |
+| Quatro estações | Estações vividas | 2, 4, 12 |
+| Na moda | Compras de roupas e joias | 2, 10, 40 |
+| Garagem cheia | Carros comprados | 1, 3, 6 |
+| Cheiro de tinta | Reformas na planta e na fachada | 1, 5, 20 |
+| Roda de violão | Músicas no violão | 2, 15, 60 |
+| Estrela do gelo | Voltas completas no gelo | 1, 10, 40 |
 
 [Voltar ao início do wiki](README.md)
 
@@ -269,3 +282,5 @@ Cada medalha tem três níveis. Elas ficam em Seus dados, no botão do livro ver
 - **Medalhas novas:** Sapatinho na janela, Olhos de surpresa, Lugar na fila, Frio na barriga, Mais uma volta, Luz, palco e pista, Amizade com o mato, Mão na roda, Suor do bem e Autor da própria história.
 - **Troféus novos:** Um livro inteiro (7, 30 e 100 capítulos), Placar da cidade (recorde em 8, 20 e 40 jogos) e Luz acesa para os outros (15, 60 e 200 pedidos e missões).
 - **Troféus de tempo de jogo:** Devagar também chega (modo Casual) e Um dia de cada vez (modo Real), com 5, 30 e 100 horas em cada modo. O que foi jogado antes da versão 3.21.0 conta como Casual.
+- **Troféu de dias seguidos:** A luz da varanda, com 7, 30 e 100 dias seguidos no jogo. O dia vira às 4 da manhã.
+- **Troféu de dias bons:** De bem com a vida, com 5, 25 e 80 dias que terminaram com a satisfação em 80% ou mais.
