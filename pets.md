@@ -28,7 +28,7 @@ O retrato fica **triste** abaixo de 40%, **satisfeito** de 40% a 79% e **radiant
 
 ### Rações por grupo
 
-Cada coluna indica o preço em luminários e o ganho em pontos de alimentação. A barra para em 100. Se já tiver 70, a porção de £3 completa a barra.
+Cada coluna indica o preço em lumens e o ganho em pontos de alimentação. A barra para em 100. Se já tiver 70, a porção de £3 completa a barra.
 
 | Grupo | 3 · +30 | 6 · +45 | 10 · +60 | 16 · +80 | 24 · +100 |
 | --- | --- | --- | --- | --- | --- |
@@ -50,13 +50,15 @@ Toque na casinha de cachorro para descobrir quais pets moram ali.
 
 ## Quem dá para adotar
 
-| Grupo | Pets | Preço em luminários |
+| Grupo | Pets | Preço em lumens |
 | --- | --- | --- |
 | Gatos | Laranja, preto, branco, tricolor e siamês | 15 a 80 |
 | Cachorros | Vira-lata caramelo, golden, salsicha, pug, dálmata, poodle, husky e shiba | 20 a 220 |
 | Aves | Cacatua, cegonha e dodô | 250 a 1.500 |
 | Outros bichos | Porquinho, panda-vermelho e ornitorrinco | 100 a 1.200 |
 | Dragões | Medieval, wyvern, hidra, serpente emplumada e chinês | 2.500 a 3.500 |
+
+Além dos que se adotam na Zetp, dois grupos só vêm da amizade: os 18 [bichos silvestres da Mata do Respiro](mata.md) e as [estrelas errantes](espaco.md) do espaço sideral. Eles existem em quatro tamanhos.
 
 ## Brincar
 
@@ -78,7 +80,7 @@ Experimentar cores é grátis. Se escolher uma cor diferente, o botão mostra **
 
 Cada roupinha e cada chapéu se compra uma vez, em Personalizar ou na Zetp, e serve em todos os seus pets. Trocar a cor da peça não custa nada; trocar a cor do pelo custa £15.
 
-| Peça | Luminários |
+| Peça | Lumens |
 | --- | --- |
 | Coleira, laço, flor | 8 |
 | Bandana, gorro, chapéu de festa | 12 |

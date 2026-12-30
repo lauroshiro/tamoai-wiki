@@ -1,6 +1,6 @@
 # Catálogo de móveis e decoração
 
-Preços de 135 peças em luminários. Na Leroy Merloy, as torneiras são vendidas por unidade. Os [43 pisos](casa.md#como-trocar-o-piso) são gratuitos. Veja também [como instalar as torneiras](casa.md#como-instalar-uma-torneira) e os [outros móveis da casa](casa.md#móveis-e-decoração).
+Preços de 135 peças em lumens. Na Leroy Merloy, as torneiras são vendidas por unidade. Os [43 pisos](casa.md#como-trocar-o-piso) são gratuitos. Veja também [como instalar as torneiras](casa.md#como-instalar-uma-torneira) e os [outros móveis da casa](casa.md#móveis-e-decoração).
 
 ## Banheiro · Leroy Merloy · 3º andar
 
@@ -10,7 +10,7 @@ Preços de 135 peças em luminários. Na Leroy Merloy, as torneiras são vendida
 
 </details>
 
-| Peça | Luminários |
+| Peça | Lumens |
 | --- | ---: |
 | Torneira de cobre | 16 |
 | Monocomando cromado | 18 |
@@ -50,7 +50,7 @@ Preços de 135 peças em luminários. Na Leroy Merloy, as torneiras são vendida
 
 </details>
 
-| Peça | Luminários |
+| Peça | Lumens |
 | --- | ---: |
 | Balde e esfregão | 20 |
 | Tábua de queijos | 21 |
@@ -97,7 +97,7 @@ Preços de 135 peças em luminários. Na Leroy Merloy, as torneiras são vendida
 
 </details>
 
-| Peça | Luminários |
+| Peça | Lumens |
 | --- | ---: |
 | Estante escada · Freijó | 30 |
 | Aparador · Nogueira | 34 |
@@ -138,7 +138,7 @@ Preços de 135 peças em luminários. Na Leroy Merloy, as torneiras são vendida
 
 ## Quarto · Topstop · 1º andar
 
-| Peça | Luminários |
+| Peça | Lumens |
 | --- | ---: |
 | Mesa de cabeceira lunar | 48 |
 | Mesa de leitura | 54 |
@@ -163,7 +163,7 @@ Preços de 135 peças em luminários. Na Leroy Merloy, as torneiras são vendida
 
 </details>
 
-| Peça | Luminários |
+| Peça | Lumens |
 | --- | ---: |
 | Portão das cerejeiras | 16 |
 | Degelo | 18 |
@@ -178,7 +178,7 @@ Preços de 135 peças em luminários. Na Leroy Merloy, as torneiras são vendida
 
 ## Tapetes · Topstop · 3º andar
 
-| Peça | Luminários |
+| Peça | Lumens |
 | --- | ---: |
 | Tapete Losangos | 24 |
 | Tapete Xadrez | 25 |

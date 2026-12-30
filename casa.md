@@ -13,7 +13,7 @@ Ter uma casa térrea pronta custa £9.000: £2.500 do terreno e £6.500 da obra.
 ![Condomínio Hanami](imagens/lugares/hanami.webp)
 
 1. Vá ao condomínio Hanami, no oeste da ilha, depois do museu.
-2. Toque na placa “A venda” de um dos cinco terrenos, os lotes 5 a 9. Cada pessoa pode ter um lote, e cada família, até 3 imóveis.
+2. Toque na placa “A venda” de um dos doze terrenos, os lotes 5 a 9 e 11 a 17. Cada pessoa pode ter um lote, e cada família, até 3 imóveis.
 3. Abra “Minha casa” e pague as etapas, na ordem da tabela.
 4. Se quiser, construa o andar de cima e a piscina.
 5. Compre móveis e posicione tudo em “Minha casa”, no botão “Arrumar os móveis”.
@@ -29,7 +29,7 @@ O Hanami tem quatro casas prontas, nos lotes 1 a 4. Toque na placa “Vende, alu
 | Casa Sakura | Sobrado, 4 quartos e piscina | 210 | 33.500 |
 | Casa Kaede | Sobrado, 4 quartos e escritório | 260 | 35.400 |
 
-- **Alugar:** a casa vem com cozinha, banheiros e jardim, e os outros móveis são os seus. Você paga só nos dias em que joga. Se faltar luminário, o dia vira dívida com 10% de juros, e a casa continua sua.
+- **Alugar:** a casa vem com cozinha, banheiros e jardim, e os outros móveis são os seus. Você paga só nos dias em que joga. Se faltar lumen, o dia vira dívida com 10% de juros, e a casa continua sua.
 - **Comprar:** a casa vem mobiliada, e você pode reformar a planta e a fachada.
 
 |   |   |
@@ -39,7 +39,7 @@ O Hanami tem quatro casas prontas, nos lotes 1 a 4. Toque na placa “Vende, alu
 
 ## Preço da obra
 
-Valores em luminários.
+Valores em lumens.
 
 | Etapa | Térreo | Andar de cima |
 | --- | --- | --- |
@@ -87,7 +87,7 @@ Na Casa 10, entre no andar que quer mudar e abra **Minha casa → Móveis e jard
 
 [Consulte os preços de 135 peças por modelo](catalogo.md), incluindo a galeria do 3º andar da Topstop.
 
-Nas lojas, tocar em um produto mostra o nome, o valor e quantos luminários você tem. Só depois do “Comprar” os luminários saem.
+Nas lojas, tocar em um produto mostra o nome, o valor e quantos lumens você tem. Só depois do “Comprar” os lumens saem.
 
 ### Topstop: interiores
 
@@ -163,7 +163,7 @@ Móveis, carros, brinquedos e joias podem ser vendidos por 75% do valor pago. No
 
 A Geep fica na entrada do condomínio Hanami. Você escolhe a cor, e o carro fica na frente da sua casa.
 
-| Modelo | Preço (luminários) |
+| Modelo | Preço (lumens) |
 | --- | --- |
 | Besourinho | 2.200 |
 | Pipoca | 2.800 |
@@ -178,7 +178,7 @@ A Geep fica na entrada do condomínio Hanami. Você escolhe a cor, e o carro fic
 
 Cada marco paga uma vez só.
 
-| Marco | O que fazer | Prêmio (luminários) |
+| Marco | O que fazer | Prêmio (lumens) |
 | --- | --- | --- |
 | A primeira peça | Colocar 1 móvel | 20 |
 | Com cara de lar | Colocar 10 móveis | 60 |

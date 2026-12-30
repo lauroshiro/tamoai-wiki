@@ -1,6 +1,6 @@
 # Minigames dos passeios
 
-São 39 jogos, abertos a todo mundo, sem precisar de emprego. No Parque, dá para escolher o nível normal ou o radical, que paga o dobro.
+São 56 jogos, sem precisar de emprego. O Zoológico cobra £25 de entrada, e o bilhete vale o dia todo. No Parque e no píer, dá para escolher o nível normal ou o radical, que paga o dobro.
 
 ## Zoológico e aquário
 
@@ -35,12 +35,31 @@ Siga pela Avenida dos Ipês em direção ao Hanami ou pegue a trilha ao lado da 
 
 |   |   |   |
 | --- | --- | --- |
-| ![Freio da roda](imagens/passeios/roda.webp)<br>**Freio da roda**<br>Roda-gigante. Toque para frear. A cabine que pisca tem que parar em cima da plataforma. Ela ainda anda um pouco depois do freio. | ![Pé no freio](imagens/passeios/russa.webp)<br>**Pé no freio**<br>Montanha-russa. Segure para acelerar e solte para frear. Pegue os luminários, mas chegue devagar nos trilhos laranja: rápido demais, o carrinho voa. | ![Pega a argola](imagens/passeios/carrossel.webp)<br>**Pega a argola**<br>Carrossel. O cavalo sobe e desce. Toque quando a argola passar bem na altura da sua mão. |
+| ![Freio da roda](imagens/passeios/roda.webp)<br>**Freio da roda**<br>Roda-gigante. Toque para frear. A cabine que pisca tem que parar em cima da plataforma. Ela ainda anda um pouco depois do freio. | ![Pé no freio](imagens/passeios/russa.webp)<br>**Pé no freio**<br>Montanha-russa. Segure para acelerar e solte para frear. Pegue os lumens, mas chegue devagar nos trilhos laranja: rápido demais, o carrinho voa. | ![Pega a argola](imagens/passeios/carrossel.webp)<br>**Pega a argola**<br>Carrossel. O cavalo sobe e desce. Toque quando a argola passar bem na altura da sua mão. |
 | ![Marreta no sino](imagens/passeios/marreta.webp)<br>**Marreta no sino**<br>Marreta da força. Bata quando o ponteiro estiver bem no meio do verde. Quanto mais forte, mais pontos. | ![Tiro aos patinhos](imagens/passeios/patinhos.webp)<br>**Tiro aos patinhos**<br>Tiro aos patinhos. Toque nos patinhos. O dourado vale três! No radical aparecem gatos disfarçados, e neles não pode. | ![Qual sou eu?](imagens/passeios/espelho.webp)<br>**Qual sou eu?**<br>Espelho maluco. Só um espelho copia o que você está fazendo. Toque nele antes que o tempo acabe. |
 | ![Só essa cor](imagens/passeios/balao.webp)<br>**Só essa cor**<br>Balões. Estoure só os balões da cor da placa. A cor muda, e bomba não se estoura. | ![Argolas](imagens/passeios/argolas.webp)<br>**Argolas**<br>Barraca das argolas. Um toque escolhe o lado e outro escolhe a força. As garrafas do fundo valem mais, e a dourada dá um bônus. | ![Bate-bate](imagens/passeios/bate.webp)<br>**Bate-bate**<br>Bate-bate. Você é o carrinho verde. Leve o dedo, o mouse ou as setas para onde quer ir e bata nos outros. O dourado vale três. |
 | ![Máquina de pelúcia](imagens/passeios/garra.webp)<br>**Máquina de pelúcia**<br>Máquina de pelúcia. Leve a garra até a pelúcia, espere parar de balançar e solte. No teclado, setas e Espaço. |  |  |
 
 ![Corrida do trenó](imagens/passeios/treno.webp)<br>**Corrida do trenó**<br>Vila de Natal. Setas para os lados trocam de pista, para cima pula e para baixo abaixa. Pegue os presentes!
+
+## Píer do parque
+
+O píer fica na orla, em frente ao Parque de diversões, e entra no mar. São oito jogos, todos com nível normal e radical. Cinco ficam nos brinquedos: torre do frio na barriga, barco viking, trem fantasma, chá maluco e cadeiras voadoras. Três ficam nas barracas: Derruba latas, Pescaria e Toupeira teimosa.
+
+## Clube Hanami
+
+| Quadra | Jogo |
+| --- | --- |
+| Basquete | Mão quente |
+| Vôlei | Bola no alto |
+| Beach tennis | Sem cair na areia |
+| Tênis | Na hora certa |
+
+Toque na rede, na cesta ou no placar para jogar.
+
+## Estrelário
+
+São cinco jogos, um para cada tipo de estrela. Cada um abre quando alguém vende uma estrela daquele tipo ao Zoológico. Veja como em [Espaço](espaco.md).
 
 Os prêmios estão em [Missões e jogos](missoes-e-jogos.md).
 

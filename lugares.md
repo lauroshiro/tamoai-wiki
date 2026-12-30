@@ -6,7 +6,7 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 
 - **Norte:** Serra Gelada, Mirante da neve, Pinheiral nevado e Vila de Natal.
 - **Centro:** pracinha, ponto de ônibus, Avenida da Diversão e Rua das Delícias.
-- **Oeste:** condomínio Hanami, com a casa da família, quatro casas prontas, cinco terrenos e a Geep.
+- **Oeste:** condomínio Hanami, com a casa da família, quatro casas prontas, doze terrenos e a Geep. Logo acima ficam o Clube Hanami e a Mata do Respiro.
 - **Entre o centro e a praia:** Campina dos patos, Pomar, Campo da colina, Vale verde, lago, bosque e camping.
 - **Sul:** a Orla, de ponta a ponta, com a Praia no leste.
 
@@ -54,7 +54,12 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | --- | --- | --- | --- |
 | Praia | Ponta leste da Orla | Surfar, fazer castelo, catar conchinhas, cavar o X na areia | Salva-vidas, vendedor, fotógrafo |
 | Parque de diversões | Avenida dos Ipês, trilha das lojas ou Mapa. Ao sul fica a Orla do parque. | Roda-gigante, montanha-russa, carrossel, marreta da força, tiro aos patinhos, argolas, bate-bate, máquina de pelúcia; cada atração tem um minigame, normal ou radical | Atendente, fotógrafo, mecânico |
-| Zoológico | Entre a pracinha e a orla | Ver 26 bichos, andar de trenzinho, completar o caderno, jogar um minigame para cada bicho | Cuidador de animais, veterinário, atendente, fotógrafo, jardineiro, motorista de ônibus |
+| Mata do Respiro | Ao norte do Hanami | [Fotografar e fazer amizade com 18 bichos silvestres](mata.md), colher para plantar, fazer a trilha e descansar |  |
+| Clube Hanami | Logo acima do condomínio Hanami | Jogar basquete, vôlei, beach tennis e tênis, nadar na piscina adulto ou na infantil |  |
+| Píer do parque | Na orla, em frente ao Parque de diversões | Cinco brinquedos sobre o mar e três barracas, com oito minigames |  |
+| Montanhas | Norte da ilha | Contemplar nos mirantes, olhar o cume na luneta e conhecer o lago do Vale do Espelho |  |
+| Base Espacial | Em um cabo, ao norte da cidade | [Embarcar no foguete](espaco.md) para a estação, a Lua e o espaço sideral |  |
+| Zoológico | Entre a pracinha e a orla | Entrada de £25 por dia. Ver 26 bichos, andar de trenzinho, completar o caderno, jogar um minigame para cada bicho | Cuidador de animais, veterinário, atendente, fotógrafo, jardineiro, motorista de ônibus |
 | Lago | Ao lado do Bosque | Pescar 22 achados no píer | Salva-vidas |
 | Bosque | Entre o lago e o camping | Achar o esquilo Paçoca, visitar a casa na árvore |  |
 | Camping | Depois do Bosque | Assar marshmallow, tocar violão, achar constelações | Astronauta, fotógrafo, jardineiro |

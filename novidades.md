@@ -2,6 +2,41 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.32.0 · 30/12/2026
+
+**A Mata do Respiro**
+
+- A [Mata do Respiro](mata.md), um bosque enorme, abriu ao norte do Hanami: rio, lago com deque, cachoeira, clareira de flores e uma árvore-mãe de quinhentos anos. Está no Mapa, em Passeios.
+- São 18 bichos silvestres, 10 deles raros: cervo prateado, unicórnio, onça-pintada, lobo-guará… O bode-montanhês e o lince vivem lá nas montanhas. Eles trocam de lugar a cada 8 minutos, e todo mundo vê os mesmos.
+- Ande devagar e fotografe com a câmera do canto da tela. A primeira foto de cada bicho paga £15, ou £60 se ele for raro.
+- Descubra a comida preferida de cada um. Depois de 3 encontros, ou 4 se for raro, ele confia em você: leve para casa ou deixe livre. Cada bicho existe em 4 tamanhos.
+- Colha frutas, flores e sementes na beira das trilhas para plantar em casa, no vaso ou no quintal. Em 3 dias a muda fica adulta.
+- Passear na mata baixa o brainrot e o estresse. Um minuto de respiração nos bancos ajuda ainda mais, e a trilha com cinco carimbos paga £40 por dia.
+
+## 3.31.0 · 30/12/2026
+
+**Uma ilha muito maior**
+
+- A [ilha](lugares.md) cresceu para o oeste e para o norte, e a Base Espacial agora fica em um cabo de verdade, no fim da avenida.
+- As montanhas são cinco, e enormes. No vale, aos pés delas, há mirantes: sente no banco para contemplar ou olhe o cume na luneta. O Vale do Espelho tem um lago que não se mexe.
+- O Condomínio Hanami ganhou mais uma quadra embaixo, perto do mar, e um terreno ao lado da casa 10: são sete terrenos novos.
+- Em cima dele abriu o Clube Hanami, para todo mundo: basquete, vôlei, beach tennis e tênis, cada um com o seu minigame, uma piscina adulto e uma infantil, com cogumelo de água.
+- O parque de diversões agora vai até a orla e entra no mar, em um píer com cinco brinquedos novos: torre do frio na barriga, barco viking, trem fantasma, chá maluco e cadeiras voadoras. São oito minigames novos, contando as barracas de derrubar latas, de pescaria e da toupeira.
+
+## 3.30.0 · 30/12/2026
+
+**Do mar para as estrelas**
+
+- A [Base Espacial](espaco.md) abriu no mar, ao norte da cidade: está no mapa. De lá, o foguete leva todo mundo à Estação Espacial, que tem quadros da Lua, uma janela para a Terra e uma câmera apontada para o céu.
+- Quem trabalha como astronauta também vai à Lua, com pulos de baixa gravidade e um jipe para dirigir, e ao espaço sideral, onde se nada no vazio. Os dois são enormes: procure a cratera gigante, a estufa, Saturno e o buraco negro. As setas mostram o caminho de volta ao foguete.
+- Fotografe estrelas cadentes, cometas, supernovas, foguetes, explosões solares, os planetas daqui (com Plutão!) e vinte de outras estrelas. Da Lua, dá para fotografar a Terra. As cinco naves alienígenas pagam £300 cada. E há quem jure ter visto um planeta quadrado e uma constelação que samba.
+- O céu também ganhou doze galáxias com nome, quinze constelações de verdade e seis que só existem aqui, como a Chinelus Dededus e o anzol de um semideus. Três delas mostram um desenho na câmera. O álbum conta uma curiosidade de cada uma.
+- Três trajes de astronauta: o básico, que já é seu, o Eclipse, preto e dourado, e o Quantum. Os dois últimos liberam o dash no espaço e trazem mais sorte para ver coisas raras. Estão na lojinha da estação e nos foguetes.
+- Estrelas errantes passam pelo espaço sideral. Com poeira cósmica, que se recolhe na Lua, até três por dia podem escolher você e virar pet. São cinco tipos e quatro tamanhos, do pequeno ao gigante, e a sua coleção mostra os que faltam.
+- O zoológico paga £10.000 por uma estrela de cada tipo, se você quiser vender. A primeira que alguém vender abre o Estrelário para a cidade toda, e cada estrela que mora lá traz o seu minigame.
+- O zoológico agora cobra £25 de entrada. O bilhete vale o dia todo, e quem trabalha lá não paga.
+- A moeda ficou com um nome mais curto: lumens. O símbolo continua £, e o seu saldo não muda.
+
 ## 3.29.0 · 30/12/2026
 
 - Quem mora junto tem uma [lista da casa](controles.md#lista-da-casa): o que sai do lugar vai para ela, e os dois veem e usam.
@@ -18,7 +53,7 @@ O que mudou em cada versão, da mais nova para a mais antiga.
 
 ## 3.27.0 · 30/12/2026
 
-- Dá para [transferir luminários](controles.md#transferir-luminários): toque no seu saldo ou na outra pessoa. O valor chega na hora, mesmo se ela estiver fora do jogo. Contas novas esperam 24 horas.
+- Dá para [transferir luminários](controles.md#transferir-lumens): toque no seu saldo ou na outra pessoa. O valor chega na hora, mesmo se ela estiver fora do jogo. Contas novas esperam 24 horas.
 - Quem mora junto escolhe [quem paga o aluguel](controles.md#quem-paga-o-aluguel): uma pessoa, a outra ou metade cada. Passar a conta para o outro depende do sim dele.
 - Seus dados ganhou a aba [Meu ou seu?](missoes-e-jogos.md#meu-ou-seu), que compara quem mais alimentou, brincou, deu banho e passeou com os pets compartilhados, e quem pagou mais aluguel.
 

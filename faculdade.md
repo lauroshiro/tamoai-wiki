@@ -17,7 +17,7 @@ Cada semestre tem um assunto, e as provas ficam mais difíceis ao longo do curso
 
 ## Cursos, preços e o que cada um abre
 
-Preços em luminários. O menor total é o de quem acerta tudo em todas as provas.
+Preços em lumens. O menor total é o de quem acerta tudo em todas as provas.
 
 | Curso | Por semestre | Curso inteiro | Menor total | Profissões que abre |
 | --- | --- | --- | --- | --- |

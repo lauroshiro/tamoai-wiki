@@ -4,7 +4,7 @@ As dez missões dos moradores rendem £920 ao todo e 300 de experiência na prof
 
 ## A sua luz
 
-Abra o lampião e expanda **Sua luz e conquistas**. Os pontos de luz abaixo contam conquistas. As [notas de satisfação](satisfacao.md) acompanham a rotina e a moradia. Ele não dá luminários.
+Abra o lampião e expanda **Sua luz e conquistas**. Os pontos de luz abaixo contam conquistas. As [notas de satisfação](satisfacao.md) acompanham a rotina e a moradia. Ele não dá lumens.
 
 | O que você constrói | Quanto acende |
 | --- | --- |
@@ -40,7 +40,7 @@ Quem tem uma missão para dar aparece com um sinal amarelo no nome. Clique na pe
 
 O progresso de missões iniciadas em versões anteriores continua valendo. Para os pedidos com estrela verde, veja [como coletar objetos no trabalho](carreira.md#pedidos-da-sua-profissão).
 
-| Missão | Quem dá | Onde está | Prêmio (luminários) |
+| Missão | Quem dá | Onde está | Prêmio (lumens) |
 | --- | --- | --- | --- |
 | Os enigmas do Hanshin | [Hanshin](hanshin.md) | Pracinha | 160 |
 | Os três bilhetes | Magda | Avenida da Diversão | 120 |
@@ -118,9 +118,9 @@ A casa na árvore fica no Bosque, e a senha é o nome do sapo do Téo: jujuba. E
 </details>
 
 
-## Jogos que pagam luminários
+## Jogos que pagam lumens
 
-| Jogo | Onde | Quanto paga (luminários) |
+| Jogo | Onde | Quanto paga (lumens) |
 | --- | --- | --- |
 | Boliche | Boliche | 6, mais 3 a cada 25 pontos (42 no jogo perfeito) |
 | Kart | Kartódromo | 1º lugar 30, 2º 21, 3º 15, 4º 9 |
@@ -128,8 +128,8 @@ A casa na árvore fica no Bosque, e a senha é o nome do sapo do Téo: jujuba. E
 | Cobrinha, Quebra-blocos, Repete as luzes e hóquei | Sala de jogos | Até 30; a ficha custa 1 |
 | Cantar | Karaokê | De 6 a 30 |
 | Dez jogos, um em cada atração | Parque de diversões | Normal: até 30, a partida custa 1 ou 2. Radical: até 60, custa o dobro |
-| Hora da comida, Mergulho da tartaruga e Vidro limpinho | Aquário do Zoológico | Até 30 cada, de graça |
-| Um jogo para cada bicho e De quem é a pegada? | Zoológico | Até 30 cada, de graça |
+| Hora da comida, Mergulho da tartaruga e Vidro limpinho | Aquário do Zoológico | Até 30 cada, com o bilhete do dia |
+| Um jogo para cada bicho e De quem é a pegada? | Zoológico | Até 30 cada, com o bilhete do dia |
 | Pênaltis | Estádio | Vitória 24, derrota 9 |
 | Sinuca | Boliche e Sala de jogos | Vitória 24, derrota 6 |
 | Desafio das estrelas | Vila de Natal | 36 com todas as estrelas |
@@ -196,6 +196,8 @@ No xadrez há partidas Blitz, Padrão, Com tempo e Sem tempo. Contra pessoas, o 
 
 ## Coleções
 
+- **Caderno da Mata:** 18 bichos silvestres. A primeira foto paga £15, ou £60 se o bicho for raro. Ter os quatro tamanhos do mesmo bicho paga £120. Veja [Mata do Respiro](mata.md).
+- **Álbum do céu:** planetas, galáxias, constelações, cometas e naves. Veja [Espaço](espaco.md).
 - **Caderno do Zoológico:** 26 bichos. São £15 a cada 5 bichos e mais £120 ao completar, o que libera a Capivara Dourada.
 - **Alimentar os bichos:** dar comida a todos no mesmo dia rende £36.
 - **Caderno do Lago:** 22 achados. Alguns aparecem mais à noite.
@@ -215,7 +217,7 @@ No Lago, as criaturas raras acordam conforme a coleção cresce:
 
 Vendidos na MenteDivertida. O brinquedo fica com você, e dá para vender por 75% do valor pago: com a mão vazia, aperte I, ou o botão do item no celular, para pegar de novo.
 
-| Brinquedo | Preço (luminários) |
+| Brinquedo | Preço (lumens) |
 | --- | --- |
 | Bolhas de sabão | 3 |
 | Pião | 4 |
@@ -229,7 +231,7 @@ Vendidos na MenteDivertida. O brinquedo fica com você, e dá para vender por 75
 
 ## Medalhas
 
-Cada medalha tem três níveis. Elas ficam em Seus dados, no botão do livro vermelho, e não pagam luminários.
+Cada medalha tem três níveis. Elas ficam em Seus dados, no botão do livro vermelho, e não pagam lumens.
 
 | Medalha | O que conta | Níveis |
 | --- | --- | --- |

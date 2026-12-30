@@ -105,9 +105,9 @@ Se o casal deixar de morar junto, a lista da casa fica com o imóvel, para o tit
 
 Em imóvel alugado, **Morar juntos** mostra três escolhas: uma pessoa paga, a outra paga ou **Dividir**, metade para cada uma. Assumir a conta vale na hora. Passar a conta para o outro depende do sim dele. Se faltar saldo na conta de quem divide, o titular paga o dia inteiro.
 
-## Transferir luminários
+## Transferir lumens
 
-Toque no seu saldo, no alto da tela, e em **Transferir luminários**. Também dá para tocar na pessoa e escolher a mesma opção. O valor chega na hora, mesmo se ela estiver fora do jogo, e não volta: confira o nome antes. As últimas transferências ficam no mesmo painel. Contas novas podem transferir 24 horas depois de criadas.
+Toque no seu saldo, no alto da tela, e em **Transferir lumens**. Também dá para tocar na pessoa e escolher a mesma opção. O valor chega na hora, mesmo se ela estiver fora do jogo, e não volta: confira o nome antes. As últimas transferências ficam no mesmo painel. Contas novas podem transferir 24 horas depois de criadas.
 
 Qualquer um pode tocar em **Parar de compartilhar** sem terminar o namoro. Se o relacionamento acabar, o compartilhamento termina automaticamente. O contrato e as peças colocadas ficam com o titular.
 
@@ -115,7 +115,7 @@ Qualquer um pode tocar em **Parar de compartilhar** sem terminar o namoro. Se o 
 
 Se abrir a mesma conta em outra aba ou aparelho, a tela anterior pausa. O personagem e os pets aparecem uma vez só. Duas contas diferentes podem usar o mesmo apelido.
 
-Para jogar, você cria uma conta com usuário e PIN, ou entra com o Google. Quem já tem conta liga o Google em Opções, Sua conta. O personagem, os luminários, as missões e a carreira voltam em qualquer aparelho. Quem esquece o PIN toca em “Esqueci o PIN” na tela de entrar, e quem cuida do jogo passa um PIN provisório.
+Para jogar, você cria uma conta com usuário e PIN, ou entra com o Google. Quem já tem conta liga o Google em Opções, Sua conta. O personagem, os lumens, as missões e a carreira voltam em qualquer aparelho. Quem esquece o PIN toca em “Esqueci o PIN” na tela de entrar, e quem cuida do jogo passa um PIN provisório.
 
 ## Cadeira de rodas
 
@@ -146,11 +146,11 @@ Dá para instalar o tamoAI no celular e no computador, pelo botão “Instalar o
 
 Com o jogo já aberto, dá para continuar jogando sem internet. O progresso fica guardado no aparelho e vai para a sua conta quando a internet volta, mesmo que você feche o jogo antes disso.
 
-Se você jogou em outro aparelho nesse meio tempo, os dois progressos se juntam: luminários, experiência e contadores somam, recordes ficam com o melhor, e coleções se unem. Em roupa, casamento e visual do pet, vale o que já estava na conta. Um aviso no alto da tela diz que juntou.
+Se você jogou em outro aparelho nesse meio tempo, os dois progressos se juntam: lumens, experiência e contadores somam, recordes ficam com o melhor, e coleções se unem. Em roupa, casamento e visual do pet, vale o que já estava na conta. Um aviso no alto da tela diz que juntou.
 
 Na casa, dá para arrumar os móveis e trocar as cores. Se ela também mudou em outro aparelho, ou pela pessoa que mora com você, as mudanças se juntam. Na mesma peça ou no mesmo lugar, fica a última, e o que não couber volta para a sua lista, ou para a [lista da casa](#lista-da-casa) de quem mora junto.
 
-Conversar, transferir luminários, comprar ou alugar imóveis, fazer obra e casar precisam de internet. O aluguel não é cobrado pelos dias jogados sem ela.
+Conversar, transferir lumens, comprar ou alugar imóveis, fazer obra e casar precisam de internet. O aluguel não é cobrado pelos dias jogados sem ela.
 
 ## Jogar sem internet
 

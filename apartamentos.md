@@ -39,7 +39,7 @@ Do El Meridiano se vê o mar e o condomínio Hanami; do Royal Parc, a serra neva
 
 ## Preços
 
-Valores em luminários. O aluguel é por dia em que você joga. A compra sobe 4% por andar.
+Valores em lumens. O aluguel é por dia em que você joga. A compra sobe 4% por andar.
 
 | Prédio | Tamanho | Aluguel por dia | Compra no 1º andar | Compra no 10º andar |
 | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ Valores em luminários. O aluguel é por dia em que você joga. A compra sobe 4%
 | Ao sair | Devolve sem custo, com o aluguel em dia | Vende pela metade do valor |
 
 - Cada pessoa pode ter um apartamento, e cada família, até 3 imóveis, contando casas, terrenos e apartamentos.
-- Se faltar luminário para o aluguel, o dia vira dívida com 10% de juros por dia jogado, até o valor de 20 diárias. O apartamento continua seu.
+- Se faltar lumen para o aluguel, o dia vira dívida com 10% de juros por dia jogado, até o valor de 20 diárias. O apartamento continua seu.
 - Quem já aluga pode comprar o próprio apartamento, sem mudar nada de lugar.
 - A reforma custa 10% do valor da planta nova, mais a diferença se ela valer mais. O móvel que não couber volta para a sua lista.
 

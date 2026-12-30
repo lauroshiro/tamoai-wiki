@@ -85,10 +85,10 @@ E dá para levar um destes para passear. [Conheça os pets](pets.md).
 1. Monte o seu personagem. Você começa com £300, sem experiência e sem diploma.
 2. Procure o sinal amarelo na pracinha. Ouça o pedido do morador e toque em **Aceitar** para começar a missão.
 3. Vá a qualquer loja, fale com quem atende e jogue o seu primeiro turno.
-4. Junte luminários para um curso da Faculdade. O mais barato custa £50 por semestre.
+4. Junte lumens para um curso da Faculdade. O mais barato custa £50 por semestre.
 5. Com o salário maior, vá ao condomínio Hanami: compre um terreno para construir, ou alugue ou compre uma casa pronta.
 
-## Como ganhar luminários
+## Como ganhar lumens
 
 Trabalhar é o que paga melhor: um turno de 20 segundos rende de £28, para um atendente JR, a £1.050, para quem chega a CEO da agência espacial.
 
@@ -121,7 +121,9 @@ Abra o [Mundinho](controles.md#mapa-da-ilha) para viajar. O parque fica na Aveni
 | [Lugares](lugares.md) | Cada lugar da ilha e quem contrata lá |
 | [Missões e jogos](missoes-e-jogos.md) | Missões, prêmios dos jogos, coleções e medalhas |
 | [Controles](controles.md) | Teclas, botões, conversa, namoro e conta |
-| [Minigames dos passeios](passeios.md) | Os 39 jogos do zoológico, do parque e da vila do norte |
+| [Minigames dos passeios](passeios.md) | Os 56 jogos do zoológico, do Estrelário, do parque, do píer, do Clube Hanami e da vila do norte |
+| [Mata do Respiro](mata.md) | Os 18 bichos silvestres, a trilha e o que dá para plantar |
+| [Espaço](espaco.md) | Foguete, Lua, trajes, fotos do céu e estrelas de estimação |
 | [Estações e temas](estacoes.md) | A cidade nas quatro estações, à noite, na chuva e em cada festa |
 | [Minigames de trabalho](minigames.md) | Guia dos 130 minigames, por profissão |
 | [Novidades](novidades.md) | O que mudou em cada versão, desde a 0.1 |
