@@ -22,7 +22,7 @@ Arraste para mirar e toque em Fotografar. A primeira foto de cada coisa paga, e 
 - As naves alienígenas, de cinco tipos, pagam £300 cada.
 - A Terra só dá para fotografar da Lua.
 
-## Trajes de astronauta
+## Trajes espaciais
 
 | Traje | Preço | O que faz |
 | --- | --- | --- |

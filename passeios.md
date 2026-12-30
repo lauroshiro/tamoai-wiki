@@ -1,6 +1,6 @@
 # Minigames dos passeios
 
-São 56 jogos, sem precisar de emprego. O Zoológico cobra £25 de entrada, e o bilhete vale o dia todo. No Parque e no píer, dá para escolher o nível normal ou o radical, que paga o dobro.
+São 56 jogos, sem precisar de emprego. O Zoológico cobra £25 de entrada, e o bilhete vale o dia todo. No Parque, dá para escolher o nível normal ou o radical, que paga o dobro.
 
 ## Zoológico e aquário
 
@@ -42,9 +42,9 @@ Siga pela Avenida dos Ipês em direção ao Hanami ou pegue a trilha ao lado da 
 
 ![Corrida do trenó](imagens/passeios/treno.webp)<br>**Corrida do trenó**<br>Vila de Natal. Setas para os lados trocam de pista, para cima pula e para baixo abaixa. Pegue os presentes!
 
-## Píer do parque
+## Parque, lado da praia
 
-O píer fica na orla, em frente ao Parque de diversões, e entra no mar. São oito jogos, todos com nível normal e radical. Cinco ficam nos brinquedos: torre do frio na barriga, barco viking, trem fantasma, chá maluco e cadeiras voadoras. Três ficam nas barracas: Derruba latas, Pescaria e Toupeira teimosa.
+Esta parte do parque fica entre o Hanami e a orla. São oito jogos, todos com nível normal e radical. Cinco ficam nos brinquedos: torre do frio na barriga, barco viking, trem fantasma, chá maluco e cadeiras voadoras. Três ficam nas barracas: Derruba latas, Pescaria e Toupeira teimosa.
 
 ## Clube Hanami
 

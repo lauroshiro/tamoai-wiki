@@ -56,7 +56,7 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | Parque de diversões | Avenida dos Ipês, trilha das lojas ou Mapa. Ao sul fica a Orla do parque. | Roda-gigante, montanha-russa, carrossel, marreta da força, tiro aos patinhos, argolas, bate-bate, máquina de pelúcia; cada atração tem um minigame, normal ou radical | Atendente, fotógrafo, mecânico |
 | Mata do Respiro | Ao norte do Hanami | [Fotografar e fazer amizade com 18 bichos silvestres](mata.md), colher para plantar, fazer a trilha e descansar |  |
 | Clube Hanami | Logo acima do condomínio Hanami | Jogar basquete, vôlei, beach tennis e tênis, nadar na piscina adulto ou na infantil |  |
-| Píer do parque | Na orla, em frente ao Parque de diversões | Cinco brinquedos sobre o mar e três barracas, com oito minigames |  |
+| Parque, lado da praia | Entre o Hanami e a orla | Cinco brinquedos, três barracas de jogo, churros e jardim com mesas, com oito minigames. A praia em frente liga o Hanami à orla a pé. |  |
 | Montanhas | Norte da ilha | Contemplar nos mirantes, olhar o cume na luneta e conhecer o lago do Vale do Espelho |  |
 | Base Espacial | Em um cabo, ao norte da cidade | [Embarcar no foguete](espaco.md) para a estação, a Lua e o espaço sideral |  |
 | Zoológico | Entre a pracinha e a orla | Entrada de £25 por dia. Ver 26 bichos, andar de trenzinho, completar o caderno, jogar um minigame para cada bicho | Cuidador de animais, veterinário, atendente, fotógrafo, jardineiro, motorista de ônibus |

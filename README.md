@@ -121,7 +121,7 @@ Abra o [Mundinho](controles.md#mapa-da-ilha) para viajar. O parque fica na Aveni
 | [Lugares](lugares.md) | Cada lugar da ilha e quem contrata lá |
 | [Missões e jogos](missoes-e-jogos.md) | Missões, prêmios dos jogos, coleções e medalhas |
 | [Controles](controles.md) | Teclas, botões, conversa, namoro e conta |
-| [Minigames dos passeios](passeios.md) | Os 56 jogos do zoológico, do Estrelário, do parque, do píer, do Clube Hanami e da vila do norte |
+| [Minigames dos passeios](passeios.md) | Os 56 jogos do zoológico, do Estrelário, do parque, do Clube Hanami e da vila do norte |
 | [Mata do Respiro](mata.md) | Os 18 bichos silvestres, a trilha e o que dá para plantar |
 | [Espaço](espaco.md) | Foguete, Lua, trajes, fotos do céu e estrelas de estimação |
 | [Estações e temas](estacoes.md) | A cidade nas quatro estações, à noite, na chuva e em cada festa |

@@ -2,6 +2,14 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.33.0 · 30/12/2026
+
+**O parque chega à praia**
+
+- O [parque de diversões](passeios.md) agora vai em terra firme até a orla, na mesma linha do Hanami novo. O píer deu lugar a um parque maior, com os mesmos brinquedos mais espalhados e a torre em uma praça só dela.
+- Em frente a ele há uma praia nova, com calçadão, que liga o Hanami à orla a pé.
+- Do lado leste fica um jardim com mesas à sombra e uma barraca de churros e milho verde.
+
 ## 3.32.0 · 30/12/2026
 
 **A Mata do Respiro**
