@@ -2,6 +2,15 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.18.0 · 30/12/2026
+
+- Cada tipo de pet ganhou cinco [casinhas](pets.md#casinhas), à venda na Leroy Merloy. Cada bicho entra do seu jeito e continua brincando lá dentro. A casinha de pássaros cresceu para a cacatua caber.
+- Ao servir a ração, o pet come na tigela na sua frente.
+- Na geladeira, **Preparar comida caseira** leva o personagem ao fogão. O [prato pronto](casa.md#comida-caseira) se come com a tecla I.
+- Cada pet pode ser macho ou fêmea. Na criação do personagem, as opções são Ele e Ela, e todo personagem novo é adulto ou velho.
+- [Roupinhas e chapéus](pets.md#roupinhas-e-chapéus) de pet agora são comprados, de 8 a 50 moedas, uma vez só para todos os seus pets. Chegou o chapéu de detetive.
+- Consertado: jogar o copo fora não abre mais o trabalho, e guardar o peixe não lança a vara de novo.
+
 ## 3.17.1 · 30/12/2026
 
 Com a IA ativada, o [Hanshin](hanshin.md) agora responde de verdade: consulta o guia da cidade para acertar lugares e preços e fala em poucas frases. Peça uma ideia de passeio, de decoração ou de nome para o seu pet, ou só puxe conversa.

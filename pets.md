@@ -2,6 +2,8 @@
 
 No Pet shop dá para adotar 24 pets. Um passeia com você, e todo mundo vê. Os outros ficam na sua casa. Cada pessoa pode ter até 12.
 
+Ao adotar, escolha o nome e se o pet é macho ou fêmea. Para quem já tem pet, a opção está em Meus pets.
+
 ![Os 24 pets](imagens/lugares/pets.webp)
 
 ## Cuidados
@@ -11,7 +13,7 @@ Abra **patinha → Meus pets → Cuidados** no cartão do bichinho. No [Casual](
 | Barra | Como preencher no Real |
 | --- | --- |
 | Diversão | Passeie com o pet. A distância rende pontos em blocos de pelo menos 5 metros. Bola, truques e esconde-esconde dão 50 pontos por vez. |
-| Alimentação | Na Zetp, toque na **Prateleira de rações**, escolha **Comprar ração** e selecione o pet. Use **Servir agora** para abrir os cuidados e escolha a porção na bolsa. |
+| Alimentação | Na Zetp, toque na **Prateleira de rações**, escolha **Comprar ração** e selecione o pet. Use **Servir agora** para abrir os cuidados e escolha a porção na bolsa. Se o pet estiver por perto, ele come na tigela na sua frente. |
 | Banho | Na Zetp, selecione **Dar banho** e escolha o pet. O banho vale no dia e nos dois dias seguintes. O primeiro banho completo do dia rende 24 moedas, uma vez por jogador. |
 
 Diversão e alimentação recomeçam a cada dia de Brasília. A satisfação do dia é a média das três barras. A geral inclui a média de hoje e as notas dos dias registrados. **Equilibrar tudo** no lampião também cuida dos seus pets e da Lani se ela for da sua família.
@@ -62,9 +64,22 @@ Em “Seus dados”, os cartões somam o que você fez com todos os pets. Logo a
 
 Fale com a Bia na Zetp e escolha **Personalizar pets** ou abra **Meus pets** pelo botão da patinha. Escolha o bichinho e toque em **Personalizar**.
 
-Experimentar cores é grátis. Se escolher uma cor diferente, o botão mostra **Confirmar · 15 moedas**. Você só paga ao confirmar. Mudar duas cores do dragão de uma vez custa as mesmas 15 moedas. Trocar apenas a roupinha ou o chapéu continua grátis. O dragão medieval pode ser de fogo, gelo ou floresta.
+Experimentar cores é grátis. Se escolher uma cor diferente, o botão mostra **Confirmar · 15 moedas**. Você só paga ao confirmar. Mudar duas cores do dragão de uma vez custa as mesmas 15 moedas. O dragão medieval pode ser de fogo, gelo ou floresta.
 
 ![Provador da Zetp com o preço da troca de cor](imagens/lugares/pets-cor.png)
+
+### Roupinhas e chapéus
+
+Cada roupinha e cada chapéu se compra uma vez, em Personalizar ou na Zetp, e serve em todos os seus pets. Trocar a cor da peça não custa nada; trocar a cor do pelo custa 15 moedas.
+
+| Peça | Moedas |
+| --- | --- |
+| Coleira, laço, flor | 8 |
+| Bandana, gorro, chapéu de festa | 12 |
+| Colete, listrada, de bolinhas | 20 |
+| Capa | 30 |
+| Chapéu de detetive | 35 |
+| Coroa | 50 |
 
 ### Cores dos dragões
 
@@ -73,6 +88,24 @@ Em **Meus pets → Personalizar**, escolha a **Cor das escamas** e depois a **Co
 Para fazer o dragão do meio, escolha **Branco** nas escamas e **Turquesa** na crina. Use **Girar** e **Outra pose** para conferir o resultado. Salve em **Confirmar · 15 moedas**.
 
 ![Dragão chinês natural, branco com crina turquesa e preto com crina dourada](imagens/lugares/dragoes.png)
+
+## Casinhas
+
+Cada tipo de pet tem cinco casinhas, vendidas na Leroy Merloy, em Casinhas. Elas podem ficar dentro de casa ou no jardim. Clique na casinha e chame o pet: ele entra e dorme. Os pets que estão em casa às vezes vão sozinhos.
+
+Cada bicho entra do seu jeito: o cachorro fareja a porta, o gato salta, a cacatua e a cegonha voam, o porquinho rola na lama, o panda-vermelho escala, o ornitorrinco mergulha, o dragão solta fumaça e o dodô erra na primeira tentativa. Enquanto estão lá, continuam brincando de vez em quando.
+
+| Para | Casinhas e preços |
+| --- | --- |
+| Cachorros | Casinha de cachorro 18, barraca listrada 28, chalé de madeira 32, iglu 45, quartel de bombeiros 60 |
+| Gatos | Caixa de papelão 6, toca de tricô 30, torre de arranhar 48, casa de gato 78, castelo de gato 110 |
+| Cacatua | Coco suspenso 22, casinha de pássaros 35, quiosque tropical 40, casinha na árvore 55, casa de abacaxi 90 |
+| Cegonha | Ninho no junco 25, ninho na roda 40, ninho na chaminé 60, ninho no telhado 75, torre do sino 120 |
+| Dodô | Ninho de palha 15, barril do náufrago 35, cabana da ilha 45, caixote de navio 50, tenda de folhas 60 |
+| Porquinho | Casa de palha 20, chiqueirinho 25, casa de madeira 35, casa de maçã 55, casa de tijolos 70 |
+| Panda-vermelho | Tronco alto 30, rede no bambu 35, cabana de bambu 45, casa na árvore 80, pagode 120 |
+| Ornitorrinco | Banheira de madeira 30, tronco oco 35, toca do rio 40, cabana de junco 45, laguinho 55 |
+| Dragões | Caverna de pedra 90, ninho de lava 130, torre do castelo 180, templo de jade 200, monte de tesouro 250 |
 
 ## Aquários
 

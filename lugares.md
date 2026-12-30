@@ -28,7 +28,7 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | Bonki (sorveteria) | Montar o sorvete com os sabores que quiser | Atendente, vendedor, gerente de loja, confeiteiro |
 | Daigen (restaurante japonês) | Pegar pratos da esteira, ver as carpas | Atendente, cozinheiro, gerente de loja |
 | Dominio’s (pizzaria) | Montar a pizza e tirar do forno na hora certa | Atendente, cozinheiro, gerente de loja |
-| Zetp (pet shop) | [Adotar pets e comprar aquários](pets.md), [comprar ração e dar banho nos pets](pets.md#cuidados), vestir a Lani, brincar com o hamster Pingo | Veterinário, cuidador de animais, vendedor, gerente de loja |
+| Zetp (pet shop) | [Adotar pets e comprar aquários](pets.md), [comprar ração e dar banho nos pets](pets.md#cuidados), vestir os pets, brincar com o hamster Pingo | Veterinário, cuidador de animais, vendedor, gerente de loja |
 | Raza (loja de roupas) | Trocar o visual, com looks prontos, e desfilar | Vendedor, atendente, gerente de loja |
 | Escolinha | Lousa, massinha e atividades | Professor, professor de língua estrangeira |
 

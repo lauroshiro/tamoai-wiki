@@ -123,7 +123,9 @@ Alguns preços dos primeiros departamentos estão na tabela abaixo.
 | Cozinha | Geladeira 160, fogão com bancada 130, torre de fornos 240, ilha de mármore 300, pia com armário 70, armário de despensa 70 |
 | Banheiro | Vaso sanitário 30, pia de banheiro 45, chuveiro 90, banheira 180, lavabo de mármore 65, pia dupla 90, bancada com pia 60, chuveiro duplo 160, vidro de box 12, piso de box 10 |
 | Eletros | TV com rack 75, máquina de lavar 85, tanque e bancada 30, ventilador 6, luminária de teto baixo 9, ar-condicionado 60, armário baixo 40, TV de parede 70 |
-| Jardim | Árvore de sombra 35, ipê-rosa 45, pinheiro 30, palmeira 60, canteiros (rosa, amarelo, lilás) 8, arbusto 5, caminho de pedra 3, cerca branca 4, banco de jardim 22, lampião 40, espreguiçadeira 18, churrasqueira 140, fogueira 45, casinha de cachorro 18, fonte 95, gnomo 3, mesa com guarda-sol 38, deck de madeira grande 48, deck de madeira 12, passarela de madeira 40, círculo de pedrisco 8, oliveira 50, lavanda 5, tronco de sentar 9, tronco com manta vermelha 12, tronco com manta verde 12, casinha do gás 14, balizador 8 |
+| Jardim | Árvore de sombra 35, ipê-rosa 45, pinheiro 30, palmeira 60, canteiros (rosa, amarelo, lilás) 8, arbusto 5, caminho de pedra 3, cerca branca 4, banco de jardim 22, lampião 40, espreguiçadeira 18, churrasqueira 140, fogueira 45, fonte 95, gnomo 3, mesa com guarda-sol 38, deck de madeira grande 48, deck de madeira 12, passarela de madeira 40, círculo de pedrisco 8, oliveira 50, lavanda 5, tronco de sentar 9, tronco com manta vermelha 12, tronco com manta verde 12, casinha do gás 14, balizador 8 |
+
+As casinhas dos pets têm uma seção só delas: veja a lista em [Pets](pets.md#casinhas).
 
 ### Como instalar uma torneira
 
@@ -191,6 +193,14 @@ Cada marco paga uma vez só.
 A casa da família tem dois andares: cozinha, sala com TV e toca-discos, escritório, garagem, fogueira no deck e quartos em cima. Qualquer pessoa pode visitar e usar os móveis. Só os donos mudam os móveis de lugar e constroem a piscina, que ali também custa 6.600.
 
 [Voltar ao início do wiki](README.md)
+
+## Comida caseira
+
+1. Clique na geladeira e escolha Preparar comida caseira. Vale na casa da família, na sua casa e no apartamento.
+2. O personagem pega os ingredientes e vai até o fogão mais próximo. Se você sair antes da hora, os ingredientes ficam na mão: clique no fogão para continuar.
+3. Pronto o prato, aperte I (ou toque no botão do item) para comer.
+
+Sem fogão por perto, o personagem monta um prato frio.
 
 ## Acordar na cama
 
