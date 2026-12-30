@@ -71,7 +71,7 @@ Para pedir dicas sobre a cidade, procure [Hanshin](hanshin.md) no banco perto da
 
 ## Lani
 
-A Lani é o pet da família da casa 10 do Hanami. Quem é da casa leva a Lani para passear em Meus pets, e ela aparece no cartão de visita. Escreva “lani, vem!”, “senta”, “deita”, “dá a pata” ou “pega a bola” na conversa, ou clique nela. No Pet shop dá para dar banho, o que rende 24 moedas, e escolher roupinhas.
+A Lani é o pet da família da casa 10 do Hanami. Quem é da casa leva a Lani para passear em Meus pets, e ela aparece no cartão de visita. Escreva “lani, vem!”, “senta”, “deita”, “dá a pata” ou “pega a bola” na conversa, ou clique nela. No Pet shop dá para dar banho, o que rende £24, e escolher roupinhas.
 
 ## Namoro
 
@@ -93,7 +93,15 @@ Vale para quem namora, está noivo ou já se casou. Cada casa pronta ou apartame
 | --- | --- | --- |
 | ![Convite para morar juntos](imagens/guia/morar-convite.png) | ![Apartamento compartilhado](imagens/guia/morar-aceito.png) | ![Decoração compartilhada](imagens/guia/morar-nossa.png) |
 
-O imóvel conta para a [satisfação geral](satisfacao.md#satisfação-geral-e-moradia) dos dois. O limite continua em três imóveis, e só o maior bônus vale. O titular paga o aluguel e decide sobre venda, devolução e retirada dos móveis.
+O imóvel conta para a [satisfação geral](satisfacao.md#satisfação-geral-e-moradia) dos dois. O limite continua em três imóveis, e só o maior bônus vale. O titular decide sobre venda, devolução e retirada dos móveis.
+
+### Quem paga o aluguel
+
+Em imóvel alugado, **Morar juntos** mostra três escolhas: uma pessoa paga, a outra paga ou **Dividir**, metade para cada uma. Assumir a conta vale na hora. Passar a conta para o outro depende do sim dele. Se faltar saldo na conta de quem divide, o titular paga o dia inteiro.
+
+## Transferir luminários
+
+Toque no seu saldo, no alto da tela, e em **Transferir luminários**. Também dá para tocar na pessoa e escolher a mesma opção. O valor chega na hora, mesmo se ela estiver fora do jogo, e não volta: confira o nome antes. As últimas transferências ficam no mesmo painel. Contas novas podem transferir 24 horas depois de criadas.
 
 Qualquer um pode tocar em **Parar de compartilhar** sem terminar o namoro. Se o relacionamento acabar, o compartilhamento termina automaticamente. O contrato e as peças colocadas ficam com o titular.
 
@@ -101,7 +109,7 @@ Qualquer um pode tocar em **Parar de compartilhar** sem terminar o namoro. Se o 
 
 Se abrir a mesma conta em outra aba ou aparelho, a tela anterior pausa. O personagem e os pets aparecem uma vez só. Duas contas diferentes podem usar o mesmo apelido.
 
-Para jogar, você cria uma conta com usuário e PIN, ou entra com o Google. Quem já tem conta liga o Google em Opções, Sua conta. O personagem, as moedas, as missões e a carreira voltam em qualquer aparelho. Quem esquece o PIN toca em “Esqueci o PIN” na tela de entrar, e quem cuida do jogo passa um PIN provisório.
+Para jogar, você cria uma conta com usuário e PIN, ou entra com o Google. Quem já tem conta liga o Google em Opções, Sua conta. O personagem, os luminários, as missões e a carreira voltam em qualquer aparelho. Quem esquece o PIN toca em “Esqueci o PIN” na tela de entrar, e quem cuida do jogo passa um PIN provisório.
 
 ## Cadeira de rodas
 

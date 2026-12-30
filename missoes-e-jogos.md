@@ -1,10 +1,10 @@
 # Missões, jogos e medalhas
 
-As dez missões dos moradores rendem 920 moedas ao todo e 300 de experiência na profissão em que você estiver. Se ainda não tiver emprego, a experiência fica para o primeiro.
+As dez missões dos moradores rendem £920 ao todo e 300 de experiência na profissão em que você estiver. Se ainda não tiver emprego, a experiência fica para o primeiro.
 
 ## A sua luz
 
-Abra o lampião e expanda **Sua luz e conquistas**. Os pontos de luz abaixo contam conquistas. As [notas de satisfação](satisfacao.md) acompanham a rotina e a moradia. Ele não dá moedas.
+Abra o lampião e expanda **Sua luz e conquistas**. Os pontos de luz abaixo contam conquistas. As [notas de satisfação](satisfacao.md) acompanham a rotina e a moradia. Ele não dá luminários.
 
 | O que você constrói | Quanto acende |
 | --- | --- |
@@ -30,7 +30,7 @@ Em Missões, uma linha conta tudo o que você já fez: histórias dos moradores,
 | 50 | Poltrona do ônibus |
 | 100 | Lampião da jornada |
 
-Sempre há três pedidos da cidade, sem prazo. Quando você termina um, chega outro. Cada um paga de 15 a 25 moedas.
+Sempre há três pedidos da cidade, sem prazo. Quando você termina um, chega outro. Cada um paga de £15 a £25.
 
 ## Missões dos moradores
 
@@ -40,7 +40,7 @@ Quem tem uma missão para dar aparece com um sinal amarelo no nome. Clique na pe
 
 O progresso de missões iniciadas em versões anteriores continua valendo. Para os pedidos com estrela verde, veja [como coletar objetos no trabalho](carreira.md#pedidos-da-sua-profissão).
 
-| Missão | Quem dá | Onde está | Prêmio (moedas) |
+| Missão | Quem dá | Onde está | Prêmio (luminários) |
 | --- | --- | --- | --- |
 | Os enigmas do Hanshin | [Hanshin](hanshin.md) | Pracinha | 160 |
 | Os três bilhetes | Magda | Avenida da Diversão | 120 |
@@ -118,9 +118,9 @@ A casa na árvore fica no Bosque, e a senha é o nome do sapo do Téo: jujuba. E
 </details>
 
 
-## Jogos que pagam moedas
+## Jogos que pagam luminários
 
-| Jogo | Onde | Quanto paga (moedas) |
+| Jogo | Onde | Quanto paga (luminários) |
 | --- | --- | --- |
 | Boliche | Boliche | 6, mais 3 a cada 25 pontos (42 no jogo perfeito) |
 | Kart | Kartódromo | 1º lugar 30, 2º 21, 3º 15, 4º 9 |
@@ -196,8 +196,8 @@ No xadrez há partidas Blitz, Padrão, Com tempo e Sem tempo. Contra pessoas, o 
 
 ## Coleções
 
-- **Caderno do Zoológico:** 26 bichos. São 15 moedas a cada 5 bichos e mais 120 ao completar, o que libera a Capivara Dourada.
-- **Alimentar os bichos:** dar comida a todos no mesmo dia rende 36 moedas.
+- **Caderno do Zoológico:** 26 bichos. São £15 a cada 5 bichos e mais 120 ao completar, o que libera a Capivara Dourada.
+- **Alimentar os bichos:** dar comida a todos no mesmo dia rende £36.
 - **Caderno do Lago:** 22 achados. Alguns aparecem mais à noite.
 
 No Lago, as criaturas raras acordam conforme a coleção cresce:
@@ -215,7 +215,7 @@ No Lago, as criaturas raras acordam conforme a coleção cresce:
 
 Vendidos na MenteDivertida. O brinquedo fica com você, e dá para vender por 75% do valor pago: com a mão vazia, aperte I, ou o botão do item no celular, para pegar de novo.
 
-| Brinquedo | Preço (moedas) |
+| Brinquedo | Preço (luminários) |
 | --- | --- |
 | Bolhas de sabão | 3 |
 | Pião | 4 |
@@ -229,7 +229,7 @@ Vendidos na MenteDivertida. O brinquedo fica com você, e dá para vender por 75
 
 ## Medalhas
 
-Cada medalha tem três níveis. Elas ficam em Seus dados, no botão do livro vermelho, e não pagam moedas.
+Cada medalha tem três níveis. Elas ficam em Seus dados, no botão do livro vermelho, e não pagam luminários.
 
 | Medalha | O que conta | Níveis |
 | --- | --- | --- |
@@ -273,6 +273,10 @@ Cada medalha tem três níveis. Elas ficam em Seus dados, no botão do livro ver
 | Estrela do gelo | Voltas completas no gelo | 1, 10, 40 |
 
 [Voltar ao início do wiki](README.md)
+
+## Meu ou seu?
+
+Quem divide um pet ou um imóvel ganha uma aba a mais em Seus dados. Ela compara quem mais alimentou, brincou, deu banho, passeou, fez carinho e pediu truques, e quem já pagou mais aluguel. Os pets contam desde o começo, e o aluguel, desde a versão 3.27.
 
 ## O seu livro, medalhas e troféus novos
 

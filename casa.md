@@ -4,7 +4,7 @@ Quer dividir o imóvel com seu par? [Veja como convidar e aceitar em Morar junto
 
 [Veja como o aluguel e a compra afetam a satisfação geral](satisfacao.md#satisfação-geral-e-moradia). Só o maior bônus de moradia conta.
 
-Ter uma casa térrea pronta custa 9.000 moedas: 2.500 do terreno e 6.500 da obra. Você paga uma etapa de cada vez.
+Ter uma casa térrea pronta custa £9.000: 2.500 do terreno e 6.500 da obra. Você paga uma etapa de cada vez.
 
 ![Topstop, a loja de móveis](imagens/lugares/topstop.webp)
 
@@ -29,7 +29,7 @@ O Hanami tem quatro casas prontas, nos lotes 1 a 4. Toque na placa “Vende, alu
 | Casa Sakura | Sobrado, 4 quartos e piscina | 210 | 33.500 |
 | Casa Kaede | Sobrado, 4 quartos e escritório | 260 | 35.400 |
 
-- **Alugar:** a casa vem com cozinha, banheiros e jardim, e os outros móveis são os seus. Você paga só nos dias em que joga. Se faltar moeda, o dia vira dívida com 10% de juros, e a casa continua sua.
+- **Alugar:** a casa vem com cozinha, banheiros e jardim, e os outros móveis são os seus. Você paga só nos dias em que joga. Se faltar luminário, o dia vira dívida com 10% de juros, e a casa continua sua.
 - **Comprar:** a casa vem mobiliada, e você pode reformar a planta e a fachada.
 
 |   |   |
@@ -39,7 +39,7 @@ O Hanami tem quatro casas prontas, nos lotes 1 a 4. Toque na placa “Vende, alu
 
 ## Preço da obra
 
-Valores em moedas.
+Valores em luminários.
 
 | Etapa | Térreo | Andar de cima |
 | --- | --- | --- |
@@ -57,10 +57,10 @@ A piscina custa 6.600: 2.400 do buraco e 4.200 do azulejo e da água. Terreno, d
 ## Planta e fachada
 
 - **Mudar a planta:** comece de um modelo (Clássica, Loft, Família, Suíte, Corredor ou Ateliê) ou do zero. Parede custa 15 por pedaço, porta 40 e janela 70.
-- **Ampliar por dentro:** com o térreo pronto, custa 5.000 moedas. Cada andar passa de 16 por 12 para 28 por 14 ladrilhos, e os móveis ficam onde estão. Na casa ampliada dá para mudar a escada e a entrada de lugar e fazer varanda, garagem e vão. Um dos modelos tem os mesmos cômodos da casa da família. Não dá para voltar ao tamanho de antes.
+- **Ampliar por dentro:** com o térreo pronto, custa £5.000. Cada andar passa de 16 por 12 para 28 por 14 ladrilhos, e os móveis ficam onde estão. Na casa ampliada dá para mudar a escada e a entrada de lugar e fazer varanda, garagem e vão. Um dos modelos tem os mesmos cômodos da casa da família. Não dá para voltar ao tamanho de antes.
 - **Espelhar:** na casa ampliada, vira a planta por dentro ou troca os lados da porta, de graça e com os móveis.
 - **Varanda externa:** o andar de cima da casa ampliada pode ter varanda para fora, de graça.
-- **Quintal:** custa 3.000 moedas, em volta da casa ampliada, com cerca, portão, caminho, entrada de carro, árvores, flores e fogueira com bancos.
+- **Quintal:** custa £3.000, em volta da casa ampliada, com cerca, portão, caminho, entrada de carro, árvores, flores e fogueira com bancos.
 - **Paredes e pisos:** cada cômodo pode ter a sua parede (25 opções) e o seu piso (43 opções), de graça. Na casa alugada, a cor vale para a casa toda.
 - **Mudar a fachada:** monte a frente em peças (volumes, lajes, pilares, muros, pergolados, janelas, painéis, portões, luzes, floreiras e pisos) ou comece de um dos oito modelos, entre eles a casa da família. Mover, pintar e tirar é de graça; só se paga peça nova.
 - **Ver como vai ficar:** mostra a casa pronta antes da obra.
@@ -87,7 +87,7 @@ Na Casa 10, entre no andar que quer mudar e abra **Minha casa → Móveis e jard
 
 [Consulte os preços de 135 peças por modelo](catalogo.md), incluindo a galeria do 3º andar da Topstop.
 
-Nas lojas, tocar em um produto mostra o nome, o valor e quantas moedas você tem. Só depois do “Comprar” as moedas saem.
+Nas lojas, tocar em um produto mostra o nome, o valor e quantos luminários você tem. Só depois do “Comprar” os luminários saem.
 
 ### Topstop: interiores
 
@@ -163,7 +163,7 @@ Móveis, carros, brinquedos e joias podem ser vendidos por 75% do valor pago. No
 
 A Geep fica na entrada do condomínio Hanami. Você escolhe a cor, e o carro fica na frente da sua casa.
 
-| Modelo | Preço (moedas) |
+| Modelo | Preço (luminários) |
 | --- | --- |
 | Besourinho | 2.200 |
 | Pipoca | 2.800 |
@@ -178,7 +178,7 @@ A Geep fica na entrada do condomínio Hanami. Você escolhe a cor, e o carro fic
 
 Cada marco paga uma vez só.
 
-| Marco | O que fazer | Prêmio (moedas) |
+| Marco | O que fazer | Prêmio (luminários) |
 | --- | --- | --- |
 | A primeira peça | Colocar 1 móvel | 20 |
 | Com cara de lar | Colocar 10 móveis | 60 |

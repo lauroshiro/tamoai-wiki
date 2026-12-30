@@ -2,6 +2,16 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.27.0 · 30/12/2026
+
+- Dá para [transferir luminários](controles.md#transferir-luminários): toque no seu saldo ou na outra pessoa. O valor chega na hora, mesmo se ela estiver fora do jogo. Contas novas esperam 24 horas.
+- Quem mora junto escolhe [quem paga o aluguel](controles.md#quem-paga-o-aluguel): uma pessoa, a outra ou metade cada. Passar a conta para o outro depende do sim dele.
+- Seus dados ganhou a aba [Meu ou seu?](missoes-e-jogos.md#meu-ou-seu), que compara quem mais alimentou, brincou, deu banho e passeou com os pets compartilhados, e quem pagou mais aluguel.
+
+## 3.25.0 · 30/12/2026
+
+- A moeda de Lumīnara ganhou nome: luminário, com o símbolo £. O que você tinha continua igual, e os preços também: 300 moedas agora são £300.
+
 ## 3.24.0 · 30/12/2026
 
 - O cuidado com um [pet](pets.md) compartilhado agora vale para todos os tutores: comida e brincadeira somam na mesma barra, e o banho de um conta para o outro.

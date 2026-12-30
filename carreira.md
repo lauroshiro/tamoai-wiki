@@ -8,9 +8,9 @@ Você sobe de cargo com experiência, e o jeito mais rápido de ganhar experiên
 
 1. Escolha a profissão que você quer seguir e só então faça as dez missões dos moradores. Cada uma soma 30 de experiência na profissão do momento, então as dez já deixam você pleno nela (300 pontos).
 2. Trabalhe pelo minigame, e não pela tecla T. O salário é o mesmo e a experiência é o triplo. Só com a T não se sobe de cargo: ela para na beira da promoção, e aí é preciso acertar no minigame.
-3. Sem diploma, comece como mecânico, que paga mais: 42 moedas por turno, na loja de carros, no Kartódromo ou no Parque.
+3. Sem diploma, comece como mecânico, que paga mais: £42 por turno, na loja de carros, no Kartódromo ou no Parque.
 4. Para chegar a CEO sem faculdade, trabalhe como atendente, vendedor, cozinheiro ou confeiteiro até sênior e passe a gerente de loja.
-5. Para ganhar mais, guarde moedas para a faculdade. Medicina abre as duas profissões mais bem pagas: médico e astronauta.
+5. Para ganhar mais, guarde luminários para a faculdade. Medicina abre as duas profissões mais bem pagas: médico e astronauta.
 
 ## Um emprego por vez
 
@@ -56,7 +56,7 @@ Cada profissão tem a sua própria experiência. Ao trocar de profissão, você 
 
 ## Profissões que não pedem faculdade
 
-Todas param em sênior. O valor é em moedas por turno.
+Todas param em sênior. O valor é em luminários por turno.
 
 | Profissão | JR | Pleno | Sênior | Onde trabalhar |
 | --- | --- | --- | --- | --- |
@@ -116,7 +116,7 @@ Home office é o notebook da casa ou a escrivaninha vendida na Topstop.
 
 Cada marco paga uma vez só, na hora. Eles ficam na maleta, na aba Marcos.
 
-| Marco | O que fazer | Prêmio (moedas) |
+| Marco | O que fazer | Prêmio (luminários) |
 | --- | --- | --- |
 | Primeiro dia | 1 turno | 20 |
 | Pegando o jeito | 10 turnos | 60 |

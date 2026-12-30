@@ -18,7 +18,7 @@ Abra **patinha → Meus pets → Cuidados** no cartão do bichinho. No [Casual](
 | --- | --- |
 | Diversão | Passeie com o pet. A distância rende pontos em blocos de pelo menos 5 metros. Bola, truques e esconde-esconde dão 50 pontos por vez. |
 | Alimentação | Na Zetp, toque na **Prateleira de rações**, escolha **Comprar ração** e selecione o pet. Depois, toque no pet e em **Alimentar**, ou use **Servir** nos cuidados. Com a barriga em 100%, ele não aceita mais. |
-| Banho | Em casa, com a [mangueira de jardim](casa.md) por perto, toque nela ou no pet e escolha **Dar banho**: é de graça. Na Zetp, selecione **Dar banho** e escolha o pet. O banho vale no dia e nos dois dias seguintes. O primeiro banho completo do dia rende 24 moedas, uma vez por jogador, em casa ou na Zetp. |
+| Banho | Em casa, com a [mangueira de jardim](casa.md) por perto, toque nela ou no pet e escolha **Dar banho**: é de graça. Na Zetp, selecione **Dar banho** e escolha o pet. O banho vale no dia e nos dois dias seguintes. O primeiro banho completo do dia rende £24, uma vez por jogador, em casa ou na Zetp. |
 
 Diversão e alimentação recomeçam a cada dia de Brasília. A satisfação do dia é a média das três barras. A geral inclui a média de hoje e as notas dos dias registrados. **Equilibrar tudo** no lampião também cuida dos seus pets e da Lani se ela for da sua família.
 
@@ -28,7 +28,7 @@ O retrato fica **triste** abaixo de 40%, **satisfeito** de 40% a 79% e **radiant
 
 ### Rações por grupo
 
-Cada coluna indica o preço em moedas e o ganho em pontos de alimentação. A barra para em 100. Se já tiver 70, a porção de 3 moedas completa a barra.
+Cada coluna indica o preço em luminários e o ganho em pontos de alimentação. A barra para em 100. Se já tiver 70, a porção de £3 completa a barra.
 
 | Grupo | 3 · +30 | 6 · +45 | 10 · +60 | 16 · +80 | 24 · +100 |
 | --- | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ Toque na casinha de cachorro para descobrir quais pets moram ali.
 
 ## Quem dá para adotar
 
-| Grupo | Pets | Preço em moedas |
+| Grupo | Pets | Preço em luminários |
 | --- | --- | --- |
 | Gatos | Laranja, preto, branco, tricolor e siamês | 15 a 80 |
 | Cachorros | Vira-lata caramelo, golden, salsicha, pug, dálmata, poodle, husky e shiba | 20 a 220 |
@@ -70,15 +70,15 @@ Em “Seus dados”, os cartões somam o que você fez com todos os pets. Logo a
 
 Fale com a Bia na Zetp e escolha **Personalizar pets** ou abra **Meus pets** pelo botão da patinha. Escolha o bichinho e toque em **Personalizar**.
 
-Experimentar cores é grátis. Se escolher uma cor diferente, o botão mostra **Confirmar · 15 moedas**. Você só paga ao confirmar. Mudar duas cores do dragão de uma vez custa as mesmas 15 moedas. O dragão medieval pode ser de fogo, gelo ou floresta.
+Experimentar cores é grátis. Se escolher uma cor diferente, o botão mostra **Confirmar · £15**. Você só paga ao confirmar. Mudar duas cores do dragão de uma vez custa os mesmos £15. O dragão medieval pode ser de fogo, gelo ou floresta.
 
 ![Provador da Zetp com o preço da troca de cor](imagens/lugares/pets-cor.png)
 
 ### Roupinhas e chapéus
 
-Cada roupinha e cada chapéu se compra uma vez, em Personalizar ou na Zetp, e serve em todos os seus pets. Trocar a cor da peça não custa nada; trocar a cor do pelo custa 15 moedas.
+Cada roupinha e cada chapéu se compra uma vez, em Personalizar ou na Zetp, e serve em todos os seus pets. Trocar a cor da peça não custa nada; trocar a cor do pelo custa £15.
 
-| Peça | Moedas |
+| Peça | Luminários |
 | --- | --- |
 | Coleira, laço, flor | 8 |
 | Bandana, gorro, chapéu de festa | 12 |
@@ -91,7 +91,7 @@ Cada roupinha e cada chapéu se compra uma vez, em Personalizar ou na Zetp, e se
 
 Em **Meus pets → Personalizar**, escolha a **Cor das escamas** e depois a **Cor da crina** no dragão chinês ou a **Cor dos detalhes** nos demais. Cada seletor tem 14 opções, incluindo a natural. Você pode restaurar uma cor sem alterar a outra.
 
-Para fazer o dragão do meio, escolha **Branco** nas escamas e **Turquesa** na crina. Use **Girar** e **Outra pose** para conferir o resultado. Salve em **Confirmar · 15 moedas**.
+Para fazer o dragão do meio, escolha **Branco** nas escamas e **Turquesa** na crina. Use **Girar** e **Outra pose** para conferir o resultado. Salve em **Confirmar · £15**.
 
 ![Dragão chinês natural, branco com crina turquesa e preto com crina dourada](imagens/lugares/dragoes.png)
 
@@ -115,7 +115,7 @@ Cada bicho entra do seu jeito: o cachorro fareja a porta, o gato salta, a cacatu
 
 ## Aquários
 
-Os aquários também são vendidos no Pet shop, em quatro tamanhos, de 5 a 500 moedas. Coloque em casa, clique e escolha quem mora nele entre os peixes que você já pescou no lago. A bota velha também vale.
+Os aquários também são vendidos no Pet shop, em quatro tamanhos, de £5 a £500. Coloque em casa, clique e escolha quem mora nele entre os peixes que você já pescou no lago. A bota velha também vale.
 
 ## Pets que voam
 

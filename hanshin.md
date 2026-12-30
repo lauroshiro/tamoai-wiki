@@ -7,11 +7,11 @@ Hanshin é o marceneiro que conserta um banco entre o terminal e a pracinha. Toq
 Abra **Sugestões** para escolher uma pergunta ou escreva até 200 caracteres. Role a conversa para reler as respostas. Para começar de novo, abra o menu de três pontos e escolha **Recomeçar conversa**.
 
 - **“Onde eu posso trabalhar?”** Pergunte onde há vagas. Confira os [salários por profissão](carreira.md).
-- **“Ainda não terminei a faculdade e prefiro trabalhar longe do público. Que emprego vale a pena?”** Uma opção é trabalhar como mecânico na Geep. A vaga dispensa diploma e paga 42 moedas por turno no nível JR.
+- **“Ainda não terminei a faculdade e prefiro trabalhar longe do público. Que emprego vale a pena?”** Uma opção é trabalhar como mecânico na Geep. A vaga dispensa diploma e paga £42 por turno no nível JR.
 - **“Como troco o piso de casa?”** Veja também as [amostras de pisos](casa.md#como-trocar-o-piso).
 - **“Me dá uma ideia de nome para o meu pet?”** Com a IA ativada, ele também dá ideias de passeio e de decoração, ou só conversa.
 
-Quer resolver os três enigmas? Escolha **Missão** ao falar com Hanshin na praça. A recompensa é de 160 moedas. As [pistas e a solução](missoes-e-jogos.md) ficam no guia de missões.
+Quer resolver os três enigmas? Escolha **Missão** ao falar com Hanshin na praça. A recompensa é de £160. As [pistas e a solução](missoes-e-jogos.md) ficam no guia de missões.
 
 ## Piloto de sete dias
 

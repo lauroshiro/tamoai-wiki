@@ -82,21 +82,21 @@ E dá para levar um destes para passear. [Conheça os pets](pets.md).
 
 ## Como começar
 
-1. Monte o seu personagem. Você começa com 300 moedas, sem experiência e sem diploma.
+1. Monte o seu personagem. Você começa com £300, sem experiência e sem diploma.
 2. Procure o sinal amarelo na pracinha. Ouça o pedido do morador e toque em **Aceitar** para começar a missão.
 3. Vá a qualquer loja, fale com quem atende e jogue o seu primeiro turno.
-4. Junte moedas para um curso da Faculdade. O mais barato custa 50 por semestre.
+4. Junte luminários para um curso da Faculdade. O mais barato custa 50 por semestre.
 5. Com o salário maior, vá ao condomínio Hanami: compre um terreno para construir, ou alugue ou compre uma casa pronta.
 
-## Como ganhar moedas
+## Como ganhar luminários
 
-Trabalhar é o que paga melhor: um turno de 20 segundos rende de 28 moedas, para um atendente JR, a 1.050, para quem chega a CEO da agência espacial.
+Trabalhar é o que paga melhor: um turno de 20 segundos rende de £28, para um atendente JR, a 1.050, para quem chega a CEO da agência espacial.
 
-- **Missões:** de 40 a 160 moedas cada, uma vez só.
-- **Marcos:** de 20 a 1.500 moedas cada, uma vez só.
-- **Jogos e coleções:** em geral, até 42 moedas por partida.
+- **Missões:** de £40 a £160 cada, uma vez só.
+- **Marcos:** de £20 a £1.500 cada, uma vez só.
+- **Jogos e coleções:** em geral, até £42 por partida.
 
-Os preços imitam o dólar: um lanche custa o preço americano, e casa, carro e móveis custam um décimo. A carteira guarda até 99.999 moedas.
+Os preços imitam o dólar: um lanche custa o preço americano, e casa, carro e móveis custam um décimo. A carteira guarda até £99.999.
 
 ## O mapa
 
