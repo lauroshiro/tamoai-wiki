@@ -2,6 +2,11 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.23.0 · 30/12/2026
+
+- Quando você sai do jogo, o [pet](pets.md) que passeava com você vai para casa e fica andando por lá, junto com os outros. Quem visita a sua casa pode fazer carinho e perguntar de quem são.
+- Se você dormiu em casa, os pets ficam na casa em que você está. Se saiu na rua, vão para a sua casa ou apartamento. Quando você volta, o pet está ao seu lado de novo.
+
 ## 3.22.1 · 30/12/2026
 
 - Em Seus dados, no lugar de quantos casamentos, aparece o seu tempo total de casamento, contado desde o dia da cerimônia.

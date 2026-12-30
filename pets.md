@@ -2,6 +2,8 @@
 
 No Pet shop dá para adotar 24 pets. Um passeia com você, e todo mundo vê. Os outros ficam na sua casa. Cada pessoa pode ter até 12.
 
+Quando você sai do jogo, o pet que passeava vai para a sua casa ou apartamento e fica andando por lá com os outros (aparecem até 6). Quem ainda não tem casa só mostra o pet enquanto está jogando.
+
 Ao adotar, escolha o nome e se o pet é macho ou fêmea. Para quem já tem pet, a opção está em Meus pets.
 
 ![Os 24 pets](imagens/lugares/pets.webp)
