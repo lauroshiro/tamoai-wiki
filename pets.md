@@ -8,7 +8,7 @@ Ao adotar, escolha o nome e se o pet é macho ou fêmea. Para quem já tem pet, 
 
 ## Cuidados
 
-Abra **patinha → Meus pets → Cuidados** no cartão do bichinho. No [Casual](satisfacao.md), as três barras ficam em 50% sem exigir ração. No Real, cada pet tem sua própria rotina e seu próprio estoque.
+Abra **patinha → Meus pets → Cuidados** no cartão do bichinho. No [Casual](satisfacao.md), que já vem ligado, as três barras ficam em 50% e a ração não aparece à venda. Para dar ração, toque no lampião e escolha **Real**. Nele, cada pet tem sua própria rotina e seu próprio estoque.
 
 | Barra | Como preencher no Real |
 | --- | --- |
