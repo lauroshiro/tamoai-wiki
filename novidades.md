@@ -2,6 +2,11 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.21.1 · 30/12/2026
+
+- Ao abrir o jogo, aparece a cidade à noite com o logo e uma barra que mostra o carregamento, no lugar dos botões vazios.
+- Se a internet falhar no meio do caminho, a tela avisa e oferece “Tentar de novo”.
+
 ## 3.21.0 · 30/12/2026
 
 - Seus dados agora separa o seu tempo de jogo: quanto foi no modo Casual e quanto foi no Real. Tudo o que você jogou até aqui entrou em Casual.
