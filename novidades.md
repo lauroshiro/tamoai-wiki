@@ -2,6 +2,10 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.16.4 · 30/12/2026
+
+A casinha de cachorro mostra só o nome dos cachorros da casa. Gatos, aves e os outros bichos vão ganhar a casa deles mais para a frente. Quem visita vê os nomes quando quem mora ali está em casa.
+
 ## 3.16.3 · 29/12/2026
 
 Casais podem [morar juntos](controles.md#morar-juntos) em casas e apartamentos próprios ou alugados. O convite vale para um imóvel de cada vez. Depois do aceite, os dois podem decorar e contar a moradia na satisfação.
