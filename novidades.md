@@ -2,6 +2,10 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.17.1 · 30/12/2026
+
+Com a IA ativada, o [Hanshin](hanshin.md) agora responde de verdade: consulta o guia da cidade para acertar lugares e preços e fala em poucas frases. Peça uma ideia de passeio, de decoração ou de nome para o seu pet, ou só puxe conversa.
+
 ## 3.17.0 · 30/12/2026
 
 A placa de quem está online ganhou a [Lista de jogadores](controles.md): todo mundo que já entrou no jogo, online ou não. Dá para procurar pelo nome e ver o cartão de visita de cada pessoa. A lista também mostra a profissão e há quantos dias ela jogou pela última vez.

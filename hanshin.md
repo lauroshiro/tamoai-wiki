@@ -9,12 +9,13 @@ Abra **Sugestões** para escolher uma pergunta ou escreva até 200 caracteres. R
 - **“Onde eu posso trabalhar?”** Pergunte onde há vagas. Confira os [salários por profissão](carreira.md).
 - **“Ainda não terminei a faculdade e prefiro trabalhar longe do público. Que emprego vale a pena?”** Uma opção é trabalhar como mecânico na Geep. A vaga dispensa diploma e paga 42 moedas por turno no nível JR.
 - **“Como troco o piso de casa?”** Veja também as [amostras de pisos](casa.md#como-trocar-o-piso).
+- **“Me dá uma ideia de nome para o meu pet?”** Com a IA ativada, ele também dá ideias de passeio e de decoração, ou só conversa.
 
 Quer resolver os três enigmas? Escolha **Missão** ao falar com Hanshin na praça. A recompensa é de 160 moedas. As [pistas e a solução](missoes-e-jogos.md) ficam no guia de missões.
 
 ## Piloto de sete dias
 
-De **29/12/2026 às 01h48 até 05/01/2027 às 01h48** (Brasília), as respostas às perguntas enviadas pelo chat do Hanshin vêm do Granite. As saudações e a missão dos enigmas continuam no jogo. Se a IA estiver indisponível, o limite for atingido ou a moderação bloquear a mensagem, o painel avisa e deixa o texto no campo para você editar ou tentar de novo.
+De **29/12/2026 às 01h48 até 05/01/2027 às 01h48** (Brasília), as respostas às perguntas enviadas pelo chat do Hanshin vêm de uma IA, o Gemma, que consulta este guia antes de responder. As saudações e a missão dos enigmas continuam no jogo. Se a IA estiver indisponível, o limite for atingido ou a moderação bloquear a mensagem, o painel avisa e deixa o texto no campo para você editar ou tentar de novo.
 
 1. Entre com uma conta com PIN definitivo. Se você tem 18 anos ou mais, toque em **Ativar IA · 18+** e confirme.
 2. Escreva suas preferências. Por exemplo, “Quero fazer faculdade, mas não gosto de exatas. Adoro debater. O que você recomenda?”.
