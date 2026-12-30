@@ -45,13 +45,13 @@ O progresso de missões iniciadas em versões anteriores continua valendo. Para 
 | Os enigmas do Hanshin | [Hanshin](hanshin.md) | Pracinha | 160 |
 | Os três bilhetes | Magda | Avenida da Diversão | 120 |
 | A receita perdida | Seu Nilo | Rua das Delícias | 120 |
-| O álbum da Íris | Íris | Pracinha | 100 |
+| O álbum da Íris | Íris | Orla do parque | 100 |
 | A carta mais comprida | Cacau | Rua das Delícias | 100 |
-| A concha dourada | Bento | Pracinha | 80 |
+| A concha dourada | Bento | Orla, perto da praia | 80 |
 | Cadê o patinho? | Binho | Campina | 80 |
-| O novelo fujão | Dona Lurdes | Pracinha | 60 |
+| O novelo fujão | Dona Lurdes | Avenida dos Ipês | 60 |
 | Pipoca sem manteiga | Seu Zeca | Pracinha | 60 |
-| O segredo do sapo | Téo | Pracinha | 40 |
+| O segredo do sapo | Téo | Rua do Lago | 40 |
 
 ## Respostas das missões (spoiler)
 
@@ -77,7 +77,7 @@ Fale com a Nonna Pina na Pizzaria, o Chef Kenji no Restaurante japonês e a Mel 
 
 <details><summary>O álbum da Íris</summary>
 
-Visite a Praia, a Vila de Natal e o Zoológico. Volte à Íris.
+Visite a Praia, a Vila de Natal e o Zoológico. Volte à Íris, na Orla do parque.
 
 </details>
 
@@ -89,7 +89,7 @@ Entregue a carta ao Papai Noel, na Vila de Natal, e conte a resposta para a Caca
 
 <details><summary>A concha dourada</summary>
 
-Procure a concha dourada na areia da Praia e leve ao Bento na Pracinha.
+Procure a concha dourada na areia da Praia e leve ao Bento, na Orla.
 
 </details>
 
@@ -101,7 +101,7 @@ Ele está no gramado em frente à Balada, na Avenida. Leve para o Binho, na Camp
 
 <details><summary>O novelo fujão</summary>
 
-O novelo está na Biblioteca. Leve para a Dona Lurdes, na pracinha.
+O novelo está na Biblioteca. Leve para a Dona Lurdes, na Avenida dos Ipês.
 
 </details>
 

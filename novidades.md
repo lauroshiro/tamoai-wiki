@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.18.1 · 30/12/2026
+
+- A pracinha estava lotada, e cinco moradores se espalharam pela cidade: Dona Lurdes na Avenida dos Ipês, Bento na Orla, Íris na Orla do parque, Téo na Rua do Lago e Duda na Biblioteca. As [missões](missoes-e-jogos.md) são as mesmas.
+- Os avisos do jogo agora vêm em um balão azul, com o rosto do Contador. O balão branco é só para o que as pessoas falam.
+- Ao conversar com um morador, a fala aparece só na janela da conversa.
+
 ## 3.18.0 · 30/12/2026
 
 - Cada tipo de pet ganhou cinco [casinhas](pets.md#casinhas), à venda na Leroy Merloy. Cada bicho entra do seu jeito e continua brincando lá dentro. A casinha de pássaros cresceu para a cacatua caber.
