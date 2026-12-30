@@ -2,6 +2,11 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.22.1 · 30/12/2026
+
+- Em Seus dados, no lugar de quantos casamentos, aparece o seu tempo total de casamento, contado desde o dia da cerimônia.
+- O cartão dos cultos e a medalha Cabeça no lugar agora têm o desenho de duas mãos em oração.
+
 ## 3.22.0 · 30/12/2026
 
 - Seus dados conta os seus dias seguidos no jogo e guarda a maior sequência. Quem já tinha capítulos no livro começa com os dias que estão nele.
