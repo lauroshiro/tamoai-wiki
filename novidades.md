@@ -2,6 +2,10 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.17.0 · 30/12/2026
+
+A placa de quem está online ganhou a [Lista de jogadores](controles.md): todo mundo que já entrou no jogo, online ou não. Dá para procurar pelo nome e ver o cartão de visita de cada pessoa. A lista também mostra a profissão e há quantos dias ela jogou pela última vez.
+
 ## 3.16.4 · 30/12/2026
 
 A casinha de cachorro mostra só o nome dos cachorros da casa. Gatos, aves e os outros bichos vão ganhar a casa deles mais para a frente. Quem visita vê os nomes quando quem mora ali está em casa.

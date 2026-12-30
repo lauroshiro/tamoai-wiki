@@ -52,7 +52,7 @@ No celular, ficam à mão só o microfone e a conversa. Os outros botões estão
 - **Engrenagem:** som, velocidade, joystick, lado dos botões de gestos, mini mapa, zoom, nomes e conta. Links, contatos e palavrões são escondidos sempre.
 - **Nota musical:** volume e troca de música, os mesmos que estão na Engrenagem. Sem som, a nota aparece riscada. Na opção Do lugar, cada ambiente toca a sua.
 
-A placa do canto de cima mostra quantas pessoas estão online. Toque nela para ver a lista e ir até alguém. O botão com o desenho de um crachá abre o cartão de visita da pessoa: profissão, onde mora, há quantos dias está na cidade e outras curiosidades. O mesmo cartão aparece ao tocar em alguém. Quem sai do jogo deitado em uma cama continua dormindo ali, e também tem cartão. Para silenciar, toque em “Ver lista completa”.
+A placa do canto de cima mostra quantas pessoas estão online. Toque nela para ver a lista e ir até alguém. O botão com o desenho de um crachá abre o cartão de visita da pessoa: profissão, onde mora, há quantos dias está na cidade e outras curiosidades. O mesmo cartão aparece ao tocar em alguém. Quem sai do jogo deitado em uma cama continua dormindo ali, e também tem cartão. Para silenciar, toque em “Quem está online”. Em “Lista de jogadores” aparece todo mundo que já entrou no jogo, online ou não, com o cartão de visita de cada pessoa e a busca pelo nome.
 
 ## Mapa da ilha
 
