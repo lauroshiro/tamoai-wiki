@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.43.1 · 31/12/2026
+
+**Frases para pensar no livro**
+
+- Alguns capítulos do seu livro agora terminam com uma frase para pensar, no rodapé da página.
+
 ## 3.43.0 · 31/12/2026
 
 **O capítulo do livro vem sozinho**
