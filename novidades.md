@@ -2,6 +2,21 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.45.2 · 31/12/2026
+
+**Parquinho e assentos**
+
+- **Escorregador:** agora tem subida e uma descida mais calma, sentado, em todos os lugares que têm um.
+- **Consertado:** com a vista girada, o balanço, o escorregador, o trenó, a montanha-russa e o trem fantasma vão para o lado certo.
+- **Consertado:** pufes e troncos não cobrem mais as pernas de quem senta.
+- **Pracinha:** menos árvores na frente do parquinho, para dar para ver os brinquedos.
+
+## 3.45.1 · 31/12/2026
+
+**Desenho da rua mais leve**
+
+- O jogo agora descarta mais rápido o que está fora da tela na hora de desenhar cada cena. O visual continua igual.
+
 ## 3.45.0 · 31/12/2026
 
 **A rua do outro lado**
