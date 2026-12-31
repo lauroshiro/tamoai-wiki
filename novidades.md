@@ -2,6 +2,20 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.35.0 · 30/12/2026
+
+**Um telescópio para todo mundo**
+
+- A [Base Espacial](espaco.md), aqui na Terra, tem um telescópio que qualquer pessoa pode usar: £25 por 45 segundos, com quantas fotos couberem. Ele alcança planetas, galáxias, constelações e até naves. Três segredos do céu continuam só para astronautas.
+- As fotos do céu agora vão para a parede. Toque em um quadro da sua casa, escolha uma foto do álbum e pronto. Quem visitar também vê.
+- A Lua e o espaço sideral agora são para astronautas a partir de sênior. Quem está começando trabalha na Base Espacial até chegar lá, e a Estação Espacial segue aberta a todos.
+- Astronautas coletam rochas e cristais na Lua, pedaços de asteroide e fragmentos de estrela. O museu e a UFL compram, cada um com o seu gosto.
+- A constelação do Bruxo ganhou dentes, o ratinho foi redesenhado, e o desenho por trás das estrelas aparece só no flash da foto.
+- As naves alienígenas foram redesenhadas: agora passam o Olho, a Nave de cristal, a Foice e o Triângulo negro, além do disco voador. As fotos que você já tem continuam no álbum.
+- A plataforma do foguete no espaço sideral virou uma estação de verdade, com casco, janelas acesas, painéis solares e luzes de pouso.
+- Seis satélites parados no espaço sideral precisam de conserto. Aponte a antena para a Terra e acerte a onda: cada conserto paga até £200, e são seis pagos por dia. A luz vermelha mostra quem está esperando.
+- Estrelas errantes pequenas agora são bem mais comuns, e as gigantes viraram raridade: duas em cada cem.
+
 ## 3.34.0 · 30/12/2026
 
 **Casinhas sob encomenda**
