@@ -2,6 +2,13 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.36.1 · 31/12/2026
+
+**Mais leve no celular**
+
+- O jogo ficou mais leve no celular, principalmente ao andar pela cidade e com muita gente por perto.
+- Quem está na própria casa não aparece mais, por engano, na sala da casa 10.
+
 ## 3.36.0 · 31/12/2026
 
 **Decorar ficou fácil**
