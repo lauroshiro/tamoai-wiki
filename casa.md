@@ -61,7 +61,7 @@ A piscina custa 6.600: 2.400 do buraco e 4.200 do azulejo e da água. Terreno, d
 - **Espelhar:** na casa ampliada, vira a planta por dentro ou troca os lados da porta, de graça e com os móveis.
 - **Varanda externa:** o andar de cima da casa ampliada pode ter varanda para fora, de graça.
 - **Quintal:** custa £3.000, em volta da casa ampliada, com cerca, portão, caminho, entrada de carro, árvores, flores e fogueira com bancos.
-- **Paredes e pisos:** cada cômodo pode ter a sua parede (25 opções) e o seu piso (43 opções), de graça. Na casa alugada, a cor vale para a casa toda.
+- **Paredes e pisos:** cada cômodo pode ter a sua parede (25 tintas e papéis, mais os 43 pisos como revestimento) e o seu piso (43 opções). Tudo se compra por m² na Leroy Merloy, e em casa aparece só o que você já tem. No apartamento e na casa alugada, a escolha vale para a casa toda.
 - **Mudar a fachada:** monte a frente em peças (volumes, lajes, pilares, muros, pergolados, janelas, painéis, portões, luzes, floreiras e pisos) ou comece de um dos oito modelos, entre eles a casa da família. Mover, pintar e tirar é de graça; só se paga peça nova.
 - **Ver como vai ficar:** mostra a casa pronta antes da obra.
 
@@ -69,9 +69,8 @@ O jogo mostra o preço de cada mudança antes de cobrar.
 
 ## Como trocar o piso
 
-1. No 5º andar da Leroy Merloy, toque nas amostras para comparar os 43 pisos. Os acabamentos são gratuitos. Você pode escolher direto em casa.
-2. Abra **Minha casa → Paredes e pisos**. Na casa construída, escolha o cômodo. Na alugada, a escolha vale para a casa inteira.
-3. Se você é dono da Casa 10, **Escolher para casa 10** na loja abre o painel com a amostra selecionada. Confira a prévia e toque em **Aplicar**. A mudança vale para os dois andares. Repita para paredes, portas ou janelas. Para desfazer só uma escolha, selecione **Original** naquela linha e aplique.
+1. No 5º andar da Leroy Merloy, fale com o Ivo ou toque em uma amostra. Pisos custam de £2 a £8 por m², e tintas e papéis, de £1 a £3. Escolha a casa e o cômodo, no chão ou na parede: ele calcula os m² e você compra. O que foi comprado fica guardado com você.
+2. Em casa, abra **Minha casa → Paredes e pisos**. Lá aparece só o que é seu. Escolha o cômodo, toque no material e em **Colocar**. O que você tirar volta para o seu estoque. O acabamento **Original**, as portas e as janelas são grátis.
 
 <details><summary>Ver as 43 amostras, do mármore Carrara à madeira mel</summary>
 

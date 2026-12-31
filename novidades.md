@@ -2,6 +2,15 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.50.0 · 31/12/2026
+
+**Pisos e paredes por m²**
+
+- **Na loja:** no 5º andar da Leroy Merloy, o Ivo vende pisos, tintas e papéis de parede por m², de £1 a £8. Escolha a casa e o cômodo, no chão ou na parede, e ele calcula quanto você precisa.
+- **Em casa:** “Paredes e pisos” mostra só o que é seu. Escolha o cômodo e toque em Colocar. O que você tirar volta para o seu estoque.
+- **Casa 10:** cada cômodo pode ter o seu piso e a sua parede. Nos apartamentos e nas casas alugadas, vale para a casa toda.
+- **O que já estava na sua casa** continua lá, sem cobrança. Portas, janelas e o acabamento original são grátis.
+
 ## 3.49.0 · 31/12/2026
 
 **Esportes: arquibancada, câmeras e músicas**

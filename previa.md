@@ -4,7 +4,7 @@ Estas imagens são de testes locais da próxima atualização. A [wiki da versã
 
 ## Como revestir paredes com pisos
 
-Na Casa 10, abra **Minha casa → Paredes e pisos → Paredes → Usar pisos**. Escolha uma das 43 texturas e toque em **Aplicar**. A seleção vale para os dois andares. A aba **Piso** controla o chão separadamente. Para desfazer uma mudança, escolha **Original** e aplique.
+Qualquer uma das 43 texturas também serve de revestimento de parede. Compre os m² na Leroy Merloy e, em casa, abra **Minha casa → Paredes e pisos → Paredes**, escolha o cômodo e toque em **Colocar**. Para desfazer, escolha **Original**: o material volta para o seu estoque.
 
 | Escolha no celular | Mármore Carrara na parede da sala |
 | --- | --- |

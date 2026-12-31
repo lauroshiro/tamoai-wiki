@@ -1,6 +1,6 @@
 # Catálogo de móveis e decoração
 
-Preços de 135 peças em lumens. Na Leroy Merloy, as torneiras são vendidas por unidade. Os [43 pisos](casa.md#como-trocar-o-piso) são gratuitos. Veja também [como instalar as torneiras](casa.md#como-instalar-uma-torneira) e os [outros móveis da casa](casa.md#móveis-e-decoração).
+Preços de 135 peças em lumens. Na Leroy Merloy, as torneiras são vendidas por unidade. Os [43 pisos](casa.md#como-trocar-o-piso) custam de £2 a £8 por m². Veja também [como instalar as torneiras](casa.md#como-instalar-uma-torneira) e os [outros móveis da casa](casa.md#móveis-e-decoração).
 
 ## Banheiro · Leroy Merloy · 3º andar
 
