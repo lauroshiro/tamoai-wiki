@@ -2,6 +2,14 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.52.0 · 31/12/2026
+
+**A empresa sente a sua falta**
+
+- **Mensagens:** quem tem emprego e passa 2 horas de jogo sem trabalhar recebe uma mensagem da empresa, e outra 1 hora depois. O tempo fora do jogo não conta.
+- **Salário:** depois de mais 1 hora sem nenhum turno, ele cai para 80%, e depois 10% por hora, até 50%.
+- **Para recuperar:** cada 5 turnos devolvem 10%. A maleta mostra uma sirene quando há mensagem e uma moeda com a seta para baixo enquanto o salário estiver cortado.
+
 ## 3.50.0 · 31/12/2026
 
 **Pisos e paredes por m²**

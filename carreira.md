@@ -36,6 +36,23 @@ Um turno dura 20 segundos pela tecla T, sem companhia, e 50 segundos no minigame
 
 Se você andar durante o turno da tecla T, ele para e não paga. Personagem criança não trabalha: estuda, faz missões e joga.
 
+## Quem some do trabalho
+
+Quem tem emprego e passa muito tempo jogando sem trabalhar recebe mensagens da empresa. Se não aparecer, o salário diminui.
+
+| Tempo de jogo sem trabalhar | O que acontece |
+| --- | --- |
+| 2 horas | Primeira mensagem da empresa |
+| 3 horas | Segunda mensagem |
+| 4 horas | O salário cai para 80% |
+| 5, 6 e 7 horas | 70%, 60% e 50%, e daí não passa |
+
+- **Para evitar:** um turno, ou um pedido da sua profissão, zera a contagem.
+- **Para recuperar:** cada 5 turnos devolvem 10% do salário.
+- **Na maleta:** a sirene avisa que há mensagem da empresa. A moeda com a seta para baixo fica até o salário voltar ao normal.
+- **O que não conta:** o tempo fora do jogo, dormindo, AFK ou sem tocar em nada por 3 minutos.
+- **Troca de emprego:** o corte é de cada profissão. A nova começa com o salário inteiro, e a antiga guarda o corte que tinha.
+
 ## A escadinha de cargos
 
 | Cargo | Trilha técnica | Experiência total | Turnos de minigame, do zero | Salário |
