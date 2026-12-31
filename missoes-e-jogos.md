@@ -281,7 +281,7 @@ Cada medalha tem três níveis. Elas ficam em Seus dados, no botão do livro ver
 
 ## Meu ou seu?
 
-Quem divide um pet ou um imóvel ganha uma aba a mais em Seus dados. Ela compara quem mais alimentou, brincou, deu banho, passeou, fez carinho e pediu truques, e quem já pagou mais aluguel. Os pets contam desde o começo, e o aluguel, desde a versão 3.27.
+Quem divide um pet ou um imóvel ganha uma aba a mais em Seus dados. Ela compara quem mais alimentou, brincou, deu banho, passeou, fez carinho e pediu truques, e quem já pagou mais aluguel. Aparecem todos os pets do casal, cada um com o seu desenho, e só as linhas em que alguém já fez algo. Os pets contam desde o começo, e o aluguel, desde a versão 3.27.
 
 ## O seu livro, medalhas e troféus novos
 

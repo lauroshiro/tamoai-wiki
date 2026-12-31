@@ -2,6 +2,13 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.53.3 · 31/12/2026
+
+**Meu ou seu? com todos os pets**
+
+- **[Meu ou seu?](missoes-e-jogos.md#meu-ou-seu):** a aba agora mostra todos os pets do casal, cada um com o seu desenho e um ícone em cada linha. Antes, alguns ficavam de fora.
+- **Seus dados:** as abas do menu ganharam uma mini arte.
+
 ## 3.53.2 · 31/12/2026
 
 **Avisos do trabalho animados**
