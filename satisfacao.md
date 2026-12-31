@@ -63,7 +63,7 @@ Use o vaso quando quiser. Ele zera o banheiro, custa 5 de higiene e evita outro 
 | Lazer | +22 diversão, +12 brainrot, −14 burnout, −1 higiene |
 | Jogar com outras pessoas | +28 diversão, +4 brainrot, −18 burnout, −1 higiene e +15 social |
 | Praticar esporte sem outra pessoa | +22 diversão, −6 brainrot, −16 burnout, −6 higiene, −6 energia |
-| Praticar esporte com outras pessoas | +28 diversão, −6 brainrot, −16 burnout, −6 higiene, −6 energia e +15 social |
+| Praticar esporte com outras pessoas | +28 diversão, −14 brainrot, −16 burnout, −6 higiene, −6 energia e +15 social |
 | Assistir a outras pessoas na arquibancada | A cada meio minuto, +2,5 social, +1,5 diversão, −1 burnout |
 | Brincar com um pet | +18 diversão, −15 burnout, −3 energia, −1 higiene |
 | Cumprimentar ou dar a mão | +10 social |

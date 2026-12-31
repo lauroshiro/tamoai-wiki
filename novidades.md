@@ -2,6 +2,16 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.53.0 · 31/12/2026
+
+**Bloqueio no vôlei e câmera de frente**
+
+- **Bloqueio:** no vôlei, quando a bola está com o outro time, o botão vira Bloquear. Fique na rede, na frente de quem vai cortar, e toque na hora do corte. No tempo certo, a bola cai do lado deles; um pouco cedo ou tarde, ela só perde força e sobe do seu lado.
+- **Números:** a tabela final e Seus dados contam os bloqueios.
+- **Câmera:** no basquete, futebol, vôlei, tênis e beach tennis, ela agora começa de frente para onde você ataca. Quem prefere outra troca no botão da câmera, e a escolha fica guardada.
+- **Arquibancada:** atrás da janela dos esportes aparece o público, que vibra nos pontos.
+- **Brainrot:** praticar esporte com outras pessoas agora tira 14 pontos por partida, mais que o dobro de praticar sem ninguém.
+
 ## 3.52.0 · 31/12/2026
 
 **A empresa sente a sua falta**

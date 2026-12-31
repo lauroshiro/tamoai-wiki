@@ -61,7 +61,7 @@ Estes são os treinos. Toque na rede, na cesta ou no placar para jogar, ou use o
 
 |   |   |
 | --- | --- |
-| ![Basquete](imagens/passeios/partida-basquete.webp)<br>**Basquete**<br>De 1 contra 1 até 3 contra 3. Solte o arremesso no verde. De longe vale 3. | ![Vôlei](imagens/passeios/partida-volei.webp)<br>**Vôlei**<br>De 1 contra 1 até 3 contra 3. Segure Cortar e solte no verde. Vence quem fizer 7 pontos, com dois de vantagem. |
+| ![Basquete](imagens/passeios/partida-basquete.webp)<br>**Basquete**<br>De 1 contra 1 até 3 contra 3. Solte o arremesso no verde. De longe vale 3. | ![Vôlei](imagens/passeios/partida-volei.webp)<br>**Vôlei**<br>De 1 contra 1 até 3 contra 3. Segure Cortar e solte no verde. Com a bola do outro lado, vá à rede e toque em Bloquear na hora do corte. Vence quem fizer 7 pontos, com dois de vantagem. |
 | ![Futebol](imagens/passeios/partida-futebol.webp)<br>**Futebol**<br>De 1 contra 1 até 3 contra 3, com goleiro. Segure Chutar para dar força e aponte o canto. | ![Espectador](imagens/passeios/arquibancada.webp)<br>**Espectador**<br>Escolha um dos 32 lugares da arquibancada, assista dali e aplauda. |
 
 | Partida | Onde | Quantas pessoas |
@@ -73,7 +73,7 @@ Estes são os treinos. Toque na rede, na cesta ou no placar para jogar, ou use o
 
 - **Lugares vazios:** o computador completa os times e assume o lugar de quem sair no meio.
 - **Níveis do computador:** no basquete e no futebol, Calouro, Normal, All star e Hall of fame.
-- **Câmeras:** de lado, de frente para onde você ataca ou de costas. Cada pessoa usa a sua e troca no botão da câmera.
+- **Câmeras:** de lado, de frente para onde você ataca ou de costas. A partida começa de frente. Cada pessoa usa a sua e troca no botão da câmera.
 - **Treino livre:** no basquete, para arremessar sem valer nada, com quem mais estiver na quadra.
 - **Espectador:** se ninguém estiver jogando, você assiste a um amistoso do computador.
 - **Tabela final:** no basquete e no futebol, os números de cada pessoa aparecem no fim. O histórico fica em **Seus dados**.
