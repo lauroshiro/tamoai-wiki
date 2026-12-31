@@ -2,6 +2,13 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.35.1 · 31/12/2026
+
+**O red heeler chegou**
+
+- A Zetp tem uma raça nova para [adotar](pets.md): o red heeler, filhote de boiadeiro, por £120.
+- Ele tem um brinquedo só dele, uma vaquinha de pano: encara, dá a volta correndo e traz de volta para você.
+
 ## 3.35.0 · 30/12/2026
 
 **Um telescópio para todo mundo**

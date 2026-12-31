@@ -78,7 +78,7 @@ Monte o seu personagem do seu jeito. Cada dia jogado vira um capítulo do seu li
 
 E dá para levar um destes para passear. [Conheça os pets](pets.md).
 
-![Os 24 pets](imagens/lugares/pets.webp)
+![Pets para adotar](imagens/lugares/pets.webp)
 
 ## Como começar
 
