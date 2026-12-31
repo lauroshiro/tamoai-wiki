@@ -9,8 +9,8 @@ No computador, quase tudo tem uma tecla. No celular, encoste o dedo em qualquer 
 | Ação | Computador | Celular |
 | --- | --- | --- |
 | Andar | Setas, W A S D ou clique no chão | Arraste o dedo em qualquer lugar da tela |
-| Correr | Segure Shift | Escolha a velocidade em Opções |
 | Dash | Espaço | Botão Dash |
+| Correr | Segure Espaço | Segure o botão Dash |
 | Usar o que está perto | Tecla E, ou clique no objeto | Toque no objeto |
 | Usar o item da mão | I (segure para acabar com tudo) | Botão do item |
 | Trabalhar | T | Botão da maleta, sempre perto dos gestos; acende onde dá para trabalhar e, com cadeado, mostra a Carreira ou as vagas do lugar |
@@ -49,7 +49,7 @@ No celular, ficam à mão só o microfone e a conversa. Os outros botões estão
 - **Microfone:** fala por voz com quem está perto.
 - **Balãozinho:** conversa.
 - **Casinha:** a lista dos seus imóveis. Um toque leva você até lá na hora. No celular, fica no Menu.
-- **Engrenagem:** som, velocidade, joystick, lado dos botões de gestos, mini mapa, zoom, nomes e conta. Links, contatos e palavrões são escondidos sempre.
+- **Engrenagem:** som, joystick, lado dos botões de gestos, mini mapa, zoom, nomes e conta. Links, contatos e palavrões são escondidos sempre.
 - **Nota musical:** volume e troca de música, os mesmos que estão na Engrenagem. Sem som, a nota aparece riscada. Na opção Do lugar, cada ambiente toca a sua.
 
 A placa do canto de cima mostra quantas pessoas estão online. Toque nela para ver a lista e ir até alguém. O botão com o desenho de um crachá abre o cartão de visita da pessoa: profissão, onde mora, há quantos dias está na cidade e outras curiosidades. O mesmo cartão aparece ao tocar em alguém. Quem sai do jogo deitado em uma cama continua dormindo ali, e também tem cartão. Para silenciar, toque em “Quem está online”. Em “Lista de jogadores” aparece todo mundo que já entrou no jogo, online ou não, com o cartão de visita de cada pessoa e a busca pelo nome.

@@ -13,7 +13,7 @@ São 80 apartamentos em dois prédios de dez andares, com quatro por andar. Dá 
 - **El Meridiano:** na Avenida dos Ipês, a caminho do condomínio Hanami. Apartamentos de 1 a 3 quartos.
 - **Royal Parc:** atrás da pracinha. Apartamentos grandes, de 3 quartos, com piscina na cobertura, academia e área kids abertas a visitas.
 
-Entre no saguão, chame o elevador e escolha o andar. Os vagos aparecem mobiliados, para você ver a planta por dentro.
+Entre no saguão, chame o elevador e escolha o andar. Na primeira visita, o jogo já oferece alugar. Quem mora no prédio vai direto para casa: é só andar até o elevador. Os vagos aparecem mobiliados, para você ver a planta por dentro.
 
 ## O que fica no apartamento
 

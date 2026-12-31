@@ -81,7 +81,9 @@ O jogo mostra o preço de cada mudança antes de cobrar.
 
 ## Móveis e decoração
 
-O que você compra fica guardado até ser colocado. Para virar uma peça, toque nela enquanto arruma a casa e use **Girar** para percorrer as quatro direções. Confira a posição e toque em **Colocar**. Um quadro precisa de parede livre.
+Enquanto você arruma a casa, o personagem fica parado e o joystick passeia devagar pelos cômodos. No “Pronto”, tudo volta ao normal.
+
+O que você compra fica guardado até ser colocado. Com a peça na mão, arraste com o dedo, toque no lugar ou use o joystick, que a leva um passo por vez. Para virar uma peça, toque nela enquanto arruma a casa e use **Girar** para percorrer as quatro direções. Confira a posição e toque em **Colocar**. Um quadro gruda na parede em que você tocar: as vagas livres ficam verdes, e **Outra parede** leva à próxima.
 
 Na Casa 10, entre no andar que quer mudar e abra **Minha casa → Móveis e jardim → Arrumar a casa**. Selecione uma peça para reposicionar. Quando a opção **Guardar** estiver disponível, você também pode retirá-la do ambiente.
 

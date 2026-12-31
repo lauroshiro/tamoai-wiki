@@ -39,7 +39,7 @@ Mesmo sem casa, dá para terminar o **dia** com 100%. Com média histórica de 8
 
 **Social, saciedade, higiene, diversão e energia** ficam melhores quando sobem. **Banheiro, brainrot e burnout** ficam melhores quando descem. Brainrot representa o excesso de estímulos. Burnout representa o desgaste do trabalho e do estudo.
 
-A cada minuto de jogo ativo, social e energia caem 1 ponto cada, diversão cai 0,5, higiene cai 0,01, banheiro sobe 0,5 e brainrot cai 1. A saciedade normalmente cai 2 pontos. Andar 1 km custa mais 1 de higiene. As barras vão de 0 a 100.
+A cada minuto de jogo ativo, social e energia caem 1 ponto cada, diversão cai 0,5, higiene cai 0,01, banheiro sobe 0,5 e brainrot cai 1. A saciedade normalmente cai 2 pontos. Andar 1 km custa mais 1 de higiene, e cada 50 metros andados tiram 1 de brainrot. As barras vão de 0 a 100.
 
 ### Alimentação e banheiro
 

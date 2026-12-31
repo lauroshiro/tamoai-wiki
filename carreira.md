@@ -7,7 +7,7 @@ Você sobe de cargo com experiência, e o jeito mais rápido de ganhar experiên
 ## Como subir rápido
 
 1. Escolha a profissão que você quer seguir e só então faça as dez missões dos moradores. Cada uma soma 30 de experiência na profissão do momento, então as dez já deixam você pleno nela (300 pontos).
-2. Trabalhe pelo minigame, e não pela tecla T. O salário é o mesmo e a experiência é o triplo. Só com a T não se sobe de cargo: ela para na beira da promoção, e aí é preciso acertar no minigame.
+2. Trabalhe pelo minigame, e não pela tecla T. Ele paga o mesmo por minuto, soma um bônus por acerto e dá o triplo de experiência. Só com a T não se sobe de cargo: ela para na beira da promoção, e aí é preciso acertar no minigame.
 3. Sem diploma, comece como mecânico, que paga mais: £42 por turno, na loja de carros, no Kartódromo ou no Parque.
 4. Para chegar a CEO sem faculdade, trabalhe como atendente, vendedor, cozinheiro ou confeiteiro até sênior e passe a gerente de loja.
 5. Para ganhar mais, guarde lumens para a faculdade. Medicina abre as duas profissões mais bem pagas: médico e astronauta.
@@ -26,12 +26,12 @@ Na dúvida, pergunte ao [Hanshin](hanshin.md), na pracinha: “Onde eu posso tra
 
 ## Como funciona um turno
 
-Um turno dura 20 segundos pela tecla T, sem companhia, e 50 segundos no minigame, com o mesmo salário. Para começar, vá a um lugar que contrata a sua profissão ou, nas profissões remotas, use o notebook de casa.
+Um turno dura 20 segundos pela tecla T, sem companhia, e 50 segundos no minigame. O minigame paga 2,5 salários, o mesmo por minuto que a tecla T, mais 10% do salário por acerto, até 10 acertos. Para começar, vá a um lugar que contrata a sua profissão ou, nas profissões remotas, use o notebook de casa.
 
 | Jeito de trabalhar | Como | Salário | Experiência |
 | --- | --- | --- | --- |
 | Sozinho | Tecla T, ou o botão da maleta no celular | Normal | 10 |
-| Minigame | No seu trabalho, abra a maleta do alto da tela e toque em Minigame | Normal | 30, com pelo menos um acerto |
+| Minigame | No seu trabalho, abra a maleta do alto da tela e toque em Minigame | 2,5 salários, mais 10% por acerto, até 10 | 30, com pelo menos um acerto |
 | Missão completa | Ajude um morador | Só o prêmio da missão | 30 na profissão do momento |
 
 Se você andar durante o turno da tecla T, ele para e não paga. Personagem criança não trabalha: estuda, faz missões e joga.

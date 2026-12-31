@@ -82,7 +82,7 @@ E dá para levar um destes para passear. [Conheça os pets](pets.md).
 
 ## Como começar
 
-1. Monte o seu personagem. Você começa com £300, sem experiência e sem diploma.
+1. Monte o seu personagem. Você começa com £700, sem experiência e sem diploma.
 2. Procure o sinal amarelo na pracinha. Ouça o pedido do morador e toque em **Aceitar** para começar a missão.
 3. Vá a qualquer loja, fale com quem atende e jogue o seu primeiro turno.
 4. Junte lumens para um curso da Faculdade. O mais barato custa £50 por semestre.

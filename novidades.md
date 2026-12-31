@@ -2,6 +2,21 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.36.0 · 31/12/2026
+
+**Decorar ficou fácil**
+
+- Ao arrumar a casa, você fica parado e o joystick passeia devagar. Com uma peça na mão, arraste com o dedo, toque no lugar ou use o joystick, que a leva um passo por vez. No “Pronto”, tudo volta a ser como era.
+- Os quadros agora grudam na parede: as livres ficam verdes, e a peça vira sozinha para a parede em que você tocar. Se algo não couber, o aviso diz por quê.
+- Todo mundo anda na velocidade mais rápida, e a escolha saiu de Opções. Segure o dash e o personagem sai correndo até você soltar.
+- Quem mora em apartamento entra em casa andando até o elevador. Quem ainda não mora vê a opção de alugar logo no saguão.
+- Na pizzaria e na sorveteria, o que você monta agora fica na sua mão: é você quem decide quando comer, no botão do item ou na tecla I, e o personagem faz o gesto.
+- Andar agora baixa o brainrot aos poucos: 1 ponto a cada 50 metros.
+- O ponto vermelho no livro conta o que é: a medalha nova aparece no alto de Seus dados.
+- O Contador só aparece para explicar. O que o seu personagem pensa sai no balão branco dele.
+- O minigame de trabalho agora paga pelo tempo jogado, 2,5 salários, e cada acerto soma um bônus de 10%, até 10 acertos.
+- Quem começa agora ganha £700.
+
 ## 3.35.1 · 31/12/2026
 
 **O red heeler chegou**
