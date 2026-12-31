@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.37.1 · 31/12/2026
+
+**£400 para quem já jogava**
+
+- Quem começa agora ganha £700. Para ficar igual para todos, quem já jogava recebeu £400, que é a diferença. O valor aparece nas suas últimas transferências.
+
 ## 3.37.0 · 31/12/2026
 
 **Da casa é dos dois**
