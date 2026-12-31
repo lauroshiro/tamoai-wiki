@@ -17,7 +17,7 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | Pracinha | [Hanshin](hanshin.md) perto do terminal, fonte dos desejos, pipoca, balanço, escorregador, rampa de skate, xadrez e damas | Motorista de ônibus |
 | Biblioteca | Ler livrinhos por tema, sentar na lareira, girar o globo | Atendente |
 | Catedral reformada | Ver os vitrais, ouvir o órgão, conversar com o Pastor Augusto e assistir ao culto, a cada 5 minutos, com a igreja cheia |  |
-| burgerQueen | Pedir no balcão ou no totem, brincar na piscina de bolinhas e no pula-pula | Atendente, cozinheiro, gerente de loja |
+| burgerQueen | Pedir no balcão, no totem ou sentado à mesa, brincar na piscina de bolinhas e no pula-pula | Atendente, cozinheiro, gerente de loja |
 | Fliperameiro (sala de jogos) | Cobrinha, Quebra-blocos, Repete as luzes, hóquei, sinuca, ursinhos e dança | Atendente |
 
 ## Rua das Delícias
@@ -55,7 +55,7 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | Praia | Ponta leste da Orla | Surfar, fazer castelo, catar conchinhas, cavar o X na areia | Salva-vidas, vendedor, fotógrafo |
 | Parque de diversões | Avenida dos Ipês, trilha das lojas ou Mapa. Ao sul fica a Orla do parque. | Roda-gigante, montanha-russa, carrossel, marreta da força, tiro aos patinhos, argolas, bate-bate, máquina de pelúcia; cada atração tem um minigame, normal ou radical | Atendente, fotógrafo, mecânico |
 | Mata do Respiro | Ao norte do Hanami | [Fotografar e fazer amizade com 18 bichos silvestres](mata.md), colher para plantar, fazer a trilha e descansar |  |
-| Clube Hanami | Logo acima do condomínio Hanami | Jogar basquete, vôlei, beach tennis e tênis, nadar na piscina adulto ou na infantil |  |
+| Clube Hanami | Logo acima do condomínio Hanami | Jogar basquete, vôlei, beach tennis e tênis, pular, nadar, boiar e mergulhar na piscina adulto, descer no toboágua e brincar na infantil |  |
 | Parque, lado da praia | Entre o Hanami e a orla | Cinco brinquedos, três barracas de jogo, churros e jardim com mesas, com oito minigames. A praia em frente liga o Hanami à orla a pé. |  |
 | Montanhas | Norte da ilha | Contemplar nos mirantes, olhar o cume na luneta e conhecer o lago do Vale do Espelho |  |
 | Base Espacial | Em um cabo, ao norte da cidade | [Embarcar no foguete](espaco.md) para a estação, a Lua e o espaço sideral |  |

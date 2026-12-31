@@ -2,6 +2,16 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.38.0 · 31/12/2026
+
+**Pular na piscina e pedir da mesa**
+
+- **Piscina:** no Clube Hanami e na cobertura do Royal Parc, agora você nada de verdade. Na beira aparece o botão de pular, e na água dá para boiar, mergulhar e jogar água nos outros. O clube ganhou um toboágua.
+- **Restaurantes:** ao sentar, aparece o botão "Pedir comida e bebida". Dá para pedir um prato e uma bebida juntos, e o pedido chega na sua mão.
+- **Novidades marcadas:** no Menu do celular, o item com a novidade fica amarelo, com um número. Em Seus dados, a aba Medalhas mostra quantas são novas, e as últimas ficam no começo da lista.
+- **Satisfação:** nadar, boiar e comer na mesa baixam o estresse. Comer com alguém ao lado aumenta o social.
+- **Medalhas novas:** Peixe na água, Bomba relógio e Cliente da casa.
+
 ## 3.37.2 · 31/12/2026
 
 **Vila de Natal mais leve**
