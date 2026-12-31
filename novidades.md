@@ -2,6 +2,14 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.39.1 · 31/12/2026
+
+**Quadra de basquete na praça**
+
+- **Onde fica:** entre a fonte da pracinha e o calçadão da praia. É pública, com duas cestas, placar, carrinho de bolas e luz para jogar à noite.
+- **Como jogar:** toque na cesta, no placar ou no carrinho de bolas.
+- **O antigo jardim:** a rosa dos ventos ficou no círculo do meio da quadra.
+
 ## 3.39.0 · 31/12/2026
 
 **Siga alguém e virem um time**

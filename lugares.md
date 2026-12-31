@@ -15,6 +15,7 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | Lugar | O que fazer | Quem contrata |
 | --- | --- | --- |
 | Pracinha | [Hanshin](hanshin.md) perto do terminal, fonte dos desejos, pipoca, balanço, escorregador, rampa de skate, xadrez e damas | Motorista de ônibus |
+| Quadra da orla | Jogar basquete na quadra pública, entre a fonte e o calçadão da praia |  |
 | Biblioteca | Ler livrinhos por tema, sentar na lareira, girar o globo | Atendente |
 | Catedral reformada | Ver os vitrais, ouvir o órgão, conversar com o Pastor Augusto e assistir ao culto, a cada 5 minutos, com a igreja cheia |  |
 | burgerQueen | Pedir no balcão, no totem ou sentado à mesa, brincar na piscina de bolinhas e no pula-pula | Atendente, cozinheiro, gerente de loja |
