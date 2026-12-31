@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.53.1 · 31/12/2026
+
+**Avisos do trabalho nos cantos**
+
+- **Menu do celular:** a sirene e a moeda do salário cortado ficaram menores e foram para os cantos do botão Carreira.
+
 ## 3.53.0 · 31/12/2026
 
 **Bloqueio no vôlei e câmera de frente**
