@@ -68,6 +68,7 @@ Para pedir dicas sobre a cidade, procure [Hanshin](hanshin.md) no banco perto da
 - **Com moradores:** clique na pessoa e escolha Conversar.
 - **Pausa:** escreva `/afk` e o personagem dorme. Ande ou repita o comando para acordar.
 - **WhatsUp:** conversa privada em grupos de até 10 pessoas. Quando chega mensagem, o botão da conversa vira o do WhatsUp e mostra quantas mensagens são e em quantas conversas.
+- **Seguir e time:** toque em outra pessoa e escolha Seguir. Vocês viram um time de até 10 pessoas, com conversa no WhatsUp. Quem é seguido lidera. Tudo do time fica em **Meu time**, no Menu.
 
 ## Lani
 

@@ -2,6 +2,17 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.39.0 · 31/12/2026
+
+**Siga alguém e virem um time**
+
+- **Seguir:** toque em outra pessoa e escolha Seguir. O seu personagem anda junto sozinho, até de um lugar para outro. Quem é seguido lidera, e até 10 pessoas cabem no time.
+- **Conversa do time:** aparece no WhatsUp e some quando o time acaba. Se a internet cair, você tem 3 minutos para voltar.
+- **Fazer juntos:** quem lidera chama para os brinquedos do parque, para ir a um lugar ou para dividir uma pizza de oito fatias. Cada pessoa diz se vai.
+- **Missões em time:** são cinco, em Meu time, no Menu. Cada uma paga £60 por dia para quem ajudou.
+- **Satisfação:** andar em time enche o social e baixa burnout e brainrot. Os brinquedos do parque não dão mais brainrot.
+- **Seus dados:** parte nova Em time, com seis medalhas, e dois troféus na estante. Quem prefere andar só desliga em Meu time.
+
 ## 3.38.0 · 31/12/2026
 
 **Pular na piscina e pedir da mesa**
