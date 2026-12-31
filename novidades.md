@@ -2,6 +2,14 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.50.1 · 31/12/2026
+
+**Árvores e objetos no lugar certo**
+
+- **Hanami:** as árvores que entravam nas casas saíram da parede, e as placas dos terrenos ficaram livres.
+- **Escolinha:** as coisas do beco não atravessam mais o prédio.
+- **Pela cidade:** placas, bancos, mesas, o laguinho dos patos e a cabana da Mata do Respiro não ficam mais escondidos atrás de árvores e postes.
+
 ## 3.50.0 · 31/12/2026
 
 **Pisos e paredes por m²**
