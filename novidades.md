@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.37.2 · 31/12/2026
+
+**Vila de Natal mais leve**
+
+- A Vila de Natal e as ruas ficaram mais leves, principalmente no celular. O visual continua igual.
+
 ## 3.37.1 · 31/12/2026
 
 **£400 para quem já jogava**
