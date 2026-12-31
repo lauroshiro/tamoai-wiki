@@ -10,6 +10,14 @@ O que mudou em cada versão, da mais nova para a mais antiga.
 - **Salário:** depois de mais 1 hora sem nenhum turno, ele cai para 80%, e depois 10% por hora, até 50%.
 - **Para recuperar:** cada 5 turnos devolvem 10%. A maleta mostra uma sirene quando há mensagem e uma moeda com a seta para baixo enquanto o salário estiver cortado.
 
+## 3.50.1 · 31/12/2026
+
+**Árvores e objetos no lugar certo**
+
+- **Hanami:** as árvores que entravam nas casas saíram da parede, e as placas dos terrenos ficaram livres.
+- **Escolinha:** as coisas do beco não atravessam mais o prédio.
+- **Pela cidade:** placas, bancos, mesas, o laguinho dos patos e a cabana da Mata do Respiro não ficam mais escondidos atrás de árvores e postes.
+
 ## 3.50.0 · 31/12/2026
 
 **Pisos e paredes por m²**
