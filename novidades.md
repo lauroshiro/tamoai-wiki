@@ -2,6 +2,12 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.53.2 · 31/12/2026
+
+**Avisos do trabalho animados**
+
+- **Menu do celular:** a sirene agora pisca de verdade, e a moeda do salário cortado sobe e desce, sem moldura, nos cantos do botão Carreira.
+
 ## 3.53.1 · 31/12/2026
 
 **Avisos do trabalho nos cantos**
