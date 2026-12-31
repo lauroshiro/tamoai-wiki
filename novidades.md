@@ -2,6 +2,14 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.45.0 · 31/12/2026
+
+**A rua do outro lado**
+
+- **Girar na rua:** o botão com a seta em volta agora funciona também na rua e troca entre a vista normal e a da direita, sempre com as lojas de frente. No celular, também vale girar dois dedos na tela; no computador, apertar a rodinha do mouse e arrastar para o lado.
+- **Só a sua tela gira.** Logo que você chega a um lugar, a outra vista pode levar alguns segundos para ficar pronta.
+- **Consertado:** ao lado de cercas e muretas, um pedaço do personagem ou do pet sumia.
+
 ## 3.43.1 · 31/12/2026
 
 **Frases para pensar no livro**

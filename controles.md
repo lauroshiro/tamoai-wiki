@@ -15,7 +15,7 @@ No computador, quase tudo tem uma tecla. No celular, encoste o dedo em qualquer 
 | Usar o item da mão | I (segure para acabar com tudo) | Botão do item |
 | Trabalhar | T | Botão da maleta, sempre perto dos gestos; acende onde dá para trabalhar e, com cadeado, mostra a Carreira ou as vagas do lugar |
 | Aproximar e afastar | Rodinha do mouse, ou os botões + e − | Afaste ou junte dois dedos, ou os botões + e − |
-| Girar a vista, em lugar fechado | Aperte a rodinha do mouse e arraste para o lado, ou o botão da seta em círculo | Gire dois dedos em sentidos opostos, ou o botão da seta em círculo |
+| Girar a vista (quatro lados em lugar fechado, dois na rua) | Aperte a rodinha do mouse e arraste para o lado, ou o botão da seta em círculo | Gire dois dedos em sentidos opostos, ou o botão da seta em círculo |
 | Conversar | Enter abre e envia; Enter vazio fecha | Botão do balãozinho |
 
 ## Gestos
