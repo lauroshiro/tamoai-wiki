@@ -2,6 +2,14 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.37.0 · 31/12/2026
+
+**Da casa é dos dois**
+
+- Quem divide a casa agora divide também os [pets](pets.md#pets-dos-dois): os de um aparecem em Meus pets do outro, com nome, roupinha e cuidados em comum. Quem chamar por último leva para passear.
+- Quem se casa divide tudo sozinho, sem convite: as casas e os apês dos dois, com os móveis, e todos os pets. Os lumens continuam separados.
+- Se a casa deixar de ser dos dois, cada pet e cada imóvel volta para quem o trouxe.
+
 ## 3.36.1 · 31/12/2026
 
 **Mais leve no celular**

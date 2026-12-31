@@ -79,11 +79,12 @@ A Lani é o pet da família da casa 10 do Hanami. Quem é da casa leva a Lani pa
 2. O casal dá as mãos para andar junto. Entre adultos, a tecla B vira beijo.
 3. Dois adultos que namoram podem se casar. Um compra o par de alianças na Virava, toca no outro e escolhe “Pedir em casamento”.
 4. Com o sim, os dois ficam noivos e usam a aliança. Juntos no mesmo lugar, escolhem “Casar agora”. Na Catedral, o Pastor Augusto celebra.
-5. Qualquer um dos dois pode terminar quando quiser. As alianças voltam para quem comprou.
+5. Casados dividem as casas, os móveis e os [pets](pets.md#pets-dos-dois) na hora, sem convite. Os lumens continuam separados. Se terminar, cada imóvel e cada pet volta para quem o trouxe.
+6. Qualquer um dos dois pode terminar quando quiser. As alianças voltam para quem comprou.
 
 ## Morar juntos
 
-Vale para quem namora, está noivo ou já se casou. Cada casa pronta ou apartamento, próprio ou alugado, tem seu convite.
+Vale para quem namora, está noivo ou já se casou. Cada casa pronta ou apartamento, próprio ou alugado, tem seu convite. Quem é casado não precisa de convite: tudo já é dos dois. Com a casa, os pets também passam a ser dos dois.
 
 1. O titular toca no par ou abre **Minha casa → Morar juntos**. Escolhe o imóvel e toca em **Convidar**.
 2. O par abre **Minha casa → Morar juntos** e escolhe **Aceitar** ou **Recusar**. O convite fica salvo mesmo se o par estiver offline.

@@ -40,9 +40,13 @@ Cada coluna indica o preço em lumens e o ganho em pontos de alimentação. A ba
 | Panda-vermelho | Bambu | Brotos | Folhas e maçã | Pera e bambu | Bosque de brotos |
 | Ornitorrinco | Larvas | Minhocas | Insetos | Camarõezinhos | Seleção do rio |
 
-## Passear com um pet compartilhado
+## Pets dos dois
 
-Quando um pet tem dois tutores, ele aparece para ambos em **Meus pets**. Quem chamou por último leva o bichinho. Ele mantém o mesmo nome e visual e acompanha você na escada rolante, no degrau de trás.
+Quem divide a casa divide os pets. Para isso, [morem juntos](controles.md#morar-juntos) ou se casem: no casamento é automático. Os pets de cada um aparecem em **Meus pets** dos dois.
+
+Os pets do par não ocupam as suas doze vagas. Só quem trouxe pode devolver um bicho da mata ou uma estrela. Se a casa deixar de ser dos dois, cada pet volta para quem o trouxe.
+
+Um pet dos dois aparece para ambos em **Meus pets**. Quem chamou por último leva o bichinho. Ele mantém o mesmo nome e visual e acompanha você na escada rolante, no degrau de trás.
 
 O cuidado também é dos dois. No **Real**, a comida e a brincadeira de cada tutor somam na mesma barra, até 100%, e o banho de um vale para o outro por três dias. A ração sai da bolsa de quem serviu. Quem joga no **Casual** também ajuda: o que faz conta para o tutor que está no Real. Em **Meus pets**, **Cuidados**, aparece quem já cuidou hoje.
 
