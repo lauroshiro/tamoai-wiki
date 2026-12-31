@@ -15,11 +15,11 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | Lugar | O que fazer | Quem contrata |
 | --- | --- | --- |
 | Pracinha | [Hanshin](hanshin.md) perto do terminal, fonte dos desejos, pipoca, balanço, escorregador, rampa de skate, xadrez e damas | Motorista de ônibus |
-| Quadra da orla | Jogar basquete na quadra pública, entre a fonte e o calçadão da praia |  |
+| Quadra da orla | Jogar basquete de 1 contra 1 até 3 contra 3 na quadra pública, ou assistir da arquibancada. Fica entre a fonte e o calçadão da praia |  |
 | Biblioteca | Ler livrinhos por tema, sentar na lareira, girar o globo | Atendente |
 | Catedral reformada | Ver os vitrais, ouvir o órgão, conversar com o Pastor Augusto e assistir ao culto, a cada 5 minutos, com a igreja cheia |  |
 | burgerQueen | Pedir no balcão, no totem ou sentado à mesa, brincar na piscina de bolinhas e no pula-pula | Atendente, cozinheiro, gerente de loja |
-| Fliperameiro (sala de jogos) | Cobrinha, Quebra-blocos, Repete as luzes, hóquei, sinuca, ursinhos e dança | Atendente |
+| Fliperameiro (sala de jogos) | Cobrinha, Quebra-blocos, Repete as luzes e hóquei, sozinho ou contra outra pessoa, sinuca, ursinhos e dança | Atendente |
 
 ## Rua das Delícias
 
@@ -41,9 +41,9 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | Karaokê | Cantar com a letra acendendo na hora certa | DJ, atendente |
 | Lootfuse (balada anos 80) | Fazer o passinho com estrela, pedir música ao DJ Fita | DJ, atendente |
 | Cinemakr (cinema) | Escolher a sessão e assistir junto com quem está lá | Atendente |
-| Strikeland (boliche) | Jogar boliche e sinuca | Atendente |
+| Strikeland (boliche) | Jogar boliche e sinuca, também em duplas | Atendente |
 | Interlados (kartódromo) | Correr de kart, com ou sem outras pessoas | Atendente, engenheiro, mecânico |
-| Camp Luz (estádio) | Bater e defender pênaltis | Atendente, médico |
+| Camp Luz (estádio) | Disputar pênaltis, jogar futebol de 1 contra 1 até 3 contra 3 e assistir da arquibancada | Atendente, médico |
 | UFL (faculdade) | Estudar e fazer provas | Professor, professor de língua estrangeira, médico, atendente, astronauta |
 | WorkWe (coworking) | Trabalhar em profissões de computador | Assistente virtual, analista de dados, engenheiro de software, engenheiro, product designer, arquiteto, advogado, professor de língua estrangeira |
 | Topstop | Comprar móveis e decoração em cinco andares: sala e jantar, quarto e luzes, plantas e objetos, [galeria de quadros e tapetes](catalogo.md), paredes e festa | Vendedor, atendente, gerente de loja, arquiteto |
@@ -56,7 +56,7 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | Praia | Ponta leste da Orla | Surfar, fazer castelo, catar conchinhas, cavar o X na areia | Salva-vidas, vendedor, fotógrafo |
 | Parque de diversões | Avenida dos Ipês, trilha das lojas ou Mapa. Ao sul fica a Orla do parque. | Roda-gigante, montanha-russa, carrossel, marreta da força, tiro aos patinhos, argolas, bate-bate, máquina de pelúcia; cada atração tem um minigame, normal ou radical | Atendente, fotógrafo, mecânico |
 | Mata do Respiro | Ao norte do Hanami | [Fotografar e fazer amizade com 18 bichos silvestres](mata.md), colher para plantar, fazer a trilha e descansar |  |
-| Clube Hanami | Logo acima do condomínio Hanami | Jogar basquete, vôlei, beach tennis e tênis, pular, nadar, boiar e mergulhar na piscina adulto, descer no toboágua e brincar na infantil |  |
+| Clube Hanami | Logo acima do condomínio Hanami | Jogar [partidas de basquete, vôlei, beach tennis e tênis](passeios.md#partidas-de-esporte), assistir da arquibancada, pular, nadar, boiar e mergulhar na piscina adulto, descer no toboágua e brincar na infantil |  |
 | Parque, lado da praia | Entre o Hanami e a orla | Cinco brinquedos, três barracas de jogo, churros e jardim com mesas, com oito minigames. A praia em frente liga o Hanami à orla a pé. |  |
 | Montanhas | Norte da ilha | Contemplar nos mirantes, olhar o cume na luneta e conhecer o lago do Vale do Espelho |  |
 | Base Espacial | Em um cabo, ao norte da cidade | [Embarcar no foguete](espaco.md) para a estação, a Lua e o espaço sideral |  |
@@ -146,7 +146,7 @@ A roupa é livre ao criar o personagem. Depois, roupa nova se compra na Loja de 
 
 ## Strikeland
 
-Quem ganha no boliche ganha festa, e o computador do Strikeland guarda o histórico de boliche e sinuca, partida a partida, com data e hora.
+Quem ganha no boliche ganha festa, e o computador do Strikeland guarda o histórico de boliche e sinuca, partida a partida, com data e hora. O histórico de todos os jogos, com placar e adversários, fica em **Seus dados**.
 
 ## Culto e violão
 

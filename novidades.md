@@ -2,6 +2,55 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.49.0 · 31/12/2026
+
+**Esportes: arquibancada, câmeras e músicas**
+
+- **Arquibancada:** Chegou a arquibancada: no basquete, futebol, vôlei, tênis e beach tennis, toque em Espectador, escolha um dos 32 lugares e veja o jogo dali. Dá para aplaudir, e quem joga fica sabendo. Assistir a outras pessoas também conta para o seu Social.
+- **Ícone do controle:** As opções que abrem um minigame agora têm o ícone do controle. As outras são só texto.
+- **Saída de quadra:** A quadra ficou maior, e quem leva a cesta sai jogando debaixo da própria cesta.
+- **Câmeras:** Três câmeras no basquete, futebol, vôlei, tênis e beach tennis: de lado, de frente para onde você ataca, ou de costas. Cada pessoa usa a sua e troca quando quiser, no botão da câmera.
+- **Músicas:** Cada esporte ganhou a própria música: basquete, futebol, pênaltis, vôlei, tênis e beach tennis.
+- **Arremessos:** A bandeja ficou mais fácil. De três, andando, ficou mais difícil. Segure para longe da cesta e solte: é o fadeaway, que foge do marcador.
+- **Botões:** São três botões: o dash; arremesso, bandeja ou defender, que rouba a bola e dá toco; e passe, pedir a bola ou rebote.
+- **Níveis do computador:** O computador tem quatro níveis, no basquete e no futebol: Calouro, Normal, All star e Hall of fame.
+- **Treino livre:** O Treino livre, para arremessar sem valer nada com quem mais estiver lá, fica na tela do basquete, depois do 3x3.
+- **Futebol:** No futebol, Roubar agora é um carrinho.
+- **Vôlei:** No vôlei, a quadra cresceu e a cortada ganhou barra de força: segure Cortar e solte no verde.
+- **Tabela final:** No fim, a tabela mostra pontos, arremessos, bolas de três, rebotes, assistências, roubos e tocos de cada um, o total de cada time e, com a estrela, quem jogou melhor.
+
+## 3.48.0 · 31/12/2026
+
+**Vôlei, tênis, beach tennis e hóquei contra pessoas**
+
+- **Vôlei:** No Clube Hanami, o vôlei agora é partida, de 1 contra 1 até 3 contra 3: saque, levante para um amigo e corte com a bola no alto. Quem fizer 7 pontos primeiro, com dois de vantagem, ganha.
+- **Tênis e beach tennis:** O tênis e o beach tennis também viraram partidas, sozinho ou em dupla. A marca no chão mostra onde a bola vai cair, e a direção que você segura é a mira.
+- **Computador:** O computador completa os times, mas erra bastante. Os jogos de antes continuam lá, em Treinar.
+- **Fliperameiro:** No Fliperameiro, a mesa de hóquei aceita outra pessoa. Na Cobrinha, no Quebra-blocos e no Repete as luzes, quem estiver na máquina do lado joga junto com você, com o placar ao vivo.
+- **Pesca:** No lago, com mais alguém pescando, comece um concurso: ganha o maior peixe em 3 minutos.
+- **Seus dados:** Seus dados mostra pontos, cortes, aces e vitórias, com a medalha nova Mão pesada.
+
+## 3.47.0 · 31/12/2026
+
+**Basquete e futebol de verdade**
+
+- **Basquete:** Na quadra do Clube Hanami, o basquete agora é partida: 1 contra 1, 2 contra 2 ou 3 contra 3. Corra, passe, roube a bola, dê toco e arremesse soltando no verde. De longe vale 3.
+- **Futebol:** No Camp Luz, além dos pênaltis, tem futebol de 1 contra 1 até 3 contra 3, com goleiro, passe, desarme e chute com força e canto.
+- **Até 6 pessoas:** Junte até 6 pessoas. O computador completa os lugares vazios, e assume o lugar de quem sair no meio.
+- **Tabela final:** No fim, a tabela mostra os números de cada um: arremessos, assistências, rebotes, roubos e tocos, ou gols, chutes, passes certos e desarmes. Tudo fica em Seus dados.
+- **Medalhas e troféu:** Três medalhas novas, Faro de gol, Passe açucarado e Aqui não passa, e o troféu Craque da cidade.
+
+## 3.46.0 · 31/12/2026
+
+**Minigames em dupla e pênaltis**
+
+- **Em grupo:** Os 57 minigames dos passeios, do parque, do zoológico e do Clube Hanami agora aceitam até 6 pessoas: todas começam juntas, cada uma na sua tela, e o placar de todo mundo aparece ao vivo.
+- **Botão Jogar:** Ao chegar perto da placa ou pisar na quadra, o botão Jogar aparece sozinho. Se alguém já estiver esperando, ele diz com quem.
+- **Pênaltis:** O Gol a gol virou disputa de pênaltis: mire com o joystick e toque em Chutar quando a barra estiver no verde. Força demais manda para a trave ou para fora, e de menos sai fraco e no meio. No gol, escolha o lado para pular.
+- **Duplas:** Sinuca e boliche em duplas: com quatro pessoas, dois contra dois. Quem lidera um time pode chamar todo mundo para jogar.
+- **Histórico:** Seus dados guarda o histórico de todos os jogos, com data, placar e adversários. No basquete, mostra o aproveitamento dos arremessos, o FG%.
+- **Computador:** No vôlei, no beach tennis, no tênis e no hóquei, o computador agora erra como gente.
+
 ## 3.45.2 · 31/12/2026
 
 **Parquinho e assentos**

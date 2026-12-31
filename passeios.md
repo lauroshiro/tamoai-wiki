@@ -1,6 +1,6 @@
 # Minigames dos passeios
 
-São 56 jogos, sem precisar de emprego. O Zoológico cobra £25 de entrada, e o bilhete vale o dia todo. No Parque, dá para escolher o nível normal ou o radical, que paga o dobro.
+São 57 jogos, sem precisar de emprego. Até 6 pessoas podem jogar lado a lado: todas começam juntas, cada uma na sua tela, com o placar de todo mundo ao vivo. O Zoológico cobra £25 de entrada, e o bilhete vale o dia todo. No Parque, dá para escolher o nível normal ou o radical, que paga o dobro.
 
 ## Zoológico e aquário
 
@@ -55,7 +55,30 @@ Esta parte do parque fica entre o Hanami e a orla. São oito jogos, todos com n�
 | Beach tennis | Sem cair na areia |
 | Tênis | Na hora certa |
 
-Toque na rede, na cesta ou no placar para jogar.
+Estes são os treinos. Toque na rede, na cesta ou no placar para jogar, ou use o botão **Jogar**, que aparece ao pisar na quadra.
+
+## Partidas de esporte
+
+|   |   |
+| --- | --- |
+| ![Basquete](imagens/passeios/partida-basquete.webp)<br>**Basquete**<br>De 1 contra 1 até 3 contra 3. Solte o arremesso no verde. De longe vale 3. | ![Vôlei](imagens/passeios/partida-volei.webp)<br>**Vôlei**<br>De 1 contra 1 até 3 contra 3. Segure Cortar e solte no verde. Vence quem fizer 7 pontos, com dois de vantagem. |
+| ![Futebol](imagens/passeios/partida-futebol.webp)<br>**Futebol**<br>De 1 contra 1 até 3 contra 3, com goleiro. Segure Chutar para dar força e aponte o canto. | ![Espectador](imagens/passeios/arquibancada.webp)<br>**Espectador**<br>Escolha um dos 32 lugares da arquibancada, assista dali e aplauda. |
+
+| Partida | Onde | Quantas pessoas |
+| --- | --- | --- |
+| Basquete | Clube Hanami e Quadra da orla | Até 3 contra 3 |
+| Futebol | Camp Luz | Até 3 contra 3 |
+| Vôlei | Clube Hanami | Até 3 contra 3 |
+| Tênis e beach tennis | Clube Hanami | Sozinho ou em dupla |
+
+- **Lugares vazios:** o computador completa os times e assume o lugar de quem sair no meio.
+- **Níveis do computador:** no basquete e no futebol, Calouro, Normal, All star e Hall of fame.
+- **Câmeras:** de lado, de frente para onde você ataca ou de costas. Cada pessoa usa a sua e troca no botão da câmera.
+- **Treino livre:** no basquete, para arremessar sem valer nada, com quem mais estiver na quadra.
+- **Espectador:** se ninguém estiver jogando, você assiste a um amistoso do computador.
+- **Tabela final:** no basquete e no futebol, os números de cada pessoa aparecem no fim. O histórico fica em **Seus dados**.
+
+Veja quanto cada partida paga em [Jogos que pagam lumens](missoes-e-jogos.md#jogos-que-pagam-lumens).
 
 ## Estrelário
 

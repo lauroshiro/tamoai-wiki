@@ -61,12 +61,18 @@ Use o vaso quando quiser. Ele zera o banheiro, custa 5 de higiene e evita outro 
 | Terminar uma prova, mesmo sem passar | Igual ao trabalho, com −5 de brainrot em vez de −10 |
 | Subir de cargo ou se formar | +10 energia, −15 brainrot, −15 burnout |
 | Lazer | +22 diversão, +12 brainrot, −14 burnout, −1 higiene |
+| Jogar com outras pessoas | +28 diversão, +4 brainrot, −18 burnout, −1 higiene e +15 social |
+| Praticar esporte sem outra pessoa | +22 diversão, −6 brainrot, −16 burnout, −6 higiene, −6 energia |
+| Praticar esporte com outras pessoas | +28 diversão, −6 brainrot, −16 burnout, −6 higiene, −6 energia e +15 social |
+| Assistir a outras pessoas na arquibancada | A cada meio minuto, +2,5 social, +1,5 diversão, −1 burnout |
 | Brincar com um pet | +18 diversão, −15 burnout, −3 energia, −1 higiene |
 | Cumprimentar ou dar a mão | +10 social |
 | Conversar | +20 social |
 | Abraçar | +15 social, +3 diversão |
 | Beijar | +20 social. Uma vez por minuto também dá +5 energia, −5 burnout e −5 brainrot. Saciedade fica igual |
 | Começar namoro, noivar ou casar | +25 social, +10 diversão, −5 burnout |
+
+Os 15 pontos de social por jogar com outras pessoas contam no máximo uma vez a cada 3 minutos.
 
 ### Recuperação e tempo fora
 
