@@ -2,6 +2,15 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.43.0 · 31/12/2026
+
+**O capítulo do livro vem sozinho**
+
+- **Ao sair do jogo:** quem jogou bastante já ganha o capítulo do dia no livro, sem precisar deitar na cama. A cena aparece quando a pessoa volta.
+- **Quando vale:** a partir de meia hora de jogo e três acontecimentos, um por dia, para quem ficou pelo menos 5 minutos fora. O que vier depois entra no próximo capítulo.
+- **Dormir na cama:** encerrar o dia assim continua valendo.
+- **Finais mais felizes:** os capítulos novos terminam com frases bem mais alegres, e os dias especiais têm finais só deles.
+
 ## 3.39.1 · 31/12/2026
 
 **Quadra de basquete na praça**
