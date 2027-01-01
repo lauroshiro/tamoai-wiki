@@ -43,11 +43,11 @@ Valores em lumens. O aluguel é por dia em que você joga. A compra sobe 4% por 
 
 | Prédio | Tamanho | Aluguel por dia | Compra no 1º andar | Compra no 10º andar |
 | --- | --- | --- | --- | --- |
-| El Meridiano | 1 quarto | 30 | 4.000 | 5.450 |
-| El Meridiano | 1 suíte e 1 quarto | 40 | 5.500 | 7.500 |
-| El Meridiano | 1 suíte e 2 quartos | 50 | 7.000 | 9.500 |
-| Royal Parc | 1 suíte e 2 quartos | 70 | 10.000 | 13.600 |
-| Royal Parc | 3 suítes | 100 | 14.000 | 19.050 |
+| El Meridiano | 1 quarto | 90 | 4.000 | 5.450 |
+| El Meridiano | 1 suíte e 1 quarto | 120 | 5.500 | 7.500 |
+| El Meridiano | 1 suíte e 2 quartos | 150 | 7.000 | 9.500 |
+| Royal Parc | 1 suíte e 2 quartos | 210 | 10.000 | 13.600 |
+| Royal Parc | 3 suítes | 300 | 14.000 | 19.050 |
 
 ## Alugar ou comprar
 

@@ -2,6 +2,13 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.54.4 · 01/01/2027
+
+**Aluguéis novos**
+
+- **Por dia jogado:** com os bônus do trabalho, os aluguéis subiram. No El Meridiano, de £90 a £150; no Royal Parc, de £210 a £300; nas casas prontas do Hanami, de £360 a £780. Veja em [Apartamentos](apartamentos.md#preços) e [Casa](casa.md#casas-prontas-para-alugar-ou-comprar).
+- **Quem já aluga:** paga o valor novo no próximo dia em que jogar. Os preços de compra continuam os mesmos.
+
 ## 3.54.3 · 01/01/2027
 
 **Nado novo, mãos limpas e som no iPhone**

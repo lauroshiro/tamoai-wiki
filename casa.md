@@ -24,10 +24,10 @@ O Hanami tem quatro casas prontas, nos lotes 1 a 4. Toque na placa “Vende, alu
 
 | Casa | Como é | Aluguel por dia | Compra |
 | --- | --- | --- | --- |
-| Casa Ume | Térrea, 3 suítes | 120 | 17.500 |
-| Casa Momiji | Térrea, 3 suítes e piscina | 160 | 24.300 |
-| Casa Sakura | Sobrado, 4 quartos e piscina | 210 | 33.500 |
-| Casa Kaede | Sobrado, 4 quartos e escritório | 260 | 35.400 |
+| Casa Ume | Térrea, 3 suítes | 360 | 17.500 |
+| Casa Momiji | Térrea, 3 suítes e piscina | 480 | 24.300 |
+| Casa Sakura | Sobrado, 4 quartos e piscina | 630 | 33.500 |
+| Casa Kaede | Sobrado, 4 quartos e escritório | 780 | 35.400 |
 
 - **Alugar:** a casa vem com cozinha, banheiros e jardim, e os outros móveis são os seus. Você paga só nos dias em que joga. Se faltar lumen, o dia vira dívida com 10% de juros, e a casa continua sua.
 - **Comprar:** a casa vem mobiliada, e você pode reformar a planta e a fachada.
