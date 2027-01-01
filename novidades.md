@@ -2,6 +2,13 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.60.0 · 01/01/2027
+
+**Descansou, ganhou capítulo**
+
+- **Mais de um por dia:** durma na cama ou descanse com o /afk até a energia encher. Se já aconteceu bastante coisa, o capítulo do livro aparece na hora.
+- **O seguinte do dia:** pede três acontecimentos e 15 minutos de jogo depois do anterior. Em Seus dados, na aba História, você vê se já dá outro.
+
 ## 3.57.0 · 01/01/2027
 
 **Pet de traje e câmera no espaço**

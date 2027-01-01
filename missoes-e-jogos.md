@@ -287,7 +287,7 @@ Quem divide um pet ou um imóvel ganha uma aba a mais em Seus dados. Ela compara
 
 ![Um capítulo do livro](imagens/telas/livro.webp)
 
-- **O seu livro:** cada dia jogado vira um capítulo, com três a cinco coisas que você fez. Ele aparece quando você joga pelo menos meia hora, sai do jogo e volta depois de 5 minutos ou mais, quando volta no dia seguinte ou quando escolhe "Dormir e encerrar o dia" na cama. Dia com menos de três acontecimentos se junta ao próximo. O dia vira às 4 da manhã. Tudo fica em Seus dados, na aba História.
+- **O seu livro:** cada dia jogado vira um capítulo, com três a cinco coisas que você fez. Ele aparece quando você joga pelo menos meia hora, sai do jogo e volta depois de 5 minutos ou mais, quando volta no dia seguinte ou quando descansa, dormindo na cama ou com o /afk por 20 segundos. No mesmo dia dá para ter mais de um: o seguinte pede três acontecimentos e 15 minutos de jogo depois do anterior. Dia com menos de três acontecimentos se junta ao próximo. O dia vira às 4 da manhã. Tudo fica em Seus dados, na aba História.
 - **Medalhas novas:** Sapatinho na janela, Olhos de surpresa, Lugar na fila, Frio na barriga, Mais uma volta, Luz, palco e pista, Amizade com o mato, Mão na roda, Suor do bem e Autor da própria história.
 - **Troféus novos:** Um livro inteiro (7, 30 e 100 capítulos), Placar da cidade (recorde em 8, 20 e 40 jogos) e Luz acesa para os outros (15, 60 e 200 pedidos e missões).
 - **Troféus de tempo de jogo:** Devagar também chega (modo Casual) e Um dia de cada vez (modo Real), com 5, 30 e 100 horas em cada modo. O que foi jogado antes da versão 3.21.0 conta como Casual.
