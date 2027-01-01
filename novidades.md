@@ -2,6 +2,23 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.54.0 · 01/01/2027
+
+**Feliz 2027!**
+
+- **A virada:** quem já morava em Lumīnara em 2026 abre o jogo com os fogos. No filme está você, do jeito que está hoje, com o seu par e todos os seus pets. Depois dos fogos começa a música da virada.
+- **Presentes:** o Contador entrega o troféu Desde 2026, a roupa Branco da virada, os óculos 2027, o boné, a cartola, a cartolinha para os pets e o quadro A primeira virada. Não se vendem, e ninguém mais vai ter.
+- **Cartão da Coleção 2026:** mostre a um vendedor da Leroy Merloy ou da Topstop, e ele abre uma coleção só para quem tem o cartão: 18 pisos, 18 paredes e 15 móveis, em nove estilos.
+- **Quadro:** ponha na parede e toque nele para ver os fogos de novo. Quem visita a sua casa também vê.
+- **Cartão ao Contador:** conte o que você gostaria de ver em Lumīnara em 2027. Dá para escrever e mudar até o fim de janeiro.
+
+## 3.53.4 · 31/12/2026
+
+**A casa não some mais**
+
+- **iPad e iPhone:** a casa podia aparecer sem paredes e sem móveis depois de um tempo com o jogo em segundo plano. Agora o jogo percebe e desenha tudo de novo sozinho, com você no mesmo lugar.
+- **Viagem pelo mapa:** o jogo espera as ruas em volta ficarem prontas antes de mostrar o lugar.
+
 ## 3.53.3 · 31/12/2026
 
 **Meu ou seu? com todos os pets**

@@ -111,6 +111,10 @@ São cinco andares, cada um com oito ambientes montados. Ao lado do elevador há
 
 Luzes, velas e neons acendem e apagam. O gato da sorte, o pêndulo, o cuco e a ampulheta se mexem.
 
+### Coleção 2026
+
+Quem jogou em 2026 recebeu o **Cartão da Coleção 2026**. Mostre o cartão a qualquer vendedor da Leroy Merloy ou da Topstop para comprar 18 pisos e 18 paredes (£7 a £14 por m²) e 15 móveis (£60 a £360), em nove estilos. Sem o cartão, a coleção não aparece.
+
 ### Leroy Merloy
 
 ![Fachada da Leroy Merloy](imagens/lugares/leroy-merloy.png)
