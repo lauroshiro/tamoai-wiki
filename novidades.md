@@ -2,6 +2,17 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.57.0 · 01/01/2027
+
+**Pet de traje e câmera no espaço**
+
+- **Pet de traje:** o pet que vai com você à [Lua ou ao espaço sideral](espaco.md) ganha capacete, roupa, mochila e botinhas, iguais ao seu traje: Básico, Eclipse ou Quantum. Onde não há chão, ele flutua.
+- **Câmera no espaço:** a câmera da Mata agora também funciona na estação, na Lua e no espaço sideral. São 39 coisas para fotografar, e a primeira foto de cada uma rende de £15 a £60. O diário de bordo guarda o que você já viu.
+- **Casas de estrela:** o Relógio de Sol, o Braseiro do Crepúsculo, a Lanterna de Cristal, a Cratera Particular e a Esfera Armilar. Quem faz é o Hanshin, [sob encomenda](pets.md), de £2.800 a £4.000.
+- **Satélites:** cada conserto agora também dá 30 de experiência de astronauta.
+- **Estrelas errantes:** ficaram bem mais difíceis de achar. São quatro por vez, longe da plataforma, e o radiotelescópio da Lua diz de que lado vem o sinal de cada uma.
+- **Seus dados:** três medalhas, o troféu Olho no infinito e três dados novos contam tudo isso.
+
 ## 3.56.0 · 01/01/2027
 
 **O mercado dos jogadores**

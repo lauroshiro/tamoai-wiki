@@ -119,9 +119,9 @@ Cada bicho entra do seu jeito: o cachorro fareja a porta, o gato salta, a cacatu
 | Ornitorrinco | Banheira de madeira 30, tronco oco 35, toca do rio 40, cabana de junco 45, laguinho 55 |
 | Dragões | Caverna de pedra 90, ninho de lava 130, torre do castelo 180, templo de jade 200, monte de tesouro 250 |
 
-### Casinhas dos bichos raros e do veado
+### Casinhas dos bichos raros, do veado e das estrelas
 
-As casinhas dos 10 bichos raros da [Mata do Respiro](mata.md) e a do veado não são vendidas em loja. Quem faz é o Hanshin, na pracinha: fale com ele e escolha **Encomendar casinha de bicho da mata**. Ela fica pronta na hora e vai para a sua lista de móveis. Para encomendar, o bicho precisa morar com você. Há três acabamentos, natural, noite e ouro, pelo mesmo preço.
+As casinhas dos 10 bichos raros da [Mata do Respiro](mata.md), a do veado e as das [estrelas de estimação](espaco.md) não são vendidas em loja. Quem faz é o Hanshin, na pracinha: fale com ele e escolha **Encomendar casinha de bicho ou estrela**. Ela fica pronta na hora e vai para a sua lista de móveis. Para encomendar, o bicho ou a estrela precisa morar com você. Há três acabamentos, natural, noite e ouro, pelo mesmo preço.
 
 | Bicho | Casinha | Preço em lumens |
 | --- | --- | --- |
@@ -136,6 +136,13 @@ As casinhas dos 10 bichos raros da [Mata do Respiro](mata.md) e a do veado não 
 | Lebre-de-chifres | Casa-Cogumelo | 1.500 |
 | Tamanduá-bandeira | Cupinzeiro Real | 1.500 |
 | Veado | Abrigo da Clareira | 900 |
+| Cometa | Esfera Armilar | 4.000 |
+| Gigante azul | Lanterna de Cristal | 3.600 |
+| Gigante vermelha | Braseiro do Crepúsculo | 3.200 |
+| Anã amarela | Relógio de Sol | 3.000 |
+| Meteoro | Cratera Particular | 2.800 |
+
+![As casas das estrelas, nos três acabamentos](imagens/lugares/casas-das-estrelas.webp)
 
 A Clareira da Lua mostra a fase que você escolher: nova, crescente, cheia ou minguante. Em **Muda sozinha**, ela acompanha a lua de verdade. Depois de colocada, toque nela em casa para mudar a fase de graça. Os outros bichos silvestres comuns usam as casinhas de cachorro.
 

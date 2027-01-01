@@ -32,6 +32,12 @@ Arraste para mirar e toque em Fotografar. A primeira foto de cada coisa paga, e 
 
 Para pendurar uma foto do céu em casa, toque em um quadro da parede e escolha a foto no álbum. Quem visitar também vê.
 
+## Câmera e diário de bordo
+
+Na Estação Espacial, na Lua e no espaço sideral, a câmera fica no canto da tela, como na [Mata do Respiro](mata.md). Ela fotografa o que está perto: planetas, satélites, estrelas errantes, o jipe e o seu pet. São 39 coisas. A primeira foto de cada uma rende £15, ou £60 nas raras. Para fotografar o céu, toque em **Olhar o céu**.
+
+Para três estrelas, deixe a cena bem no meio e apareça na foto, ou leve o pet. O **diário de bordo**, ao lado da câmera, mostra o que você já viu e o que falta. Fotos de três estrelas contam para o troféu Olho no infinito.
+
 ## Amostras do espaço
 
 Astronautas recolhem amostras na Lua e no espaço sideral e vendem no Museu ou na UFL. Cada um paga mais por um tipo.
@@ -48,7 +54,7 @@ Cabem 10 amostras na bolsa, e dá para recolher até 20 por dia.
 
 ## Conserto de satélites
 
-Seis satélites no espaço sideral precisam de conserto. A luz vermelha mostra quem está esperando. Aponte a antena para a Terra e acerte a onda. Cada conserto paga até £200, com seis pagos por dia, e o mesmo satélite volta a precisar depois de 10 minutos.
+Seis satélites no espaço sideral precisam de conserto. A luz vermelha mostra quem está esperando. Aponte a antena para a Terra e acerte a onda. Cada conserto paga até £200 e dá 30 de experiência de astronauta, com seis pagos por dia, e o mesmo satélite volta a precisar depois de 10 minutos.
 
 ![Os satélites](imagens/lugares/espaco-satelites.webp)
 
@@ -62,9 +68,17 @@ Seis satélites no espaço sideral precisam de conserto. A luz vermelha mostra q
 
 Estão à venda na lojinha da estação e no foguete.
 
+O pet que passeia com você na Lua e no espaço sideral ganha na hora um traje igual ao seu, de graça, com capacete, mochila e botinhas. De volta à Terra, a roupa de sempre retorna. As estrelas de estimação não usam traje.
+
+![Pets de traje espacial](imagens/lugares/espaco-pets-de-traje.webp)
+
 ## Estrelas de estimação
 
+São só quatro estrelas errantes por vez no espaço sideral, longe da plataforma, e elas trocam a cada dez minutos. O radiotelescópio da Lua diz de que lado vem o sinal de cada uma.
+
 Junte 3 punhados de poeira cósmica na Lua, chegue perto de uma estrela errante e ofereça quando ela passar no brilho amarelo, três vezes. Ela vira [pet](pets.md). Dá para fazer isso até três vezes por dia. São cinco tipos, em quatro tamanhos. A cada 100 estrelas errantes, 64 são pequenas, 26 médias, 8 grandes e 2 gigantes.
+
+Cada tipo de estrela tem a sua [casa](pets.md), feita pelo Hanshin sob encomenda.
 
 O Zoológico compra até uma de cada tipo por £10.000. A primeira que alguém vende abre o Estrelário para a cidade toda, e cada estrela que mora lá traz o seu minigame.
 
