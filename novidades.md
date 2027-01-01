@@ -2,6 +2,14 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.54.3 · 01/01/2027
+
+**Nado novo, mãos limpas e som no iPhone**
+
+- **Nadar:** cabeça e ombros fora da água, um braço de cada vez saindo do corpo, com espuma e rastro atrás.
+- **Banheiro:** ao terminar no vaso, o personagem dá a descarga, vai até a pia mais perto e [lava as mãos](satisfacao.md#alimentação-e-banheiro), o que devolve 5 de higiene. Se você andar antes, ele deixa para lá.
+- **Som no iPhone e no iPad:** o jogo usa o volume de mídia e toca também no modo silencioso. O volume de ligação fica só para quando o microfone está ligado.
+
 ## 3.54.2 · 01/01/2027
 
 **Bichinhos com vida própria**

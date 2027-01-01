@@ -51,7 +51,7 @@ A cada minuto de jogo ativo, social e energia caem 1 ponto cada, diversão cai 0
 
 Se já estiver com pelo menos 80 de saciedade, a refeição aumenta o banheiro em **40** pontos, ou **42** com fast-food, no lugar do aumento normal. A fome aparece com 20 ou menos de saciedade, até três vezes por dia.
 
-Use o vaso quando quiser. Ele zera o banheiro, custa 5 de higiene e evita outro aperto por 30 minutos de jogo. O aviso aparece aos 80. Aos 100, assim que estiver livre, o personagem corre para casa. Quem está sem casa sai do mar com a higiene zerada. Um banho recupera toda a higiene.
+Use o vaso quando quiser. Ele zera o banheiro, custa 5 de higiene e evita outro aperto por 30 minutos de jogo. Depois, o personagem dá a descarga e vai sozinho até a pia lavar as mãos, o que devolve os 5 de higiene. O aviso aparece aos 80. Aos 100, assim que estiver livre, o personagem corre para casa. Quem está sem casa sai do mar com a higiene zerada. Um banho recupera toda a higiene.
 
 ### Trabalho, estudo e vida social
 
