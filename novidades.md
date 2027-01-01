@@ -2,6 +2,20 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.55.1 · 01/01/2027
+
+**Ninguém some atrás das coisas**
+
+- **Na cidade e nos interiores:** quem passa atrás de um quiosque, árvore, placa, parede ou armário continua aparecendo, porque o que está na frente fica transparente. Vale também para as casas do Hanami, as lojas e os brinquedos grandes do parque.
+- **Telhados:** debaixo de um telhado, a pessoa fica mesmo embaixo dele.
+
+## 3.55.0 · 01/01/2027
+
+**O que mais se faz na cidade**
+
+- **Registro de uso:** para saber onde caprichar mais, o jogo agora guarda o que cada conta faz e a que horas: lugares, jogos, compras, missões. Nunca o que você escreve, nem o nome dos seus pets ou de outras pessoas.
+- **Por quanto tempo:** no servidor, isso fica por até 180 dias. Depois, só em uma cópia para análise, com um código no lugar do nome da conta. Só quem cuida do jogo vê.
+
 ## 3.54.4 · 01/01/2027
 
 **Aluguéis novos**
