@@ -2,6 +2,20 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.54.2 · 01/01/2027
+
+**Bichinhos com vida própria**
+
+- **[Pets](pets.md) em casa:** ao subir ou descer a escada, eles não vão mais junto. Cada um continua onde está, passeando, cochilando e, de vez em quando, trocando de andar sozinho. Chame pelo nome no chat que ele vem pela escada.
+- **Debaixo da escada:** os pets não aparecem mais lá.
+- **Hanami:** nos terrenos novos, os pets que ficam em casa agora aparecem também.
+
+## 3.54.1 · 01/01/2027
+
+**Cada um no seu lugar**
+
+- **Dentro de casa:** quem andava colado no móvel da TV aparecia atrás dele. Agora a pessoa fica sempre do lado certo dos móveis, na casa, nos apartamentos e nas lojas, com a vista girada para qualquer lado.
+
 ## 3.54.0 · 01/01/2027
 
 **Feliz 2027!**
