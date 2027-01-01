@@ -2,6 +2,15 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.56.0 · 01/01/2027
+
+**O mercado dos jogadores**
+
+- **Vender:** no Menu, o [Mercado](controles.md#mercado) deixa você pôr preço no que é seu: pets, roupas, joias, móveis, carros, brinquedos, pisos, frutas da mata e achados do espaço. O anúncio continua lá mesmo com você fora do jogo.
+- **Comprar e trocar:** compre na hora ou faça uma proposta com uma coisa sua, lumens ou os dois. Quem anunciou aceita ou recusa.
+- **Negociar com alguém:** toque na pessoa e em Negociar. A oferta vai só para ela, e uma maleta aparece na tela de quem precisa responder.
+- **Seus dados:** a parte No mercado chegou com cinco dados, quatro medalhas e dois troféus.
+
 ## 3.55.1 · 01/01/2027
 
 **Ninguém some atrás das coisas**

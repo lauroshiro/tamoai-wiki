@@ -113,6 +113,16 @@ Toque no seu saldo, no alto da tela, e em **Transferir lumens**. Também dá par
 
 Qualquer um pode tocar em **Parar de compartilhar** sem terminar o namoro. Se o relacionamento acabar, o compartilhamento termina automaticamente. O contrato e as peças colocadas ficam com o titular.
 
+## Mercado
+
+Abra o **Menu** e toque em **Mercado** para comprar, vender e trocar com outros jogadores.
+
+- **Pôr à venda:** escolha uma coisa sua e o preço. Ela sai das suas coisas e fica guardada até alguém comprar ou você cancelar. O que está em uso, no corpo ou arrumado em casa precisa ser guardado antes.
+- **Trocar:** deixe marcada a opção de aceitar propostas. Quem quiser oferece uma coisa, lumens ou os dois, e você aceita ou recusa. O que foi recusado volta inteiro.
+- **Negociar com uma pessoa:** toque nela e em **Negociar**. Você pode oferecer algo só para ela, avisar que quer comprar ou ver o que ela já anunciou. Quem precisa responder vê a maleta **Negócios** na tela.
+
+Cada pessoa pode ter até 12 anúncios, e cada um dura 30 dias. O mercado abre para cada conta 24 horas depois da criação. O pet vendido vai sem a roupinha, e os presentes de 2027 não podem ser vendidos.
+
 ## Conta no site
 
 Se abrir a mesma conta em outra aba ou aparelho, a tela anterior pausa. O personagem e os pets aparecem uma vez só. Duas contas diferentes podem usar o mesmo apelido.
