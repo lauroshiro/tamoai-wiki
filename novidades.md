@@ -2,6 +2,16 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.61.2 · 01/01/2027
+
+**A cidade vista da roda-gigante**
+
+- **Roda-gigante, no Parque:** ao subir, você vê Lumīnara de dentro da cabine. A vista abre na subida, até 64 metros, e fecha na descida. A roda gira mais devagar, uma volta por minuto. De um lado, a cidade e as montanhas; do outro, a praia e o mar. As cores seguem a hora do jogo.
+- **Fotos:** arraste para olhar em volta, apareça na vista e toque em Tirar foto. Elas ficam em Ver minhas fotos, na própria roda, para baixar ou compartilhar.
+- **Chá maluco, no Parque:** no jogo Cadê o biscoito?, as xícaras agora são todas iguais, a mesa gira e algumas só fingem que trocam de lugar. Mais à frente, são dois biscoitos.
+- **Sair antes do fim:** na roda-gigante e em qualquer brinquedo do Parque, toque em Sair.
+- **Preços do Parque:** brinquedos de £10 a £20, jogos de £3 a £5 (o dobro no radical) e doces de £9 a £12.
+
 ## 3.61.0 · 01/01/2027
 
 **O jogo agora mora em tamoai.app**

@@ -42,9 +42,23 @@ Siga pela Avenida dos Ipês em direção ao Hanami ou pegue a trilha ao lado da 
 
 ![Corrida do trenó](imagens/passeios/treno.webp)<br>**Corrida do trenó**<br>Vila de Natal. Setas para os lados trocam de pista, para cima pula e para baixo abaixa. Pegue os presentes!
 
+## A vista da roda-gigante
+
+Uma volta na roda-gigante do Parque custa £15 e mostra a cidade de dentro da cabine, até 64 metros de altura. A volta dura 1 minuto. Arraste para olhar em volta, toque em **Ver o mar** para mudar de lado e em **Tirar foto** para guardar o momento. As fotos ficam só no aparelho, em **Ver minhas fotos**, na própria roda. Para descer antes do fim, toque em **Sair da roda**.
+
+| No Parque | Preço |
+| --- | --- |
+| Montanha-russa e torre | £20 |
+| Roda-gigante, barco viking, trem fantasma e cadeiras voadoras | £15 |
+| Carrossel e chá maluco | £10 |
+| Jogos e barracas | £3 ou £5, o dobro no radical |
+| Doces e churros | £9 a £12 |
+
 ## Parque, lado da praia
 
 Esta parte do parque fica entre o Hanami e a orla. São oito jogos, todos com nível normal e radical. Cinco ficam nos brinquedos: torre do frio na barriga, barco viking, trem fantasma, chá maluco e cadeiras voadoras. Três ficam nas barracas: Derruba latas, Pescaria e Toupeira teimosa.
+
+No **Cadê o biscoito?**, do chá maluco, as xícaras são todas iguais, a mesa gira e algumas só fingem que trocam. Siga o biscoito e toque na xícara dele. Mais à frente, são dois biscoitos.
 
 ## Clube Hanami
 
