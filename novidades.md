@@ -2,6 +2,11 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.77.1 · 02/01/2027
+
+- As fotos do diário de bordo não aparecem mais repetidas no álbum nem na lista dos quadros.
+- Na lista de novidades, a versão e a data não ficam mais cortadas quando o título é comprido.
+
 ## 3.77.0 · 02/01/2027
 
 **As suas fotos na parede**
