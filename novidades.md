@@ -2,6 +2,16 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.71.0 · 02/01/2027
+
+**Rostos, brincos e roupas novas**
+
+- **Rostos:** quem cria um personagem começa por um de 20 rostos e usa qualquer um em qualquer corpo. Os modelos prontos agora são 18 pessoas do dia a dia.
+- **Brinco, alargador e piercing:** de graça, no botão da carinha. Alargador do tamanho 1 ao 3, em uma orelha ou nas duas, e sete piercings que se somam.
+- **Raza:** 20 conjuntos, com 60 peças novas que também se vendem uma a uma. No provador, abra Conjuntos.
+- **Cabelo:** três bobs (nuca batida, ondulado e repicado) e luzes em que os fios naturais aparecem.
+- **Pele:** seis tons novos, e as peles negras ganharam luz e sombra de verdade.
+
 ## 3.67.0 · 02/01/2027
 
 **A comida do pet é dos dois**
