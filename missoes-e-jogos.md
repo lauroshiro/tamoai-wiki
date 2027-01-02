@@ -200,7 +200,7 @@ No xadrez há partidas Blitz, Padrão, Com tempo e Sem tempo. Contra pessoas, o 
 ## Coleções
 
 - **Caderno da Mata:** 18 bichos silvestres. A primeira foto paga £15, ou £60 se o bicho for raro. Ter os quatro tamanhos do mesmo bicho paga £120. Veja [Mata do Respiro](mata.md).
-- **Álbum do céu:** planetas, galáxias, constelações, cometas e naves. Veja [Espaço](espaco.md).
+- **Álbum do céu:** planetas, galáxias, constelações e cometas. Veja [Espaço](espaco.md).
 - **Caderno do Zoológico:** 26 bichos. São £15 a cada 5 bichos e mais £120 ao completar, o que libera a Capivara Dourada.
 - **Alimentar os bichos:** dar comida a todos no mesmo dia rende £36.
 - **Caderno do Lago:** 22 achados. Alguns aparecem mais à noite.

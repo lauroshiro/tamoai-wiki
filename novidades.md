@@ -2,6 +2,16 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.64.0 · 01/01/2027
+
+**Lua, espaço e estação cheios de lugares**
+
+- **Lua:** ganhou 14 [lugares para conhecer](espaco.md#na-lua): a Vila Calma, o Observatório, o Farol, o Mirante da Terra, o Arco do Silêncio, um poço de gelo, uma catapulta de carga, golfe de um buraco só e um túnel de lava que atravessa o mapa. A estufa, o radiotelescópio, o módulo antigo, o coelho e os cristais foram redesenhados.
+- **Espaço sideral:** ganhou 12: o Estaleiro, a Lanchonete Última Parada, o Jardim da redoma, a mina, o cometa adormecido, o cargueiro partido, o templo, o correio, a anã vermelha e dois anéis que levam de um lado ao outro.
+- **Estação Espacial:** cresceu cinco vezes, com hangar, sala de controle, dormitório, jardim e refeitório. Tomé, Nara e Dona Celeste trabalham lá.
+- **Diário de bordo:** cada lugar tem o que fazer, e agora são 74 páginas para fotografar.
+- **Paredes invisíveis:** no sul da Lua e do espaço sideral havia algumas no caminho. Não há mais.
+
 ## 3.62.0 · 01/01/2027
 
 **Histagram, câmera e selfie**
@@ -344,12 +354,10 @@ O que mudou em cada versão, da mais nova para a mais antiga.
 
 **Um telescópio para todo mundo**
 
-- A [Base Espacial](espaco.md), aqui na Terra, tem um telescópio que qualquer pessoa pode usar: £25 por 45 segundos, com quantas fotos couberem. Ele alcança planetas, galáxias, constelações e até naves. Três segredos do céu continuam só para astronautas.
+- A [Base Espacial](espaco.md), aqui na Terra, tem um telescópio que qualquer pessoa pode usar: £25 por 45 segundos, com quantas fotos couberem. Ele alcança planetas, galáxias e constelações.
 - As fotos do céu agora vão para a parede. Toque em um quadro da sua casa, escolha uma foto do álbum e pronto. Quem visitar também vê.
 - A Lua e o espaço sideral agora são para astronautas a partir de sênior. Quem está começando trabalha na Base Espacial até chegar lá, e a Estação Espacial segue aberta a todos.
 - Astronautas coletam rochas e cristais na Lua, pedaços de asteroide e fragmentos de estrela. O museu e a UFL compram, cada um com o seu gosto.
-- A constelação do Bruxo ganhou dentes, o ratinho foi redesenhado, e o desenho por trás das estrelas aparece só no flash da foto.
-- As naves alienígenas foram redesenhadas: agora passam o Olho, a Nave de cristal, a Foice e o Triângulo negro, além do disco voador. As fotos que você já tem continuam no álbum.
 - A plataforma do foguete no espaço sideral virou uma estação de verdade, com casco, janelas acesas, painéis solares e luzes de pouso.
 - Seis satélites parados no espaço sideral precisam de conserto. Aponte a antena para a Terra e acerte a onda: cada conserto paga até £200, e são seis pagos por dia. A luz vermelha mostra quem está esperando.
 - Estrelas errantes pequenas agora são bem mais comuns, e as gigantes viraram raridade: duas em cada cem.
@@ -398,8 +406,8 @@ O que mudou em cada versão, da mais nova para a mais antiga.
 
 - A [Base Espacial](espaco.md) abriu no mar, ao norte da cidade: está no mapa. De lá, o foguete leva todo mundo à Estação Espacial, que tem quadros da Lua, uma janela para a Terra e uma câmera apontada para o céu.
 - Quem trabalha como astronauta também vai à Lua, com pulos de baixa gravidade e um jipe para dirigir, e ao espaço sideral, onde se nada no vazio. Os dois são enormes: procure a cratera gigante, a estufa, Saturno e o buraco negro. As setas mostram o caminho de volta ao foguete.
-- Fotografe estrelas cadentes, cometas, supernovas, foguetes, explosões solares, os planetas daqui (com Plutão!) e vinte de outras estrelas. Da Lua, dá para fotografar a Terra. As cinco naves alienígenas pagam £300 cada. E há quem jure ter visto um planeta quadrado e uma constelação que samba.
-- O céu também ganhou doze galáxias com nome, quinze constelações de verdade e seis que só existem aqui, como a Chinelus Dededus e o anzol de um semideus. Três delas mostram um desenho na câmera. O álbum conta uma curiosidade de cada uma.
+- Fotografe estrelas cadentes, cometas, supernovas, foguetes, explosões solares, os planetas daqui (com Plutão!) e vinte de outras estrelas. Da Lua, dá para fotografar a Terra.
+- O céu também ganhou doze galáxias com nome e quinze constelações. O álbum conta uma curiosidade de cada uma.
 - Três trajes de astronauta: o básico, que já é seu, o Eclipse, preto e dourado, e o Quantum. Os dois últimos liberam o dash no espaço e trazem mais sorte para ver coisas raras. Estão na lojinha da estação e nos foguetes.
 - Estrelas errantes passam pelo espaço sideral. Com poeira cósmica, que se recolhe na Lua, até três por dia podem escolher você e virar pet. São cinco tipos e quatro tamanhos, do pequeno ao gigante, e a sua coleção mostra os que faltam.
 - O zoológico paga £10.000 por uma estrela de cada tipo, se você quiser vender. A primeira que alguém vender abre o Estrelário para a cidade toda, e cada estrela que mora lá traz o seu minigame.
