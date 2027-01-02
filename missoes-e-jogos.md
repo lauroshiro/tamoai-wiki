@@ -293,3 +293,4 @@ Quem divide um pet ou um imóvel ganha uma aba a mais em Seus dados. Ela compara
 - **Troféus de tempo de jogo:** Devagar também chega (modo Casual) e Um dia de cada vez (modo Real), com 5, 30 e 100 horas em cada modo. O que foi jogado antes da versão 3.21.0 conta como Casual.
 - **Troféu de dias seguidos:** A luz da varanda, com 7, 30 e 100 dias seguidos no jogo. O dia vira às 4 da manhã.
 - **Troféu de dias bons:** De bem com a vida, com 5, 25 e 80 dias que terminaram com a satisfação em 80% ou mais.
+- **Troféus do Histagram:** O mundo pela minha lente (fotos de 5, 12 e 25 lugares) e Querido pela cidade (curtidas de 3, 10 e 25 pessoas).

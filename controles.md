@@ -13,6 +13,7 @@ No computador, quase tudo tem uma tecla. No celular, encoste o dedo em qualquer 
 | Correr | Segure Espaço | Segure o botão Dash |
 | Usar o que está perto | Tecla E, ou clique no objeto | Toque no objeto |
 | Usar o item da mão | I (segure para acabar com tudo) | Botão do item |
+| Abrir a câmera | V | Botão da camerazinha, acima do dash |
 | Trabalhar | T | Botão da maleta, sempre perto dos gestos; acende onde dá para trabalhar e, com cadeado, mostra a Carreira ou as vagas do lugar |
 | Aproximar e afastar | Rodinha do mouse, ou os botões + e − | Afaste ou junte dois dedos, ou os botões + e − |
 | Girar a vista (quatro lados em lugar fechado, dois na rua) | Aperte a rodinha do mouse e arraste para o lado, ou o botão da seta em círculo | Gire dois dedos em sentidos opostos, ou o botão da seta em círculo |
@@ -69,6 +70,18 @@ Para pedir dicas sobre a cidade, procure [Hanshin](hanshin.md) no banco perto da
 - **Pausa:** escreva `/afk` e o personagem dorme. Ande ou repita o comando para acordar.
 - **WhatsUp:** conversa privada em grupos de até 10 pessoas. Quando chega mensagem, o botão da conversa vira o do WhatsUp e mostra quantas mensagens são e em quantas conversas.
 - **Seguir e time:** toque em outra pessoa e escolha Seguir. Vocês viram um time de até 10 pessoas, com conversa no WhatsUp. Quem é seguido lidera. Tudo do time fica em **Meu time**, no Menu.
+
+## Histagram e câmera
+
+![Selfie em grupo e cartão de uma partida](imagens/telas/histagram.webp)
+
+- **Câmera:** abre em qualquer lugar pela camerazinha ou pelo celular. Arraste para enquadrar, escolha uma pose e toque no botão vermelho.
+- **Selfie:** toque em Girar câmera. Quem estiver bem perto sai junto, até oito pessoas.
+- **Minhas fotos:** ficam só no seu aparelho.
+- **Postar:** só entram fotos feitas no jogo, com filtro e legenda. Precisa de conta. Cabem 500 fotos por pessoa, e dá para postar 10 por hora.
+- **Quem vê:** todo mundo que joga vê as fotos e os comentários. Você apaga os seus quando quiser.
+- **Denunciar:** a bandeirinha esconde a foto ou o comentário para você e avisa quem cuida do jogo.
+- **Cartões:** procure Postar no Histagram em Seus dados, no xadrez, no lago e no aquário.
 
 ## Lani
 

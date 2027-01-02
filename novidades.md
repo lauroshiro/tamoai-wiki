@@ -2,6 +2,20 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.62.0 · 01/01/2027
+
+**Histagram, câmera e selfie**
+
+![Selfie em grupo e cartão de uma partida](imagens/telas/histagram.webp)
+
+- **Celular novo:** ele abre em uma tela de início com WhatsUp, Histagram e Câmera.
+- **Histagram:** a rede de fotos da cidade. Siga pessoas, curta com dois toques, comente e poste as suas fotos, com filtro e legenda. Veja [como funciona](controles.md#histagram-e-câmera).
+- **Câmera em qualquer lugar:** toque na camerazinha ao lado do dash, ou aperte V no computador.
+- **Selfie:** gire a câmera e saia na foto com o que está atrás de você. Cabem até oito pessoas, cada uma com o lanche que tiver na mão, mais o seu pet e o bicho silvestre que estiver do lado.
+- **Nos jogos:** a câmera fotografa a tela ou faz a selfie com ela atrás, até da arquibancada.
+- **Cartões para postar:** basquete, futebol, vôlei, boliche, sinuca, xadrez, a coleção de peixes e o aquário.
+- **Seus dados:** a parte do Histagram, com cinco medalhas e dois troféus.
+
 ## 3.61.2 · 01/01/2027
 
 **A cidade vista da roda-gigante**
