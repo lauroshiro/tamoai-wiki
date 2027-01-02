@@ -56,12 +56,54 @@ Valores em lumens. O aluguel é por dia em que você joga. A compra sobe 4% por 
 | Pagamento | Um valor por dia jogado | Uma vez só |
 | Móveis e cores | Você escolhe | Você escolhe |
 | Trocar a planta | Não | Sim, por outra do mesmo prédio |
-| Ao sair | Devolve sem custo, com o aluguel em dia | Vende pela metade do valor |
+| Ao sair | Devolve sem custo, com o aluguel em dia | Vende pela metade do valor, ou pelo seu preço no mercado |
 
-- Cada pessoa pode ter um apartamento, e cada família, até 3 imóveis, contando casas, terrenos e apartamentos.
+- Cada família pode ter até 3 imóveis, contando casas, terrenos e apartamentos. Quem tem mais de um apartamento escolhe em qual mora.
 - Se faltar lumen para o aluguel, o dia vira dívida com 10% de juros por dia jogado, até o valor de 20 diárias. O apartamento continua seu.
 - Quem já aluga pode comprar o próprio apartamento, sem mudar nada de lugar.
 - A reforma custa 10% do valor da planta nova, mais a diferença se ela valer mais. O móvel que não couber volta para a sua lista.
+
+## Morar, pôr para alugar ou vender
+
+Dentro do apartamento que você comprou há três opções. **Morar aqui** já vem selecionada.
+
+### Pôr para alugar
+
+1. Mobilie o apartamento e toque em **Pôr para alugar**.
+2. Escolha o preço por dia, a partir de 10 lumens. O limite é a diária da planta, mais até 50% conforme o interior.
+3. Quem quiser aluga pelo preço do anúncio ou propõe outro valor. As propostas chegam na maleta **Negócios** e valem 2 dias: aceite, recuse ou peça outro valor.
+
+| O que soma no limite | Até |
+| --- | --- |
+| Móveis de valor | 25% |
+| Móveis planejados | 15% |
+| Piso e parede da cozinha, dos banheiros e da área de serviço | 10% |
+| Louças, metais e eletros trocados | 10% |
+| Casa completa: cama, sofá, mesa, TV, tapete, luz, quadro e planta | 5% |
+| Piso e parede das salas e dos quartos | 5% |
+
+A soma para em 50%.
+
+- **Jogadores** pagam nos dias em que jogam. Com 5 dias sem pagar, o contrato acaba, sem dívida.
+- **Moradores da cidade** também alugam e pagam todo dia, mas são poucos, muito ricos e só querem interior caprichado.
+- Com alguém morando, ninguém mexe nos móveis. Para pedir o apartamento de volta, avise com 2 dias.
+
+Para morar em um apartamento de outro jogador, procure os que aparecem em azul no elevador dos prédios.
+
+### Vender
+
+A incorporadora paga metade do valor na hora. No mercado, você põe o preço, e outra pessoa compra com os móveis ou propõe uma troca.
+
+## Reformar por dentro
+
+- **Piso e parede:** a cozinha, cada banheiro e a área de serviço podem ter o próprio material. Compre na Leroy Merloy e escolha o cômodo em **Paredes e pisos**.
+- **Louças, metais e eletros:** toque na peça e em **Trocar por outro modelo**. Vale para pia, torneira, chuveiro, vaso, fogão, geladeira, lavadora e tanque.
+- **Parede de pedra:** Calacatta, travertino, mármore Nero ou Verde Alpi, na Topstop, em Painéis. A peça larga e a faixa estreita fecham a parede inteira da TV.
+- **Espelho e banheira:** o espelho reflete quem está na frente, e o banho acontece dentro da banheira. Para sair, é só andar.
+
+![Salas com a parede da TV em travertino e em Calacatta](imagens/lugares/ape-parede-da-tv.png)
+
+![Reflexo no espelho e banho na banheira](imagens/lugares/ape-banho.gif)
 
 ## Vizinhos
 

@@ -2,6 +2,21 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.78.0 · 02/01/2027
+
+**Compre um apartamento e alugue**
+
+- **Morar, alugar ou vender:** quem compra um apartamento no El Meridiano ou no Royal Parc escolhe o que fazer com ele. [Veja como funciona](apartamentos.md#pôr-para-alugar).
+- **Preço com limite:** a diária da planta, mais até 50% conforme o interior. A tela mostra quanto cada coisa soma.
+- **Propostas na maleta Negócios:** aceite, recuse ou peça outro valor. Jogadores alugam, e alguns moradores muito ricos da cidade também.
+- **Banheiro, cozinha e área de serviço do seu jeito:** piso e parede próprios em cada um, e pia, torneira, chuveiro, vaso, fogão, geladeira, lavadora e tanque trocáveis. Há três linhas novas de cozinha e o chuveiro-banheira.
+- **Parede de pedra:** Calacatta, travertino, mármore Nero e Verde Alpi, do chão ao teto, na Topstop.
+- **Espelhos que refletem:** quem está na frente aparece no vidro.
+- **Banho dentro da banheira:** com espuma, vapor e patinho. Para sair, é só andar.
+- **Tapetes em S, M e L:** tapete novo não atravessa mais a parede.
+- **O seu cômodo em destaque:** os móveis dos outros cômodos ficam apagadinhos, e a parede da TV fica em pé.
+- **Consertos:** a geladeira retrô, o fogão a lenha, a lava-roupas frontal e o tanque agora funcionam, e armário de costas para a parede não aparece mais do outro lado.
+
 ## 3.77.1 · 02/01/2027
 
 - As fotos do diário de bordo não aparecem mais repetidas no álbum nem na lista dos quadros.
