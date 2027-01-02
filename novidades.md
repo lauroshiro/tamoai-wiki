@@ -2,6 +2,13 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.67.0 · 02/01/2027
+
+**A comida do pet é dos dois**
+
+- **Pet de dois tutores:** dá para servir a ração que o outro tem na bolsa, mesmo com ele fora do jogo.
+- **Estrelas de estimação:** sem comida, a ida à Estação Espacial aparece bloqueada para quem não é astronauta. Peça para algum astronauta ou compre na Zetp.
+
 ## 3.66.0 · 02/01/2027
 
 **O zoológico debaixo do zoológico**

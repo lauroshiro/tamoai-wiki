@@ -48,7 +48,7 @@ Os pets do par não ocupam as suas doze vagas. Só quem trouxe pode devolver um 
 
 Um pet dos dois aparece para ambos em **Meus pets**. Quem chamou por último leva o bichinho. Ele mantém o mesmo nome e visual e acompanha você na escada rolante, no degrau de trás.
 
-O cuidado também é dos dois. No **Real**, a comida e a brincadeira de cada tutor somam na mesma barra, até 100%, e o banho de um vale para o outro por três dias. A ração sai da bolsa de quem serviu. Quem joga no **Casual** também ajuda: o que faz conta para o tutor que está no Real. Em **Meus pets**, **Cuidados**, aparece quem já cuidou hoje.
+O cuidado também é dos dois. No **Real**, a comida e a brincadeira de cada tutor somam na mesma barra, até 100%, e o banho de um vale para o outro por três dias. A ração sai da bolsa de quem serviu e, se ela estiver vazia, dá para usar a que o outro tutor tem. Quem joga no **Casual** também ajuda: o que faz conta para o tutor que está no Real. Em **Meus pets**, **Cuidados**, aparece quem já cuidou hoje.
 
 Toque na casinha de cachorro para descobrir quais pets moram ali.
 
