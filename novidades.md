@@ -2,6 +2,18 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.66.0 · 02/01/2027
+
+**O zoológico debaixo do zoológico**
+
+![Salão subterrâneo do Zoológico, com as portas dos ambientes](imagens/lugares/zoo-salao.webp)
+
+- **Salão subterrâneo:** uma cúpula de vidro no Zoológico guarda o elevador. Lá embaixo há oito portas: Quintal, Viveiro, Mata Escondida, Planalto, Gruta da Aurora, Montanha, Casa de Máquinas e Estrelário. O bilhete de £25 do dia [vale para tudo](passeios.md#zoológico-subterrâneo).
+- **Expor ecologicamente:** na recepção do salão, um pet seu pode ir morar no zoológico. O zoológico paga por ele e passa a ser o dono, sem volta. A placa mostra o nome dele e o seu.
+- **Minigames:** cada bicho que chega abre o jogo dele. São mais de 50 jogos novos, com até 30 lumens por partida.
+- **Estrelário:** ficou muito maior e ganhou gravidade zero, com macacão emprestado, seis argolas, recorde e medalha. Um painel conta o que existe no espaço.
+- **Menus:** em todo o jogo, as ações ganharam uma mini imagem. O que é só conversa continua em texto.
+
 ## 3.65.0 · 01/01/2027
 
 **Um pátio para os pets e a planta da casa original**

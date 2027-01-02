@@ -130,6 +130,6 @@ Junte 3 punhados de poeira cósmica na Lua, chegue perto de uma estrela errante 
 
 Cada tipo de estrela tem a sua [casa](pets.md), feita pelo Hanshin sob encomenda.
 
-O Zoológico compra até uma de cada tipo por £10.000. A primeira que alguém vende abre o Estrelário para a cidade toda, e cada estrela que mora lá traz o seu minigame.
+Na recepção do salão subterrâneo do Zoológico, você pode expor até uma de cada tipo por £10.000. Ela passa a morar no Estrelário, e cada estrela que mora lá traz o seu minigame.
 
 [Voltar ao início do wiki](README.md)

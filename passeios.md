@@ -1,6 +1,6 @@
 # Minigames dos passeios
 
-São 57 jogos, sem precisar de emprego. Até 6 pessoas podem jogar lado a lado: todas começam juntas, cada uma na sua tela, com o placar de todo mundo ao vivo. O Zoológico cobra £25 de entrada, e o bilhete vale o dia todo. No Parque, dá para escolher o nível normal ou o radical, que paga o dobro.
+São mais de 100 jogos, sem precisar de emprego. Até 6 pessoas podem jogar lado a lado: todas começam juntas, cada uma na sua tela, com o placar de todo mundo ao vivo. O Zoológico cobra £25 de entrada, e o bilhete vale o dia todo. No Parque, dá para escolher o nível normal ou o radical, que paga o dobro.
 
 ## Zoológico e aquário
 
@@ -94,9 +94,19 @@ Estes são os treinos. Toque na rede, na cesta ou no placar para jogar, ou use o
 
 Veja quanto cada partida paga em [Jogos que pagam lumens](missoes-e-jogos.md#jogos-que-pagam-lumens).
 
+## Zoológico subterrâneo
+
+Na cúpula de vidro do Zoológico, escolha **Usar elevador**. Embaixo há um salão com oito portas: Quintal, Viveiro, Mata Escondida, Planalto, Gruta da Aurora, Montanha, Casa de Máquinas e Estrelário. O bilhete de £25 do dia vale para tudo.
+
+Quem traz os moradores é a cidade. Na recepção do salão, escolha **Expor ecologicamente** e um pet seu passa a morar lá: o zoológico paga por ele e vira o dono, sem volta. É um de cada espécie por pessoa. Pet de loja rende 75% do preço, bicho silvestre £250, raro £2.000 e estrela £10.000.
+
+Cada bicho que chega abre o minigame dele. São mais de 50 jogos, um diferente do outro, com até 30 lumens por partida.
+
 ## Estrelário
 
-São cinco jogos, um para cada tipo de estrela. Cada um abre quando alguém vende uma estrela daquele tipo ao Zoológico. Veja como em [Espaço](espaco.md).
+São cinco jogos, um para cada tipo de estrela. Cada um abre quando alguém expõe uma estrela daquele tipo no Zoológico. Veja como em [Espaço](espaco.md).
+
+Ao lado do salão das estrelas fica a área de gravidade zero. Qualquer pessoa pode pegar um macacão emprestado e voar, passando pelas seis argolas em volta do anel: o jogo guarda o seu melhor tempo.
 
 Os prêmios estão em [Missões e jogos](missoes-e-jogos.md).
 

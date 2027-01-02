@@ -60,7 +60,7 @@ A cidade se chama Lumīnara e é uma ilha só, e dá para ir a pé a todo lugar.
 | Parque, lado da praia | Entre o Hanami e a orla | Cinco brinquedos, três barracas de jogo, churros e jardim com mesas, com oito minigames. A praia em frente liga o Hanami à orla a pé. |  |
 | Montanhas | Norte da ilha | Contemplar nos mirantes, olhar o cume na luneta e conhecer o lago do Vale do Espelho |  |
 | Base Espacial | Em um cabo, ao norte da cidade | [Embarcar no foguete](espaco.md) para a estação, a Lua e o espaço sideral |  |
-| Zoológico | Entre a pracinha e a orla | Entrada de £25 por dia. Ver 26 bichos, andar de trenzinho, completar o caderno, jogar um minigame para cada bicho | Cuidador de animais, veterinário, atendente, fotógrafo, jardineiro, motorista de ônibus |
+| Zoológico | Entre a pracinha e a orla | Entrada de £25 por dia. Ver 26 bichos, andar de trenzinho, completar o caderno, jogar um minigame para cada bicho, descer ao salão subterrâneo, expor um pet e voar em gravidade zero no Estrelário | Cuidador de animais, veterinário, atendente, fotógrafo, jardineiro, motorista de ônibus |
 | Lago | Ao lado do Bosque | Pescar 22 achados no píer | Salva-vidas |
 | Bosque | Entre o lago e o camping | Achar o esquilo Paçoca, visitar a casa na árvore |  |
 | Camping | Depois do Bosque | Assar marshmallow, tocar violão, achar constelações | Astronauta, fotógrafo, jardineiro |

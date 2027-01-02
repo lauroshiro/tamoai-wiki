@@ -130,6 +130,7 @@ A casa na árvore fica no Bosque, e a senha é o nome do sapo do Téo: jujuba. E
 | Dez jogos, um em cada atração | Parque de diversões | Normal: até 30, a partida custa 1 ou 2. Radical: até 60, custa o dobro |
 | Hora da comida, Mergulho da tartaruga e Vidro limpinho | Aquário do Zoológico | Até 30 cada, com o bilhete do dia |
 | Um jogo para cada bicho e De quem é a pegada? | Zoológico | Até 30 cada, com o bilhete do dia |
+| Os jogos dos bichos expostos | Zoológico subterrâneo | Até 30 cada, com o bilhete do dia |
 | Pênaltis | Estádio | Vitória 24, empate 15, derrota 9 |
 | Partida de basquete | Clube Hanami e Quadra da orla | Vitória 24, empate 15, derrota 9. O treino livre não paga |
 | Partida de futebol | Estádio | Vitória 24, empate 15, derrota 9 |
