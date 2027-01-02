@@ -2,6 +2,15 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.76.0 · 02/01/2027
+
+**De capacete na padaria**
+
+- **Traje na cidade:** os [trajes de astronauta](espaco.md#trajes-espaciais) agora também são roupa. Cada traje seu vira quatro peças no guarda-roupa: capacete, blusão, calça e botas. Use tudo junto ou uma peça só, com o que você quiser. Fica em Menu, Personagem.
+- **De onde vêm:** quem trabalha como astronauta já ganha as peças do Básico. As do Eclipse e as do Quantum vêm com o traje.
+- **Preços:** o Eclipse agora custa £15.000 e o Quantum, £60.000. Quem já comprou continua com o seu.
+- **Carteira:** agora guarda até £1.000.000. Antes parava em £99.999.
+
 ## 3.75.0 · 02/01/2027
 
 - Melhoria de pets e itens comuns.

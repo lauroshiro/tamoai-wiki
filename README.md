@@ -96,7 +96,7 @@ Trabalhar é o que paga melhor: um turno de 20 segundos rende de £28, para um a
 - **Marcos:** de £20 a £1.500 cada, uma vez só.
 - **Jogos e coleções:** em geral, até £42 por partida.
 
-Os preços imitam o dólar: um lanche custa o preço americano, e casa, carro e móveis custam um décimo. A carteira guarda até £99.999.
+Os preços imitam o dólar: um lanche custa o preço americano, e casa, carro e móveis custam um décimo. A carteira guarda até £1.000.000.
 
 ## O mapa
 

@@ -157,10 +157,12 @@ Seis satélites no espaço sideral precisam de conserto. A luz vermelha mostra q
 | Traje | Preço | O que faz |
 | --- | --- | --- |
 | Básico | Grátis | Já é seu |
-| Eclipse | £5.000 | Libera o dash na Lua e no espaço e traz 1,5 vez mais coisas raras |
-| Quantum | £20.000 | Tem dash contínuo e traz 3 vezes mais coisas raras |
+| Eclipse | £15.000 | Libera o dash na Lua e no espaço e traz 1,5 vez mais coisas raras |
+| Quantum | £60.000 | Tem dash contínuo e traz 3 vezes mais coisas raras |
 
 Estão à venda na lojinha da estação e no foguete.
+
+Cada traje seu também é roupa, em quatro peças: capacete, blusão, calça e botas. Dá para usar na cidade, tudo junto ou uma peça só, em **Menu → Personagem**. As peças do Básico vêm com a profissão de astronauta, e as do Eclipse e do Quantum, com o traje comprado. Não dá para revender.
 
 O pet que passeia com você na Lua e no espaço sideral ganha na hora um traje igual ao seu, de graça, com capacete, mochila e botinhas. De volta à Terra, a roupa de sempre retorna. As estrelas de estimação não usam traje.
 
