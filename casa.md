@@ -61,6 +61,8 @@ A piscina custa 6.600: 2.400 do buraco e 4.200 do azulejo e da água. Terreno, d
 - **Espelhar:** na casa ampliada, vira a planta por dentro ou troca os lados da porta, de graça e com os móveis.
 - **Varanda externa:** o andar de cima da casa ampliada pode ter varanda para fora, de graça.
 - **Quintal:** custa £3.000, em volta da casa ampliada, com cerca, portão, caminho, entrada de carro, árvores, flores e fogueira com bancos.
+- **Pátio dos pets:** cerca com portão e brinquedos em volta do terreno, com ou sem casa, por £800. Veja [como funciona](pets.md#pátio-dos-pets).
+- **Casa original:** quem cuida da casa original do Hanami também muda a planta dos dois andares. A escada, a garagem e a porta da frente ficam no lugar, e voltar ao original é de graça.
 - **Paredes e pisos:** cada cômodo pode ter a sua parede (25 tintas e papéis, mais os 43 pisos como revestimento) e o seu piso (43 opções). Tudo se compra por m² na Leroy Merloy, e em casa aparece só o que você já tem. No apartamento e na casa alugada, a escolha vale para a casa toda.
 - **Mudar a fachada:** monte a frente em peças (volumes, lajes, pilares, muros, pergolados, janelas, painéis, portões, luzes, floreiras e pisos) ou comece de um dos oito modelos, entre eles a casa da família. Mover, pintar e tirar é de graça; só se paga peça nova.
 - **Ver como vai ficar:** mostra a casa pronta antes da obra.

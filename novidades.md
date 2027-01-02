@@ -2,6 +2,18 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.65.0 · 01/01/2027
+
+**Um pátio para os pets e a planta da casa original**
+
+![Casa no Hanami com o pátio dos pets](imagens/lugares/patio.webp)
+
+- **Pátio dos pets:** um terreno seu no Hanami pode ganhar cerca, portão com o nome que você quiser e os primeiros brinquedos, por £800. Dá para deixar só o pátio ou construir uma casa normal lá dentro. Veja [como funciona](pets.md#pátio-dos-pets).
+- **Onde cada pet mora:** toque no pet e em **Escolher onde mora** para mandar ao pátio ou a qualquer casa sua, e trazer de volta quando quiser.
+- **Brinquedos:** oito novos na Leroy Merloy, para qualquer pet, de £30 a £90.
+- **Casa original do Hanami:** quem cuida dela agora muda a planta dos dois andares. Voltar ao original é de graça.
+- **Seus dados:** recreios e visitas a pátios, com duas medalhas e o troféu Hora do recreio.
+
 ## 3.64.0 · 01/01/2027
 
 **Lua, espaço e estação cheios de lugares**

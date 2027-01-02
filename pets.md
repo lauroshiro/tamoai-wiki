@@ -2,7 +2,7 @@
 
 No Pet shop dá para adotar 25 pets. Um passeia com você, e todo mundo vê. Os outros ficam na sua casa. Cada pessoa pode ter até 12.
 
-Quando você sai do jogo, o pet que passeava vai para a sua casa ou apartamento e fica andando por lá com os outros (aparecem até 6). Quem ainda não tem casa só mostra o pet enquanto está jogando.
+Quando você sai do jogo, o pet que passeava vai para a sua casa ou apartamento e fica andando por lá com os outros (aparecem até 6, ou até 12 no [pátio](#pátio-dos-pets)). Quem ainda não tem casa só mostra o pet enquanto está jogando.
 
 Ao adotar, escolha o nome e se o pet é macho ou fêmea. Para quem já tem pet, a opção está em Meus pets.
 
@@ -51,6 +51,36 @@ Um pet dos dois aparece para ambos em **Meus pets**. Quem chamou por último lev
 O cuidado também é dos dois. No **Real**, a comida e a brincadeira de cada tutor somam na mesma barra, até 100%, e o banho de um vale para o outro por três dias. A ração sai da bolsa de quem serviu. Quem joga no **Casual** também ajuda: o que faz conta para o tutor que está no Real. Em **Meus pets**, **Cuidados**, aparece quem já cuidou hoje.
 
 Toque na casinha de cachorro para descobrir quais pets moram ali.
+
+## Pátio dos pets
+
+![Casa no Hanami com o pátio dos pets](imagens/lugares/patio.webp)
+
+Quem é dono de um terreno no [Hanami](casa.md#como-construir-a-sua-casa) pode cercá-lo para os pets. Custa £800 e já vem com portão, placa com o nome que você escolher e os primeiros brinquedos.
+
+- **Com ou sem casa:** deixe só o gramado, ou construa uma casa normal lá dentro, com planta, cômodos e móveis, antes ou depois da cerca. Com a casa pronta, os pets circulam entre ela e o jardim.
+- **Sempre lá:** cabem até 12 pets, e eles continuam brincando mesmo com você longe ou fora do jogo. Quem passa na rua vê e pode entrar.
+- **Mudar de ideia:** **Desfazer o pátio** tira a cerca e o portão de graça, e a casa fica. Os £800 não voltam.
+- **Casa alugada:** não pode ter cerca.
+
+### Onde cada pet mora
+
+Toque no pet e em **Escolher onde mora**. Ele vai para o pátio ou para qualquer casa sua, e volta quando você quiser. Nas outras casas cabem até 6. Sem escolha, ele fica com você quando você está em casa. Nos pets dos dois, a escolha vale para o casal.
+
+### Brinquedos do pátio
+
+Servem para qualquer pet e também podem ficar no jardim ou dentro de casa. Estão na Leroy Merloy.
+
+| Brinquedo | Lumens |
+| --- | --- |
+| Bebedouro de pedra | 30 |
+| Argola de salto | 35 |
+| Caixa de areia | 40 |
+| Túnel de pano | 45 |
+| Almofadão | 50 |
+| Rampa de duas águas | 55 |
+| Piscininha | 60 |
+| Torre de três andares | 90 |
 
 ## Quem dá para adotar
 
