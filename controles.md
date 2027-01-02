@@ -83,9 +83,9 @@ Para pedir dicas sobre a cidade, procure [Hanshin](hanshin.md) no banco perto da
 - **Denunciar:** a bandeirinha esconde a foto ou o comentário para você e avisa quem cuida do jogo.
 - **Cartões:** procure Postar no Histagram em Seus dados, no xadrez, no lago e no aquário.
 
-## Lani
+## Pets
 
-A Lani é o pet da família da casa 10 do Hanami. Quem é da casa leva a Lani para passear em Meus pets, e ela aparece no cartão de visita. Escreva “lani, vem!”, “senta”, “deita”, “dá a pata” ou “pega a bola” na conversa, ou clique nela. No Pet shop dá para dar banho, o que rende £24, e escolher roupinhas.
+Em Meus pets você escolhe quem passeia com você. Na conversa, escreva o nome do pet com “vem!”, “senta”, “deita”, “dá a pata” ou “pega a bola”, ou clique nele. No Pet shop dá para dar banho, o que rende £24, e escolher roupinhas.
 
 ## Namoro
 

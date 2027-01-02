@@ -20,7 +20,7 @@ Abra **patinha → Meus pets → Cuidados** no cartão do bichinho. No [Casual](
 | Alimentação | Na Zetp, toque na **Prateleira de rações**, escolha **Comprar ração** e selecione o pet. Depois, toque no pet e em **Alimentar**, ou use **Servir** nos cuidados. Com a barriga em 100%, ele não aceita mais. |
 | Banho | Em casa, com a [mangueira de jardim](casa.md) por perto, toque nela ou no pet e escolha **Dar banho**: é de graça. Na Zetp, selecione **Dar banho** e escolha o pet. O banho vale no dia e nos dois dias seguintes. O primeiro banho completo do dia rende £24, uma vez por jogador, em casa ou na Zetp. |
 
-Diversão e alimentação recomeçam a cada dia de Brasília. A satisfação do dia é a média das três barras. A geral inclui a média de hoje e as notas dos dias registrados. **Equilibrar tudo** no lampião também cuida dos seus pets e da Lani se ela for da sua família.
+Diversão e alimentação recomeçam a cada dia de Brasília. A satisfação do dia é a média das três barras. A geral inclui a média de hoje e as notas dos dias registrados. **Equilibrar tudo** no lampião também cuida dos seus pets.
 
 O retrato fica **triste** abaixo de 40%, **satisfeito** de 40% a 79% e **radiante** a partir de 80%. O dragão medieval aparece nas três variantes.
 
@@ -33,7 +33,7 @@ Cada coluna indica o preço em lumens e o ganho em pontos de alimentação. A ba
 | Grupo | 3 · +30 | 6 · +45 | 10 · +60 | 16 · +80 | 24 · +100 |
 | --- | --- | --- | --- | --- | --- |
 | Gatos | Frango | Salmão | Atum e abóbora | Pato e arroz | Truta e camarão |
-| Cachorros e Lani | Carne | Frango e arroz | Cordeiro | Salmão e batata | Peru e legumes |
+| Cachorros | Carne | Frango e arroz | Cordeiro | Salmão e batata | Peru e legumes |
 | Aves | Grãos | Milho e aveia | Papa de frutas | Mix tropical | Seleção da mata |
 | Dragões | Pedrinhas de brasa | Carvão crocante | Cristais de lava | Rubi defumado | Banquete vulcânico |
 | Porquinho | Milho | Aveia | Maçã | Abóbora e raízes | Pomar especial |

@@ -230,7 +230,7 @@ Vendidos na MenteDivertida. O brinquedo fica com você, e dá para vender por 75
 | Carrinho de fricção | 6 |
 | Dinossauro | 9 |
 | Cubo mágico | 10 |
-| Lani de pelúcia | 18 |
+| Golden de pelúcia | 18 |
 | Robô de corda | 20 |
 
 ## Medalhas

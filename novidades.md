@@ -2,6 +2,10 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.75.0 · 02/01/2027
+
+- Melhoria de pets e itens comuns.
+
 ## 3.73.0 · 02/01/2027
 
 **A Lua de quem passou de sênior**
@@ -20,7 +24,7 @@ O que mudou em cada versão, da mais nova para a mais antiga.
 
 - **Rua girada:** ninguém mais atravessa a trave do balanço. O conserto vale para bancos, carros, arbustos, telhados e qualquer outra peça, em todas as vistas.
 - **Balanço:** o corpo inclina junto com as cordas.
-- **Licença:** moradores, Lani e pets abrem espaço quando você passa.
+- **Licença:** moradores e pets abrem espaço quando você passa.
 - **Girar a vista:** ficou mais rápido logo depois de chegar na rua e não prende mais a tela em “Girando…”.
 - **Saídas:** dá de novo para sair andando da Leroy Merloy, da Topstop e do Estrelário.
 - **Parque, praia, zoológico, Natal, Lua e lojas:** ninguém fica com o pé em cima das coisas, e o brinquedo grande que passa na sua frente fica transparente.
@@ -669,7 +673,6 @@ _28/12/2026_
 _28/12/2026_
 
 - Em “Seus dados”, cada pet agora tem a sua linha, com carinhos, brincadeiras, passeios e truques. Os cartões de cima somam todos.
-- A Lani virou pet de verdade: aparece no cartão de visita da família dela, vai passear, volta para casa e dá a pata.
 - A casa da família ganhou número: casa 10 do condomínio Hanami.
 
 ## 3.13.2 · Ícone de crachá
@@ -1000,7 +1003,7 @@ _27/12/2026_
 - O culto da Catedral agora tem gente: o pessoal entra, se senta e sai depois da bênção. A câmera vai para o pastor, e cada fala fica na tela até a próxima.
 - O mini mapa ficou menor no celular e some dentro dos lugares fechados. O mapa inteiro continua no Menu.
 - Os preços dos apartamentos cabem na tela do celular.
-- O presente comprado para a Lani é dela: ela vem, abre e brinca. Em Meus pets, a família da casa vê a Lani.
+- O presente comprado no Pet shop é do pet: ele vem, abre e brinca.
 - As lojas de móveis perguntam antes de vender e sabem se você tem casa ou apartamento.
 - O confeiteiro comemora cada bolo certo.
 
@@ -1081,7 +1084,7 @@ _26/12/2026_
 - Ume, Momiji, Sakura e Kaede foram refeitas, maiores e mais bonitas.
 - Quem já tinha terreno, casa, móveis, jardim, piscina ou carro continua com tudo. A sua casa foi passada para o terreno maior, e mover e pintar as peças é de graça.
 
-## 3.2.10 · Pets, aquários e a Lani de cara nova
+## 3.2.10 · Pets, aquários e o golden de cara nova
 
 _26/12/2026_
 
@@ -1090,7 +1093,7 @@ _26/12/2026_
 - Clique no pet para fazer carinho, jogar a bolinha, chamar, mandar sentar ou deitar e ver o truque. No chat também vale: Pipoca, vem!
 - Personalize cada um: cor, roupinhas, chapéus e nome. Tudo no botão da patinha.
 - Aquários de quatro tamanhos para a casa. Dentro vai o que você pescou no lago, inclusive a bota velha.
-- A Lani foi redesenhada, com todas as roupas, chapéus e cortes de tosa.
+- O golden foi redesenhado, com todas as roupas, chapéus e cortes de tosa.
 
 ## 3.2.9 · Turnos mais curtos
 
@@ -1254,7 +1257,7 @@ _25/12/2026_
 _25/12/2026_
 
 - A MenteDivertida abriu na Campina, em frente ao laguinho dos patos. Lá dentro pode mexer em tudo.
-- Nove brinquedos para levar na mão: pião, ioiô, bolhas de sabão, avião, dinossauro, a Lani de pelúcia e mais. Aperte I para brincar; segure para brincar mais forte.
+- Nove brinquedos para levar na mão: pião, ioiô, bolhas de sabão, avião, dinossauro, o golden de pelúcia e mais. Aperte I para brincar; segure para brincar mais forte.
 - Comprou, é seu: com a mão vazia, o mesmo botão abre a sua caixa de brinquedos.
 - Monte com blocos e ponha na vitrine para todo mundo ver, faça quebra-cabeças e toque piano com os pés.
 - Treze brinquedos grandes para a sua casa, do trenzinho à piscina de bolinhas.
@@ -1431,7 +1434,7 @@ _24/12/2026_
 - Joystick no celular e botões menores, só com ícone.
 - A conversa aparece por cima de tudo, até no meio de um jogo.
 - Digite /afk e seu personagem dorme, com direito a baba.
-- Dá para jogar a bolinha da Lani sentado.
+- Dá para jogar a bolinha do cachorro sentado.
 - No site, você pode criar uma conta com PIN para levar seu personagem a outro aparelho.
 
 ## 2.1 · Sinuca e voz
@@ -1493,4 +1496,4 @@ _23/12/2026_
 
 _23/12/2026_
 
-- Uma casa, uma família, um toca-discos e a Lani, a golden retriever.
+- Uma casa, uma família, um toca-discos e um golden retriever.
