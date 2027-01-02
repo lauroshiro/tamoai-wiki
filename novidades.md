@@ -2,6 +2,17 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.72.0 · 02/01/2027
+
+**Cada coisa no seu lugar**
+
+- **Rua girada:** ninguém mais atravessa a trave do balanço. O conserto vale para bancos, carros, arbustos, telhados e qualquer outra peça, em todas as vistas.
+- **Balanço:** o corpo inclina junto com as cordas.
+- **Licença:** moradores, Lani e pets abrem espaço quando você passa.
+- **Girar a vista:** ficou mais rápido logo depois de chegar na rua e não prende mais a tela em “Girando…”.
+- **Saídas:** dá de novo para sair andando da Leroy Merloy, da Topstop e do Estrelário.
+- **Parque, praia, zoológico, Natal, Lua e lojas:** ninguém fica com o pé em cima das coisas, e o brinquedo grande que passa na sua frente fica transparente.
+
 ## 3.71.0 · 02/01/2027
 
 **Rostos, brincos e roupas novas**
