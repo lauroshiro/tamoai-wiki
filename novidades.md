@@ -2,6 +2,14 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.61.0 · 01/01/2027
+
+**O jogo agora mora em tamoai.app**
+
+- **Endereço próprio:** [tamoai.app](https://tamoai.app/). O link antigo continua valendo e leva você para lá sozinho, já com a sua conta.
+- **Suas coisas vão junto:** os ajustes, as conversas com os moradores e as fotos guardadas no aparelho.
+- **App instalado:** pode continuar usando como está. Quem baixou o jogo para jogar sem internet precisa baixar de novo em tamoai.app, nas Opções.
+
 ## 3.60.0 · 01/01/2027
 
 **Descansou, ganhou capítulo**

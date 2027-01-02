@@ -4,7 +4,7 @@
 
 O tamoAI é uma cidade em pixels onde você trabalha, estuda, monta a sua casa, adota um pet e encontra outras pessoas. Ela se chama Lumīnara, e o último ônibus da noite acabou de deixar você lá.
 
-**[Jogar agora](https://tamoai.kenshiro-analytics.workers.dev/)**: abre no navegador, no computador ou no celular, sem instalar nada. Se quiser, instale como app. Crie um usuário e um PIN, ou entre com o Google.
+**[Jogar agora](https://tamoai.app/)**: abre no navegador, no computador ou no celular, sem instalar nada. Se quiser, instale como app. Crie um usuário e um PIN, ou entre com o Google.
 
 **[Satisfação e modos de jogo](satisfacao.md)** · [Cuidar dos pets](pets.md#cuidados)
 
@@ -136,4 +136,4 @@ Aqui ficam o guia, as imagens e as novidades do jogo. O código do tamoAI é pri
 
 Textos e imagens do tamoAI: todos os direitos reservados.
 
-**Bora?** **[Jogar agora](https://tamoai.kenshiro-analytics.workers.dev/)**
+**Bora?** **[Jogar agora](https://tamoai.app/)**
