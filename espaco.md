@@ -20,11 +20,11 @@ Astronauta é uma [profissão](carreira.md) que pede diploma em Engenharia, Medi
 
 Além do salão com a janela para a Terra e a câmera do céu, há cinco ambientes:
 
-- **Hangar:** a navete Andorinha, a cápsula que voltou, o motor do primeiro foguete e os trajes em exposição. O Tomé cuida da revisão.
-- **Sala de controle:** mostra onde a estação está e fala com a Terra.
+- **Hangar:** a navete Andorinha, com o seu minigame, a cápsula que leva de volta à Terra, o motor do primeiro foguete, que dá para ligar, e os trajes em exposição. O Tomé cuida da revisão.
+- **Sala de controle:** trace a rota na mesa de navegação, jogue no painel de emergência ou desligue a gravidade por meio minuto.
 - **Dormitório:** cápsulas para tirar um cochilo.
-- **Jardim:** uma laranjeira de verdade, hortas em pé e a fonte de gotas. Quem cuida é a Nara.
-- **Refeitório:** a Dona Celeste serve torta, chá, sopa e hambúrguer.
+- **Jardim:** colha laranjas, estoure gotas na fonte e regue as hortas. Um minuto depois de regar, dá para colher uma cesta, que vale £15 na cozinha, até 12 por dia, ou vira janta no fogão de casa. Quem cuida é a Nara.
+- **Refeitório:** a Dona Celeste serve o prato do dia, hambúrguer, pizza, bolo de nuvem, chocolate quente e café.
 
 ## Na Lua
 
@@ -32,19 +32,63 @@ Além do salão com a janela para a Terra e a câmera do céu, há cinco ambient
 
 | Lugar | O que dá para fazer |
 | --- | --- |
-| Vila Calma | Bater na porta e espiar o pomar |
-| Observatório da Lua | Olhar pelo telescópio |
-| Mirante da Terra | Olhar a Terra inteira |
-| Farol do Mar da Tranquilidade | Subir até a luz |
-| Golfe de um buraco só | Dar uma tacada e bater o seu recorde |
-| Catapulta de carga | Lançar uma cápsula para a Terra |
-| Depósito de carga | Ver o que chegou e operar o guindaste |
-| Campo solar | Limpar a poeira dos painéis |
-| Poço de gelo | Ver a perfuração e provar o gelo derretido |
-| Túnel de lava | Descer de um lado e sair do outro, no sul da Lua |
+| Vila Calma | Entrar, da gerência para cima |
+| Observatório da Lua | Olhar pelo telescópio e, da coordenação para cima, entrar |
+| Mirante da Terra | Fotografar o céu |
+| Farol do Mar da Tranquilidade | Trocar a cor da luz |
+| Golfe de um buraco só | Jogar Tacada lunar |
+| Catapulta de carga | Lançar uma cápsula e jogar Entrega em órbita |
+| Depósito de carga | Jogar Carga em equilíbrio |
+| Campo solar | Jogar Caminho do Sol |
+| Poço de gelo | Pegar água do gelo e jogar Poço de gelo |
+| Túnel de lava | Descer de um lado e sair do outro. Pela entrada norte, a diretoria entra nas galerias |
 | O que esperou sentado | Sentar ao lado do astronauta de pedra |
-| Arco do Silêncio | Fazer um pedido e pegar uma lasca de rocha |
-| Descanso das sondas | Ler os nomes e agradecer |
+| Arco do Silêncio | Pegar uma lasca de rocha |
+| Descanso das sondas | Ligar as sondas |
+
+### Lugares da Lua por cargo
+
+Alguns lugares só abrem para astronautas acima de sênior.
+
+| Lugar | A partir de | Experiência |
+| --- | --- | --- |
+| Vila Calma | Gerência | 2.000 |
+| Observatório da Lua | Coordenação | 4.000 |
+| Galerias de lava | Diretoria | 7.000 |
+| Câmara Azul, atrás da porta redonda das galerias | CEO | 11.000 |
+
+Na Vila Calma há casas, lago com carpas, balanços, pomar, horta e mesa posta debaixo da redoma.
+
+![A Vila Calma por dentro](imagens/lugares/lua-vila.webp)
+
+![O Observatório da Lua por dentro](imagens/lugares/lua-observatorio.webp)
+
+![As galerias de lava](imagens/lugares/lua-galerias.webp)
+
+## Minigames do espaço
+
+Chegue perto do lugar e o botão de jogar aparece. Cada minigame paga três partidas por dia, e depois vira treino. Para astronautas, 8 pontos ou mais rendem também experiência: 30 nos jogos por cargo e 10 nos abertos a todos.
+
+| Minigame | Onde | Quem joga | Paga até |
+| --- | --- | --- | --- |
+| Atracar a Andorinha | Hangar da estação e Estaleiro | Todo mundo | £150 |
+| Painel em alerta | Sala de controle da estação | Todo mundo | £130 |
+| Pedrinha no lago | Vila Calma | Quem entra na Vila | £120 |
+| Colheita sem peso | Jardim da estação | Todo mundo | £110 |
+| Tacada lunar | Golfe da Lua | Gerência | £300 |
+| Caminho do Sol | Campo solar | Gerência | £300 |
+| Carga em equilíbrio | Depósito de carga | Gerência | £300 |
+| Entrega em órbita | Catapulta de carga | Coordenação | £450 |
+| Poço de gelo | Poço de gelo | Coordenação | £450 |
+| O ponto que andou | Dentro do Observatório | Coordenação | £450 |
+| Robô no escuro | Galerias de lava | Diretoria | £650 |
+| Pouso às cegas | Módulo antigo | CEO | £900 |
+
+Quem tem um cargo maior joga também os dos cargos de baixo.
+
+![Os oito minigames da Lua](imagens/minigames/lua.webp)
+
+![Os quatro minigames abertos a todos](imagens/minigames/estacao.webp)
 
 ## No espaço sideral
 
@@ -52,17 +96,17 @@ Além do salão com a janela para a Terra e a câmera do céu, há cinco ambient
 
 | Lugar | O que dá para fazer |
 | --- | --- |
-| Estaleiro orbital | Ver a nave em obras e apertar um parafuso |
-| Lanchonete Última Parada | Comer um hambúrguer orbital por £14 ou uma batata por £9 |
-| Correio do espaço | Mandar um cartão-postal por £3 |
-| Farol dos cometas | Conversar com a faroleira e tocar a sirene |
-| Jardim da redoma | Sentar no banco e regar a cerejeira |
-| Mina do cinturão | Minerar um cristal e visitar a colônia |
-| Cometa adormecido | Entrar na caverna e pegar um pedaço |
-| Cargueiro partido | Ler o diário do capitão e recolher sucata |
-| Templo de quem veio antes | Encostar no cristal |
-| A Viajante | Ouvir o disco de ouro |
-| Anã vermelha | Aquecer as mãos |
+| Estaleiro orbital | Jogar Atracar a Andorinha |
+| Lanchonete Última Parada | Comer um hambúrguer orbital por £14, batata por £9, milkshake por £11 ou refrigerante por £6 |
+| Correio do espaço | Abrir uma encomenda sem dono por £12 |
+| Farol dos cometas | Trocar a cor da luz |
+| Jardim da redoma | Colher uma flor |
+| Mina do cinturão | Minerar um cristal |
+| Cometa adormecido | Pegar um pedaço |
+| Cargueiro partido | Recolher sucata |
+| Templo de quem veio antes | Encostar no cristal e pegar uma lasca |
+| A Viajante | Tocar o disco de ouro |
+| Anã vermelha | Fotografar |
 | Anéis do oeste e do leste | Atravessar de um lado do espaço ao outro |
 
 ## Telescópio da Base Espacial
@@ -84,7 +128,7 @@ Para pendurar uma foto do céu em casa, toque em um quadro da parede e escolha a
 
 ## Câmera e diário de bordo
 
-Na Estação Espacial, na Lua e no espaço sideral, a câmera fica no canto da tela, como na [Mata do Respiro](mata.md). Ela fotografa o que está perto: planetas, satélites, estrelas errantes, o jipe e o seu pet. São 74 coisas. A primeira foto de cada uma rende £15, ou £60 nas raras. Para fotografar o céu, toque em **Olhar o céu**.
+Na Estação Espacial, na Lua e no espaço sideral, a câmera fica no canto da tela, como na [Mata do Respiro](mata.md). Ela fotografa o que está perto: planetas, satélites, estrelas errantes, o jipe e o seu pet. São 89 coisas. A primeira foto de cada uma rende £15, ou £60 nas raras. Para fotografar o céu, toque em **Olhar o céu**.
 
 Para três estrelas, deixe a cena bem no meio e apareça na foto, ou leve o pet. O **diário de bordo**, ao lado da câmera, mostra o que você já viu e o que falta. Fotos de três estrelas contam para o troféu Olho no infinito.
 

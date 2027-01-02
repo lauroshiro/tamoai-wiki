@@ -2,6 +2,18 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.73.0 · 02/01/2027
+
+**A Lua de quem passou de sênior**
+
+- **Lugares por cargo:** astronautas da gerência para cima agora entram nos [lugares da Lua](espaco.md#lugares-da-lua-por-cargo). A Vila Calma abre na gerência, o Observatório na coordenação, com o Grande Olho, e as galerias de lava na diretoria. A Câmara Azul, atrás da porta redonda, é só de CEO.
+- **Oito minigames difíceis:** Tacada lunar, Caminho do Sol, Carga em equilíbrio, Entrega em órbita, Poço de gelo, O ponto que andou, Robô no escuro e Pouso às cegas. Quanto maior o cargo, melhor o pagamento: até £900 em uma partida.
+- **Pagamento:** cada jogo paga três partidas por dia, e com 8 pontos rende também experiência de astronauta. O botão de jogar aparece quando você chega perto.
+- **Quatro minigames para todo mundo:** Atracar a Andorinha, Painel em alerta e Colheita sem peso, na estação, e Pedrinha no lago, na Vila Calma.
+- **As coisas funcionam:** desligue a gravidade, ligue o motor da cápsula, durma na cabine, gire a Lua, regue a horta e leve a cesta à cozinha. Na Vila Calma, balance, atravesse a ponte e veja as carpas.
+- **Diário de bordo:** ganhou 15 páginas. Há também medalhas novas e o troféu Quem manda na Lua.
+- **Estação Espacial:** as passagens entre as alas ficaram abertas de verdade, com um poste de cada lado.
+
 ## 3.72.0 · 02/01/2027
 
 **Cada coisa no seu lugar**
