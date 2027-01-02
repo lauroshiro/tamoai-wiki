@@ -2,6 +2,14 @@
 
 O que mudou em cada versão, da mais nova para a mais antiga.
 
+## 3.77.0 · 02/01/2027
+
+**As suas fotos na parede**
+
+- **Qualquer foto do álbum:** a da câmera, a selfie, a da mata, a da roda-gigante e a do céu agora vão para um quadro de casa. Toque no quadro, em **Pôr uma foto**, e escolha.
+- **Quem visita também vê:** a foto fica na parede para todos, e abre grande com um toque.
+- **Voltar atrás:** toque no quadro outra vez para ter o desenho de antes.
+
 ## 3.76.0 · 02/01/2027
 
 **De capacete na padaria**

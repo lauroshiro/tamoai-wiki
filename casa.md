@@ -88,6 +88,8 @@ O que você compra fica guardado até ser colocado. Com a peça na mão, arraste
 
 Na Casa 10, entre no andar que quer mudar e abra **Minha casa → Móveis e jardim → Arrumar a casa**. Selecione uma peça para reposicionar. Quando a opção **Guardar** estiver disponível, você também pode retirá-la do ambiente.
 
+Para pôr uma foto sua na parede, toque em um quadro e em **Pôr uma foto**. Vale qualquer foto do álbum do aparelho: da câmera, selfie, da mata, da roda-gigante ou do telescópio. Quem visitar também vê.
+
 [Consulte os preços de 135 peças por modelo](catalogo.md), incluindo a galeria do 3º andar da Topstop.
 
 Nas lojas, tocar em um produto mostra o nome, o valor e quantos lumens você tem. Só depois do “Comprar” os lumens saem.
